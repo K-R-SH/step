@@ -108,8 +108,7 @@ jobs:
           echo "--- loader / errors in step-server.log"
           grep -n -i -E 'Loading initial data|Finished loading|loader|Exception|FileNotFound|ordinal_strongs|translator_tips' step-server.log | cut -c1-240 | head -40
           echo "--- module names"
-          curl -s "http://localhost:${STEP_PORT}/rest/module/getAllModules" | python3 -c 'import sys,json
-for m in json.load(sys.stdin): print(m["initials"], "|", m["name"])'
+          curl -s "http://localhost:${STEP_PORT}/rest/module/getAllModules" | python3 -c 'import sys,json; [print(m["initials"], "|", m["name"]) for m in json.load(sys.stdin)]'
           echo "--- timeline"
           curl -s "http://localhost:${STEP_PORT}/rest/timeline/getEventsInPeriod/-1000/-900" | cut -c1-300
           echo
