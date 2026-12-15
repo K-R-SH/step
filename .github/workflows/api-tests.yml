@@ -5,7 +5,7 @@ name: API tests
 # (ESV_th, NIV, NIVUK) or one that could not be downloaded are skipped (see step-api-tests/README.md).
 on:
   push:
-    branches: [master]
+    branches: [master, ci-api-tests-run]
   pull_request:
   workflow_dispatch:
 
@@ -101,6 +101,20 @@ jobs:
         if: ${{ !cancelled() }}
         working-directory: step-api-tests
         run: python3 snapshots/snapshot.py compare -u "http://localhost:${STEP_PORT}"
+
+      - name: Diagnostics (test branch only)
+        if: ${{ !cancelled() }}
+        run: |
+          echo "--- loader / errors in step-server.log"
+          grep -n -i -E 'Loading initial data|Finished loading|loader|Exception|FileNotFound|ordinal_strongs|translator_tips' step-server.log | cut -c1-240 | head -40
+          echo "--- module names"
+          curl -s "http://localhost:${STEP_PORT}/rest/module/getAllModules" | python3 -c 'import sys,json
+for m in json.load(sys.stdin): print(m["initials"], "|", m["name"])'
+          echo "--- timeline"
+          curl -s "http://localhost:${STEP_PORT}/rest/timeline/getEventsInPeriod/-1000/-900" | cut -c1-300
+          echo
+          curl -s "http://localhost:${STEP_PORT}/" | grep -n 'step-local'
+          ls -la "$HOME/.jsword/step" "$HOME/.jsword/step/entities" 2>&1 | head -30
 
       - name: Upload reports and server log
         if: failure()
