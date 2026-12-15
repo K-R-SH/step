@@ -1,0 +1,422 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 14763,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "Psalms 23",
+ "masterVersion": "KJV",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Psa 24",
+  "osisKeyId": "Ps.24"
+ },
+ "options": "ABCEHLMRSTVXZ",
+ "osisId": "Ps.23",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Psa 22",
+  "osisKeyId": "Ps.22"
+ },
+ "reference": "Psa 23",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "G"
+  },
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option. Please note, the Interlinear mode was selected because you have also selected one of the following options: 'Grammar', 'Vocab. in English', Vocab in Greek / Hebrew, Vocab. transliterated.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "U"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "EGHLMNUV",
+ "startRange": 14758,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' class='passageContentHolder'>
+<span class='interlinear ltr'>
+<span var='' morph='' strong='H4210' class='w '>
+<span lang='en' class='text'>A Psalm  </span>
+<span lang='en' class='strongs'>melody</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1732' class='w '>
+<span lang='en' class='text'>of David.  </span>
+<span lang='en' class='strongs'>David</span>
+<span class='morphs'>
+</span>
+</span>
+</span>
+<span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Ps.23.1'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Ps 23:1</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H3068G' class='w '>
+<span lang='en' class='text'>The   LORD</span>
+<span lang='en' class='strongs'>LORD</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>is</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='strongMorph:TH8802' strong='H7462B' class='w '>
+<span lang='en' class='text'>my shepherd;  </span>
+<span lang='en' class='strongs'>to pasture</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H2637' class='w '>
+<span lang='en' class='text'>I shall not want.  </span>
+<span lang='en' class='strongs'>to lack</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Ps.23.2'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Ps 23:2</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H7257' class='w '>
+<span lang='en' class='text'>He maketh me to lie down  </span>
+<span lang='en' class='strongs'>to stretch</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1877' class='w '>
+<span lang='en' class='text'>in green  </span>
+<span lang='en' class='strongs'>grass</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4999' class='w '>
+<span lang='en' class='text'>pastures:  </span>
+<span lang='en' class='strongs'>habitation</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8762' strong='H5095' class='w '>
+<span lang='en' class='text'>he leadeth  </span>
+<span lang='en' class='strongs'>to guide</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4496H' class='w '>
+<span lang='en' class='text'>me beside the still  </span>
+<span lang='en' class='strongs'>resting</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>waters.  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Ps.23.3'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Ps 23:3</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8787' strong='H7725H' class='w '>
+<span lang='en' class='text'>He restoreth  </span>
+<span lang='en' class='strongs'>rescue</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5315G' class='w '>
+<span lang='en' class='text'>my soul:  </span>
+<span lang='en' class='strongs'>soul</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H5148' class='w '>
+<span lang='en' class='text'>he leadeth  </span>
+<span lang='en' class='strongs'>to lead</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4570' class='w '>
+<span lang='en' class='text'>me in the paths  </span>
+<span lang='en' class='strongs'>track</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6664G' class='w '>
+<span lang='en' class='text'>of righteousness  </span>
+<span lang='en' class='strongs'>righteousness</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8034' class='w '>
+<span lang='en' class='text'>for his name’s  </span>
+<span lang='en' class='strongs'>name</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> sake.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Ps.23.4'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Ps 23:4</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H3212' class='w '>
+<span lang='en' class='text'>Yea, though I walk  </span>
+<span lang='en' class='strongs'>to walk</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1516R' class='w '>
+<span lang='en' class='text'>through the valley  </span>
+<span lang='en' class='strongs'>valley</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6757' class='w '>
+<span lang='en' class='text'>of the shadow of death,  </span>
+<span lang='en' class='strongs'>shadow</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H3372G' class='w '>
+<span lang='en' class='text'>I will fear  </span>
+<span lang='en' class='strongs'>to fear</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7451B' class='w '>
+<span lang='en' class='text'>no evil  </span>
+<span lang='en' class='strongs'>evil</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>: for thou </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>art</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H7626G' class='w '>
+<span lang='en' class='text'>with me; thy rod  </span>
+<span lang='en' class='strongs'>staff</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4938B' class='w '>
+<span lang='en' class='text'>and thy staff  </span>
+<span lang='en' class='strongs'>staff</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8762' strong='H5162G' class='w '>
+<span lang='en' class='text'>they comfort  </span>
+<span lang='en' class='strongs'>comfort</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> me.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Ps.23.5'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Ps 23:5</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H6186A' class='w '>
+<span lang='en' class='text'>Thou preparest  </span>
+<span lang='en' class='strongs'>to arrange</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7979' class='w '>
+<span lang='en' class='text'>a table  </span>
+<span lang='en' class='strongs'>table</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6440G' class='w '>
+<span lang='en' class='text'>before  </span>
+<span lang='en' class='strongs'>before</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H6887D' class='w '>
+<span lang='en' class='text'>me in the presence of mine enemies:  </span>
+<span lang='en' class='strongs'>to vex</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8765' strong='H1878' class='w '>
+<span lang='en' class='text'>thou anointest  </span>
+<span lang='en' class='strongs'>to prosper</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7218A' class='w '>
+<span lang='en' class='text'>my head  </span>
+<span lang='en' class='strongs'>head</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8081' class='w '>
+<span lang='en' class='text'>with oil;  </span>
+<span lang='en' class='strongs'>oil</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3563A' class='w '>
+<span lang='en' class='text'>my cup  </span>
+<span lang='en' class='strongs'>cup</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7310' class='w '>
+<span lang='en' class='text'>runneth over.  </span>
+<span lang='en' class='strongs'>abundance</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Ps.23.6'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Ps 23:6</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H2896B' class='w '>
+<span lang='en' class='text'>Surely goodness  </span>
+<span lang='en' class='strongs'>good</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2617A' class='w '>
+<span lang='en' class='text'>and mercy  </span>
+<span lang='en' class='strongs'>kindness</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7291' class='w '>
+<span lang='en' class='text'>shall follow  </span>
+<span lang='en' class='strongs'>to pursue</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>me all the days  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416E' class='w '>
+<span lang='en' class='text'>of my life:  </span>
+<span lang='en' class='strongs'>life</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H3427' class='w '>
+<span lang='en' class='text'>and I will dwell  </span>
+<span lang='en' class='strongs'>to dwell</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1004Q' class='w '>
+<span lang='en' class='text'>in the house  </span>
+<span lang='en' class='strongs'>temple</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3068G' class='w '>
+<span lang='en' class='text'>of the   LORD</span>
+<span lang='en' class='strongs'>LORD</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117K H0753' class='w '>
+<span lang='en' class='text'>for ever.  </span>
+<span lang='en' class='strongs'>[always | length]</span>
+<span class='morphs'>
+</span>
+</span>
+</span> </div>

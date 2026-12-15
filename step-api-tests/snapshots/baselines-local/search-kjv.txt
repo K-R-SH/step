@@ -1,0 +1,983 @@
+HTTP 200
+Content-Type: text/html;charset=UTF-8
+
+<!DOCTYPE html">
+<html>
+<head>
+<title>love in STEP Bible, study tools, 280 languages | KJV</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#17758F" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>
+<meta step-local content="true"/>
+<meta step-domain content="www.stepbible.org"/>
+<meta step-direction content="true"/>
+<meta property="fb:admins" content="551996214"/>
+<meta name="step.version" content="VERSION"/>
+<meta name="description" content="What the Bible says about love in Bibles with original meaning, search, study helps, maps, topics, commentaries, meaning. Reliable, Free."/>
+<meta name="keywords" content="free, bible, study, app, software, bible study, bible app, bible download, free bible, free bible download, free bible study, windows, christian, christian software, online, online bible, download, dictionary, esv, kjv, Christ, Jesus, Lord, God, search, sunday, school, sunday school, lesson, new, old, testament, sermon, notes, cross, reference, church, library, greek, lexicon, tool, resource, research, book, NT, OT, scripture, preach, teach, exegesis, theology, word"/>
+<link rel="shortcut icon" href="images/step-favicon.ico"/>
+<link rel="canonical" href="http://www.stepbible.org/?q=version=KJV@text=love"/>
+<style>
+:root {
+--clrHighlight: #17758F;
+--clrHighlightBg: #17758F;
+--clrStrongText: #447888;
+--clrLexiconFocusBG: #c8d8dc;
+--clrRelatedWordBg: #b2e5f3;
+--clrBackground: #ffffff;
+--clrText: #5d5d5d;
+--clr2ndHover: #d3d3d3;
+}
+</style>
+<link rel="stylesheet" type="text/css" href="css/step.VERSION.min.css"/>
+</head>
+<!-- The following line has to use background and color style.  Using stepFgBg class does not work for the side panel.  -->
+<body style="background-color:var(--clrBackground);color:var(--clrText)">
+<!-- Wrap all page content here -->
+<div id="wrap">
+<!-- Fixed navbar -->
+<div id="stepnavbar" class="navbar navbar-default navbar-fixed-top">
+<div>
+<div class="navbar-header search-form">
+<div class="navbar-brand col-xs-12">
+<span class="hidden-xs title" title="Reset to default configuration">
+<a href="/?noredirect" class="logo">
+<img class="hidden-narrow" src="/step.png" alt="STEP" width="90px" height="22px">
+</a>
+<a href="/?noredirect" class="logo">
+<img class="hidden-not-narrow" src="/images/narrow_step_logo.png" alt="STEP">
+</a>
+</span>
+<span class="help">
+<div class="headerButtons pull-right">
+<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+<a data-button-name="copy" data-button-location="navbar" id="copy-icon" style="padding-left:5px" href="javascript:step.util.copyModal();" title="Copy">
+<i class="glyphicon glyphicon-copy"></i><span class="hidden-xs navbarIconDesc">&nbsp;&nbsp;Copy</span>
+</a>
+<span data-button-name="resources" data-button-location="navbar" class="dropdown">
+<a id="report-icon" style="padding-left:5px" class="dropdown-toggle" data-toggle="dropdown" title="Resources powered by STEPBible">
+<i class="glyphicon glyphicon-th-list"></i><span class="navbarIconDesc hidden-xs">&nbsp;&nbsp;Resources</span>
+</a>
+<ul class="dropdown-menu pull-right">
+<li><a href="html/gospel_harmony.html" target="_blank">Harmony of the Gospels</a></li>
+<li><a href="html/miracles.html" target="_blank">Miracles in the Bible</a></li>
+<li><a href="html/nt_letters.html" target="_blank">New Testament Letter Structure</a></li>
+<li><a href="html/ot_parallel.html" target="_blank">Old Testament parallels</a></li>
+<li><a href="html/ot_in_nt.html" target="_blank">Old Testament used in the New Testament</a></li>
+<li><a href="html/names.html" target="_blank">Names of God</a></li>
+<li><a href="html/prophets.html" target="_blank">Prophets in the Bible</a></li>
+<li><a href="html/places.html" target="_blank">Places in the Bible</a></li>
+<li><a href="html/J_AppsHtml/J_Genealogy/j_peopleSplit3.html?showBuiltInTrees" target="_blank">People in the Bible</a></li>
+<li><a href="html/split.html?/?q=reference=Gen.1&skipwelcome&secondURL=https://docs.google.com/document/d/1hrMcTGxC1QQphh3oICwyb195gGjlctyUTs5PTlvLCkI/preview" target="_blank">Create your own notes</a></li>
+<li><a href="html/J_AppsHtml/J_Chronology/j_chronologySplit3.html" target="_blank">Chronology</a></li>
+<li><a href="html/reports_by_step.html" target="_blank">Reading Plans</a></li>
+</ul>
+</span>
+<a data-button-name="analysis" data-button-location="navbar" id="stats-icon" style="padding-left:5px" href="javascript:step.util.ui.initSidebar('analysis');" title="Analysis">
+<i class="glyphicon glyphicon-stats"></i><span class="hidden-xs navbarIconDesc">&nbsp;&nbsp;Analysis</span>
+</a>
+<a data-button-name="bookmarks" data-button-location="navbar" id="bookmark-icon" style="padding-left:5px" href="javascript:step.util.ui.initSidebar('history');" title="Bookmarks and recent texts">
+<i class="glyphicon glyphicon-bookmark"></i><span class="hidden-xs navbarIconDesc">&nbsp;Bookmarks</span>
+</a>
+<a data-button-name="fonts" data-button-location="navbar" id="fonts-icon" style="padding-left:5px" href="javascript:step.util.showFontSettings();" title="Font size">
+<span class="largerFont" style="color:white;background:#5E5E5E;font-size:18px">A</span>
+<span class="hidden-xs navbarIconDesc">&nbsp;Font</span>
+</a>
+<a data-button-name="grammar" data-button-location="navbar" id="colorgrammar-icon" style="padding-left:5px" href="javascript:step.util.ui.initSidebar('color');" title="Grammar">
+<span class="largerFont" style="background:url(/images/wave.png) repeat-x 100% 100%;font-size:18px;padding-bottom:7px">G</span>
+<span class="largerFont hidden-xs hidden-sm navbarIconDesc" style="margin-left:-2">rammar</span>
+</a>
+<a id="examples-icon1" style="padding-left:5px" class="navbarIconDesc hidden-sm hideen-md hidden-lg" href="javascript:step.util.ui.showTutorial();" title="Frequently asked questions">
+<i style="vertical-align:middle" class="glyphicon glyphicon-question-sign hidden-sm hidden-md hidden-lg"></i>
+</a>
+<span data-button-name="languages" data-button-location="navbar" class="navbar-collapse collapse">
+<span class="dropdown">
+<a id="languages-icon" style="padding-left:5px" class="dropdown-toggle extrapad-xs" data-toggle="dropdown" title="Language">
+<i class="glyphicon icon-language">
+<svg xmlns="http://www.w3.org/2000/svg" height="22" width="22" viewBox="0 0 24 24">
+<path d="M0 0h24v24H0z" fill="none"/>
+<path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+</svg>
+</i>
+<span class="navbarIconDesc">Language</span>
+</a>
+<ul id="languageMenu" class="kolumny pull-right dropdown-menu">
+<li><a href="http://crowdin.net/project/step" target="_new">Help translate STEP into your language.</a></li>
+</ul>
+</span>
+<a data-button-name="faq" data-button-location="navbar" id="examples-icon2" class="hidden-xs" style="padding-left:5px" href="javascript:step.util.ui.showTutorial();" title="Frequently asked questions">
+<i class="glyphicon glyphicon-question-sign hidden-xs"></i><span class="hidden-xs hidden-sm navbarIconDesc">&nbsp;FAQ</span>
+</a>
+<span class="dropdown">
+<a id="more-icon" style="padding-left:5px" class="dropdown-toggle helpMenuTrigger" data-toggle="dropdown" title="Help">
+<i class="glyphicon glyphicon-option-vertical"></i><span style="vertical-align:bottom;line-height:10px" class="navbarIconDesc">More</span>
+</a>
+<ul class="dropdown-menu pull-right helpMenu" dir="ltr">
+<!-- <li class="quick_tutorial"><a href="javascript:void(0)" name="TUTORIAL">Quick tryout links</a></li> -->
+<li class="extrapad-other"><a href="https://www.stepbible.org/videos" target="_blank">Video demonstrations</a></li>
+<li><a href="J_Apps/J_UserGuide/application.html" target="_blank">Guide & Instructions</a></li>
+<li class="available_bibles_and_commentaries"><a href="/versions.jsp" target="_blank" name="AVAILABLE_BIBLES_AND_COMMENTARIES">Available Bibles etc</a></li>
+<li><a href="/setup.jsp">Install more Bibles...</a></li>
+<li class="classicalUI"><a href="javascript:void(0)">Classical interface&nbsp;<span id="classicalUICheck" class="glyphicon glyphicon-check" style="font-size:11px"></span></a></li>
+<li class="resetEverything"><a href="javascript:void(0)">Reset everything</a></li>
+<li><a href="J_Apps/J_UserGuide/application.html?page=volunteers" target="_blank">How to help</a></li>
+<li><a target="_new" href="J_Apps/J_UserGuide/application.html?page=copyrights-licences" name="COPYRIGHT">Copyright & licenses</a></li>
+<li class="aboutModalTrigger"><a href="javascript:void(0)" name="ABOUT">About...</a></li>
+<li><a href="/shutdown.jsp">Exit</a></li>
+</ul>
+</span>
+</span>
+</div>
+</span>
+<form role="form">
+<div class="input-group" id="top_input_area" style="display:none">
+<input id="masterSearch" type="text" class="form-control input-lg">
+<span class="input-group-btn findButton">
+<span>Search</span><i class="find glyphicon glyphicon-search"></i>
+</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="mainPanel row row-offcanvas">
+<div class="" id='columnHolder'>
+<div class="col-sm-6 col-xs-12 column">
+<div class="passageContainer active" passage-id=0>
+<div class="passageText ui-widget">
+<div class="passageOptionsGroup">
+<div class="pull-right">
+<span class="nextPreviousChapterGroup"
+style="display: none">
+<a class="previousChapter" href="/?q="
+title="Displays the previous chapter">
+<i class="glyphicon glyphicon-arrow-left"></i></a>
+<a class="nextChapter" href="/?q="
+title='Displays the next chapter'>
+<i class="glyphicon glyphicon-arrow-right"></i>
+</a>
+</span>
+<span class=" hidden-xs">
+<a id="resizeButton" class="resizePanel" title="Increase size of panel" style="display:none">
+<i class="glyphicon glyphicon-resize-full" style="display:inline"></i>
+<i class="glyphicon glyphicon-resize-small" style="display:none"></i>
+</a>
+</span>
+<span class="dropdown copyDropdown" style="background-color:var(--clrBackground)"
+data-button-name="copy" data-button-location="panel"></span>
+<span class="dropdown settingsDropdown" style="background-color:var(--clrBackground)">
+<a class="dropdown-toggle showSettings" data-toggle="dropdown"
+title="Options">
+<i class="glyphicon glyphicon-cog"></i>
+</a>
+</span>
+<a class="openNewPanel hidden-xs" title="New panel">
+<i class="glyphicon glyphicon-plus"></i>
+</a>
+<a class="closeColumn disabled hidden-xs" title="Close">
+<i class="glyphicon glyphicon-remove"></i>
+</a>
+</div>
+<div class="resultsLabel pull-right" style="margin-right: 5px">
+281 verses</div>
+</div>
+<div class="passageContent" itemprop="text">
+<span id="srchRslts">
+<div class="searchResults">
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Gen.27.4' class='verseLink'><span class='verseNumber'>Gen 27:4</span></a> <span morph='strongMorph:TH8798' strong='H6213H'>And make</span> <span strong='H4303'>me savoury meat</span>, <span strong='H0834A'>such as</span> <span morph='strongMorph:TH8804' strong='H0157G'>I love</span>, <span morph='strongMorph:TH8685' strong='H0935P'>and bring</span> <span><em>it</em></span> <span morph='strongMorph:TH8799' strong='H0398'>to me, that I may eat</span>; <span strong='H5315I'>that my soul</span> <span morph='strongMorph:TH8762' strong='H1288'>may bless</span> <span strong='H2962'>thee before</span> <span morph='strongMorph:TH8799' strong='H4191'>I die</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Gen.29.20' class='verseLink'><span class='verseNumber'>Gen 29:20</span></a> <span strong='H3290'>And Jacob</span> <span morph='strongMorph:TH8799' strong='H5647G'>served</span> <span strong='H7651'>seven</span> <span strong='H8141'>years</span> <span strong='H7354'>for Rachel</span>; <span strong='H5869I'>and they seemed</span> unto him <span><em>but</em></span> <span strong='H0259'>a few</span> <span strong='H3117G'>days</span>, <span strong='H0160'>for the love he had</span> to her.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Gen.29.32' class='verseLink'><span class='verseNumber'>Gen 29:32</span></a> <span strong='H3812'>And Leah</span> <span morph='strongMorph:TH8799' strong='H2029'>conceived</span>, <span morph='strongMorph:TH8799' strong='H3205'>and bare</span> <span strong='H1121A'>a son</span>, <span morph='strongMorph:TH8799' strong='H7121H'>and she called</span> <span strong='H8034'>his name</span> <span strong='H7205'>Reuben</span>: <span strong='H3588A'>for</span> <span morph='strongMorph:TH8804' strong='H0559'>she said</span>, <span strong='H3588A'>Surely</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8804' strong='H7200G'>hath looked</span> <span strong='H6040'>upon my affliction</span>; <span strong='H3588A'>now therefore</span> <span strong='H0376H'>my husband</span> <span morph='strongMorph:TH8799' strong='H0157G'>will love</span> me. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Exod.20.6' class='verseLink'><span class='verseNumber'>Exo 20:6</span></a> <span morph='strongMorph:TH8802' strong='H6213A'>And shewing</span> <span strong='H2617A'>mercy</span> <span strong='H0505G'>unto thousands</span> <span morph='strongMorph:TH8802' strong='H0157G'>of them that love</span> <span morph='strongMorph:TH8802' strong='H8104G'>me, and keep</span> <span strong='H4687'>my commandments</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Exod.21.5' class='verseLink'><span class='verseNumber'>Exo 21:5</span></a> <span strong='H5650'>And if the servant</span> <span morph='strongMorph:TH8800' strong='H0559'>shall plainly</span> <span morph='strongMorph:TH8799' strong='H0559'>say</span>, <span morph='strongMorph:TH8804' strong='H0157G'>I love</span> <span strong='H0113'>my master</span>, <span strong='H0802H'>my wife</span>, <span strong='H1121A'>and my children</span>; <span morph='strongMorph:TH8799' strong='H3318G'>I will not go out</span> <span strong='H2670'>free</span>: </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Lev.19.18' class='verseLink'><span class='verseNumber'>Lev 19:18</span></a> <span morph='strongMorph:TH8799' strong='H5358'>Thou shalt not avenge</span>, <span morph='strongMorph:TH8799' strong='H5201'>nor bear any grudge</span> <span strong='H1121A'>against the children</span> <span strong='H5971A'>of thy people</span>, <span morph='strongMorph:TH8804' strong='H0157G'>but thou shalt love</span> <span strong='H7453'>thy neighbour</span> <span strong='H3644G'>as thyself</span>: I <span><em>am</em></span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Lev.19.34' class='verseLink'><span class='verseNumber'>Lev 19:34</span></a> <span><em>But</em></span> <span strong='H1616'>the stranger</span> <span morph='strongMorph:TH8802' strong='H1481A'>that dwelleth</span> <span strong='H0249'>with you shall be unto you as one born</span> <span morph='strongMorph:TH8804' strong='H0157G'>among you, and thou shalt love</span> <span strong='H1616'>him as thyself; for ye were strangers</span> <span strong='H0776G'>in the land</span> <span strong='H4714G'>of Egypt</span>: I <span><em>am</em></span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.5.10' class='verseLink'><span class='verseNumber'>Deu 5:10</span></a> <span morph='strongMorph:TH8802' strong='H6213A'>And shewing</span> <span strong='H2617A'>mercy</span> <span strong='H0505G'>unto thousands</span> <span morph='strongMorph:TH8802' strong='H0157G'>of them that love</span> <span morph='strongMorph:TH8802' strong='H8104G'>me and keep</span> <span strong='H4687'>my commandments</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.6.5' class='verseLink'><span class='verseNumber'>Deu 6:5</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>And thou shalt love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span> <span strong='H3824'>with all thine heart</span>, <span strong='H5315G'>and with all thy soul</span>, <span strong='H3966'>and with all thy might</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.7.7' class='verseLink'><span class='verseNumber'>Deu 7:7</span></a> <span strong='H3068G'>The <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8804' strong='H2836A'>did not set his love</span> <span morph='strongMorph:TH8799' strong='H0977'>upon you, nor choose</span> <span strong='H7230'>you, because ye were more</span> <span strong='H5971A'>in number than any people</span>; for ye <span><em>were</em></span> <span strong='H4592'>the fewest</span> <span strong='H5971A'>of all people</span>:</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.7.9' class='verseLink'><span class='verseNumber'>Deu 7:9</span></a> <span morph='strongMorph:TH8804' strong='H3045'>Know</span> <span strong='H3068G'>therefore that the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span>, he <span><em>is</em></span> <span strong='H0430G'>God</span>, <span morph='strongMorph:TH8737' strong='H0539'>the faithful</span> <span strong='H0410G'>God</span>, <span morph='strongMorph:TH8802' strong='H8104G'>which keepeth</span> <span strong='H1285'>covenant</span> <span strong='H2617A'>and mercy</span> <span morph='strongMorph:TH8802' strong='H0157G'>with them that love</span> <span morph='strongMorph:TH8802' strong='H8104G'>him and keep</span> <span strong='H4687'>his commandments</span> <span strong='H0505G'>to a thousand</span> <span strong='H1755'>generations</span>;</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.7.13' class='verseLink'><span class='verseNumber'>Deu 7:13</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>And he will love</span> <span morph='strongMorph:TH8765' strong='H1288'>thee, and bless</span> <span morph='strongMorph:TH8689' strong='H7235A'>thee, and multiply</span> <span morph='strongMorph:TH8765' strong='H1288'>thee: he will also bless</span> <span strong='H6529'>the fruit</span> <span strong='H0990H'>of thy womb</span>, <span strong='H6529'>and the fruit</span> <span strong='H0127G'>of thy land</span>, <span strong='H1715'>thy corn</span>, <span strong='H8492'>and thy wine</span>, <span strong='H3323'>and thine oil</span>, <span strong='H7698'>the increase</span> <span strong='H0504'>of thy kine</span>, <span strong='H6251'>and the flocks</span> <span strong='H6629G'>of thy sheep</span>, <span strong='H0127G'>in the land</span> <span morph='strongMorph:TH8738' strong='H7650'>which he sware</span> <span strong='H0001G'>unto thy fathers</span> <span morph='strongMorph:TH8800' strong='H5414G'>to give</span> thee.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.10.12' class='verseLink'><span class='verseNumber'>Deu 10:12</span></a> <span strong='H3478'>And now, Israel</span>, <span strong='H3068G'>what doth the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span> <span morph='strongMorph:TH8802' strong='H7592'>require</span> <span morph='strongMorph:TH8800' strong='H3372H'>of thee, but to fear</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span>, <span morph='strongMorph:TH8800' strong='H3212'>to walk</span> <span strong='H1870G'>in all his ways</span>, <span morph='strongMorph:TH8800' strong='H0157G'>and to love</span> <span morph='strongMorph:TH8800' strong='H5647G'>him, and to serve</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span> <span strong='H3824'>with all thy heart</span> <span strong='H5315G'>and with all thy soul</span>,</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.10.15' class='verseLink'><span class='verseNumber'>Deu 10:15</span></a> <span strong='H3068G'>Only the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8804' strong='H2836A'>had a delight</span> <span strong='H0001G'>in thy fathers</span> <span morph='strongMorph:TH8800' strong='H0157G'>to love</span> <span morph='strongMorph:TH8799' strong='H0977'>them, and he chose</span> <span strong='H2233H'>their seed</span> <span strong='H0310A'>after</span> them, <span><em>even</em></span> <span strong='H5971A'>you above all people</span>, as <span><em>it is</em></span> <span strong='H3117L'>this day</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.10.19' class='verseLink'><span class='verseNumber'>Deu 10:19</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>Love</span> <span strong='H1616'>ye therefore the stranger</span>: <span strong='H1616'>for ye were strangers</span> <span strong='H0776G'>in the land</span> <span strong='H4714G'>of Egypt</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.11.1' class='verseLink'><span class='verseNumber'>Deu 11:1</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>Therefore thou shalt love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span>, <span morph='strongMorph:TH8804' strong='H8104G'>and keep</span> <span strong='H4931'>his charge</span>, <span strong='H2708'>and his statutes</span>, <span strong='H4941G'>and his judgments</span>, <span strong='H4687'>and his commandments</span>, <span strong='H3117K'>alway</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.11.13' class='verseLink'><span class='verseNumber'>Deu 11:13</span></a> <span morph='strongMorph:TH8799' strong='H8085H'>And it shall come to pass, if ye shall hearken</span> <span morph='strongMorph:TH8800' strong='H8085H'>diligently</span> <span strong='H4687'>unto my commandments</span> <span morph='strongMorph:TH8764' strong='H6680'>which I command</span> <span strong='H3117G'>you this day</span>, <span morph='strongMorph:TH8800' strong='H0157G'>to love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span>, <span morph='strongMorph:TH8800' strong='H5647G'>and to serve</span> <span strong='H3824'>him with all your heart</span> <span strong='H5315G'>and with all your soul</span>,</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.11.22' class='verseLink'><span class='verseNumber'>Deu 11:22</span></a> <span morph='strongMorph:TH8800' strong='H8104J'>For if ye shall diligently</span> <span morph='strongMorph:TH8799' strong='H8104G'>keep</span> <span strong='H4687'>all these commandments</span> <span morph='strongMorph:TH8764' strong='H6680'>which I command</span> <span morph='strongMorph:TH8800' strong='H6213A'>you, to do</span> <span morph='strongMorph:TH8800' strong='H0157G'>them, to love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span>, <span morph='strongMorph:TH8800' strong='H3212'>to walk</span> <span strong='H1870G'>in all his ways</span>, <span morph='strongMorph:TH8800' strong='H1692'>and to cleave</span> unto him;</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.13.3' class='verseLink'><span class='verseNumber'>Deu 13:3</span></a> <span morph='strongMorph:TH8799' strong='H8085G'>Thou shalt not hearken</span> <span strong='H1697G'>unto the words</span> <span strong='H5030'>of that prophet</span>, <span morph='strongMorph:TH8802' strong='H2492B'>or that dreamer</span> <span strong='H2472'>of dreams</span>: <span strong='H3068G'>for the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span> <span morph='strongMorph:TH8764' strong='H5254G'>proveth</span> <span morph='strongMorph:TH8800' strong='H3045'>you, to know</span> <span strong='H3426'>whether ye</span> <span morph='strongMorph:TH8802' strong='H0157G'>love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span> <span strong='H3824'>with all your heart</span> <span strong='H5315G'>and with all your soul</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.19.9' class='verseLink'><span class='verseNumber'>Deu 19:9</span></a> <span morph='strongMorph:TH8799' strong='H8104J'>If thou shalt keep</span> <span strong='H4687'>all these commandments</span> <span morph='strongMorph:TH8800' strong='H6213A'>to do</span> <span morph='strongMorph:TH8764' strong='H6680'>them, which I command</span> <span strong='H3117G'>thee this day</span>, <span morph='strongMorph:TH8800' strong='H0157G'>to love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span>, <span morph='strongMorph:TH8800' strong='H3212'>and to walk</span> <span strong='H3117L'>ever</span> <span strong='H1870G'>in his ways</span>; <span morph='strongMorph:TH8804' strong='H3254H'>then shalt thou add</span> <span strong='H7969'>three</span> <span strong='H5892B'>cities</span> <span strong='H7969'>more for thee, beside these three</span>:</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.30.6' class='verseLink'><span class='verseNumber'>Deu 30:6</span></a> <span strong='H3068G'>And the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span> <span morph='strongMorph:TH8804' strong='H4135A'>will circumcise</span> <span strong='H3824'>thine heart</span>, <span strong='H3824'>and the heart</span> <span strong='H2233H'>of thy seed</span>, <span morph='strongMorph:TH8800' strong='H0157G'>to love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span> <span strong='H3824'>with all thine heart</span>, <span strong='H5315G'>and with all thy soul</span>, <span strong='H2416E'>that thou mayest live</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.30.16' class='verseLink'><span class='verseNumber'>Deu 30:16</span></a> <span morph='strongMorph:TH8764' strong='H6680'>In that I command</span> <span strong='H3117G'>thee this day</span> <span morph='strongMorph:TH8800' strong='H0157G'>to love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span>, <span morph='strongMorph:TH8800' strong='H3212'>to walk</span> <span strong='H1870G'>in his ways</span>, <span morph='strongMorph:TH8800' strong='H8104G'>and to keep</span> <span strong='H4687'>his commandments</span> <span strong='H2708'>and his statutes</span> <span strong='H4941G'>and his judgments</span>, <span morph='strongMorph:TH8804' strong='H2421'>that thou mayest live</span> <span morph='strongMorph:TH8804' strong='H7235A'>and multiply</span>: <span strong='H3068G'>and the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span> <span morph='strongMorph:TH8765' strong='H1288'>shall bless</span> <span strong='H0776G'>thee in the land</span> <span morph='strongMorph:TH8802' strong='H0935G'>whither thou goest</span> <span morph='strongMorph:TH8800' strong='H3423H'>to possess</span> it.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Deut.30.20' class='verseLink'><span class='verseNumber'>Deu 30:20</span></a> <span morph='strongMorph:TH8800' strong='H0157G'>That thou mayest love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>thy God</span>, <span><em>and</em></span> <span morph='strongMorph:TH8800' strong='H8085H'>that thou mayest obey</span> <span strong='H6963A'>his voice</span>, <span morph='strongMorph:TH8800' strong='H1692'>and that thou mayest cleave</span> unto him: for he <span><em>is</em></span> <span strong='H2416E'>thy life</span>, <span strong='H0753'>and the length</span> <span strong='H3117G'>of thy days</span>: <span morph='strongMorph:TH8800' strong='H3427'>that thou mayest dwell</span> <span strong='H0127G'>in the land</span> <span strong='H3068G'>which the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8738' strong='H7650'>sware</span> <span strong='H0001G'>unto thy fathers</span>, <span strong='H0085'>to Abraham</span>, <span strong='H3327'>to Isaac</span>, <span strong='H3290'>and to Jacob</span>, <span morph='strongMorph:TH8800' strong='H5414G'>to give</span> them. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Josh.22.5' class='verseLink'><span class='verseNumber'>Jos 22:5</span></a> <span strong='H3966'>But take diligent</span> <span morph='strongMorph:TH8798' strong='H8104J'>heed</span> <span morph='strongMorph:TH8800' strong='H6213A'>to do</span> <span strong='H4687'>the commandment</span> <span strong='H8451'>and the law</span>, <span strong='H4872'>which Moses</span> <span strong='H5650'>the servant</span> <span strong='H3068G'>of the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8765' strong='H6680'>charged</span> <span morph='strongMorph:TH8800' strong='H0157G'>you, to love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span>, <span morph='strongMorph:TH8800' strong='H3212'>and to walk</span> <span strong='H1870G'>in all his ways</span>, <span morph='strongMorph:TH8800' strong='H8104G'>and to keep</span> <span strong='H4687'>his commandments</span>, <span morph='strongMorph:TH8800' strong='H1692'>and to cleave</span> <span morph='strongMorph:TH8800' strong='H5647H'>unto him, and to serve</span> <span strong='H3824'>him with all your heart</span> <span strong='H5315G'>and with all your soul</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Josh.23.11' class='verseLink'><span class='verseNumber'>Jos 23:11</span></a> <span strong='H3966'>Take good</span> <span morph='strongMorph:TH8738' strong='H8104J'>heed</span> <span strong='H5315I'>therefore unto yourselves</span>, <span morph='strongMorph:TH8800' strong='H0157G'>that ye love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span strong='H0430G'>your God</span>. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Judg.5.31' class='verseLink'><span class='verseNumber'>Judg 5:31</span></a> <span morph='strongMorph:TH8802' strong='H0341'>So let all thine enemies</span> <span morph='strongMorph:TH8799' strong='H0006'>perish</span>, <span strong='H3068G'>O <span class='small-caps'>Lord</span></span>: but <span><em>let</em></span> <span morph='strongMorph:TH8802' strong='H0157H'>them that love</span> him <span><em>be</em></span> <span strong='H8121'>as the sun</span> <span morph='strongMorph:TH8800' strong='H3318K'>when he goeth forth</span> <span strong='H1369'>in his might</span>. <span strong='H0776G'>And the land</span> <span morph='strongMorph:TH8799' strong='H8252'>had rest</span> <span strong='H0705'>forty</span> <span strong='H8141'>years</span>. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Judg.16.15' class='verseLink'><span class='verseNumber'>Judg 16:15</span></a> <span morph='strongMorph:TH8799' strong='H0559'>And she said</span> <span strong='H0349A'>unto him, How</span> <span morph='strongMorph:TH8799' strong='H0559'>canst thou say</span>, <span morph='strongMorph:TH8804' strong='H0157G'>I love</span> <span strong='H3820A'>thee, when thine heart</span> <span><em>is</em></span> <span morph='strongMorph:TH8765' strong='H2048B'>not with me? thou hast mocked</span> <span strong='H7969'>me these three</span> <span strong='H6471'>times</span>, <span morph='strongMorph:TH8689' strong='H5046'>and hast not told</span> <span strong='H1419A'>me wherein thy great</span> <span strong='H3581B'>strength</span> <span><em>lieth</em></span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='1Sam.18.22' class='verseLink'><span class='verseNumber'>1Sa 18:22</span></a> <span strong='H7586G'>And Saul</span> <span morph='strongMorph:TH8762' strong='H6680'>commanded</span> <span strong='H5650'>his servants</span>, <span><em>saying</em></span>, <span morph='strongMorph:TH8761' strong='H1696G'>Commune</span> <span strong='H1732'>with David</span> <span strong='H3909'>secretly</span>, <span morph='strongMorph:TH8800' strong='H0559'>and say</span>, <span strong='H4428G'>Behold, the king</span> <span morph='strongMorph:TH8804' strong='H2654A'>hath delight</span> <span strong='H5650'>in thee, and all his servants</span> <span morph='strongMorph:TH8804' strong='H0157G'>love</span> <span strong='H4428G'>thee: now therefore be the king’s</span> <span morph='strongMorph:TH8690' strong='H2859B'>son in law</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='2Sam.1.26' class='verseLink'><span class='verseNumber'>2Sa 1:26</span></a> <span morph='strongMorph:TH8804' strong='H6887B'>I am distressed</span> <span strong='H0251I'>for thee, my brother</span> <span strong='H3083H'>Jonathan</span>: <span strong='H3966'>very</span> <span morph='strongMorph:TH8804' strong='H5276'>pleasant</span> <span strong='H0160'>hast thou been unto me: thy love</span> <span morph='strongMorph:TH8738' strong='H6381'>to me was wonderful</span>, <span strong='H0160'>passing the love</span> <span strong='H0802G'>of women</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='2Sam.13.4' class='verseLink'><span class='verseNumber'>2Sa 13:4</span></a> <span morph='strongMorph:TH8799' strong='H0559'>And he said</span> unto him, Why <span><em>art</em></span> thou, <span><em>being</em></span> <span strong='H4428G'>the king’s</span> <span strong='H1121A'>son</span>, <span strong='H1800'>lean</span> <span strong='H1242'>from day</span> <span strong='H1242'>to day</span>? <span morph='strongMorph:TH8686' strong='H5046'>wilt thou not tell</span> <span strong='H0550G'>me? And Amnon</span> <span morph='strongMorph:TH8799' strong='H0559'>said</span> <span morph='strongMorph:TH8802' strong='H0157G'>unto him, I love</span> <span strong='H8559H'>Tamar</span>, <span strong='H0251G'>my brother</span> <span strong='H0053'>Absalom’s</span> <span strong='H0269'>sister</span>.  </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='2Sam.13.15' class='verseLink'><span class='verseNumber'>2Sa 13:15</span></a> <span strong='H0550G'>Then Amnon</span> <span morph='strongMorph:TH8799' strong='H8130'>hated</span> <span strong='H1419A H3966'>her exceedingly</span>; <span strong='H8135'>so that the hatred</span> <span morph='strongMorph:TH8804' strong='H8130'>wherewith he hated</span> her <span><em>was</em></span> <span strong='H1419A'>greater</span> <span strong='H0160'>than the love</span> <span morph='strongMorph:TH8804' strong='H0157G'>wherewith he had loved</span> <span strong='H0550G'>her. And Amnon</span> <span morph='strongMorph:TH8799' strong='H0559'>said</span> <span morph='strongMorph:TH8798' strong='H6965B'>unto her, Arise</span>, <span morph='strongMorph:TH8798' strong='H3212'>be gone</span>. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='1Kgs.11.2' class='verseLink'><span class='verseNumber'>1Ki 11:2</span></a> <span strong='H1471A'>Of the nations</span> <span><em>concerning</em></span> <span strong='H3068G'>which the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8804' strong='H0559'>said</span> <span strong='H1121G'>unto the children</span> <span strong='H3478'>of Israel</span>, <span morph='strongMorph:TH8799' strong='H0935L'>Ye shall not go in</span> <span morph='strongMorph:TH8799' strong='H0935L'>to them, neither shall they come in</span> unto you: <span><em>for</em></span> <span strong='H0403'>surely</span> <span morph='strongMorph:TH8686' strong='H5186'>they will turn away</span> <span strong='H3824'>your heart</span> <span strong='H0310A'>after</span> <span strong='H0430J'>their gods</span>: <span strong='H8010'>Solomon</span> <span morph='strongMorph:TH8804' strong='H1692'>clave</span> <span morph='strongMorph:TH8800' strong='H0157G'>unto these in love</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='2Chr.19.2' class='verseLink'><span class='verseNumber'>2Ch 19:2</span></a> <span strong='H3058G'>And Jehu</span> <span strong='H1121A'>the son</span> <span strong='H2607G'>of Hanani</span> <span strong='H2374'>the seer</span> <span morph='strongMorph:TH8799' strong='H3318G'>went out</span> <span strong='H6440G'>to meet</span> <span morph='strongMorph:TH8799' strong='H0559'>him, and said</span> <span strong='H4428G'>to king</span> <span strong='H3092I'>Jehoshaphat</span>, <span morph='strongMorph:TH8800' strong='H5826'>Shouldest thou help</span> <span strong='H7563'>the ungodly</span>, <span morph='strongMorph:TH8799' strong='H0157G'>and love</span> <span morph='strongMorph:TH8802' strong='H8130'>them that hate</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span>? <span strong='H2063'>therefore</span> <span><em>is</em></span> <span strong='H7110A'>wrath</span> <span strong='H6440G'>upon thee from before</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Neh.1.5' class='verseLink'><span class='verseNumber'>Neh 1:5</span></a> <span morph='strongMorph:TH8799' strong='H0559'>And said</span>, <span strong='H0577'>I beseech</span> <span strong='H3068G'>thee, O <span class='small-caps'>Lord</span></span> <span strong='H0430G'>God</span> <span strong='H8064'>of heaven</span>, <span strong='H1419A'>the great</span> <span morph='strongMorph:TH8737' strong='H3372H'>and terrible</span> <span strong='H0410G'>God</span>, <span morph='strongMorph:TH8802' strong='H8104G'>that keepeth</span> <span strong='H1285'>covenant</span> <span strong='H2617A'>and mercy</span> <span morph='strongMorph:TH8802' strong='H0157G'>for them that love</span> <span morph='strongMorph:TH8802' strong='H8104G'>him and observe</span> <span strong='H4687'>his commandments</span>:</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.4.2' class='verseLink'><span class='verseNumber'>Psa 4:2</span></a> <span strong='H1121G'>O ye sons</span> <span strong='H0376G'>of men</span>, <span strong='H5704'>how long</span> <span><em>will ye turn</em></span> <span strong='H3519'>my glory</span> <span strong='H3639'>into shame</span>? <span><em>how long</em></span> <span morph='strongMorph:TH8799' strong='H0157G'>will ye love</span> <span strong='H7385'>vanity</span>, <span><em>and</em></span> <span morph='strongMorph:TH8762' strong='H1245'>seek</span> <span strong='H3577'>after leasing</span>? <span strong='H5542'>Selah</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.5.11' class='verseLink'><span class='verseNumber'>Psa 5:11</span></a> <span morph='strongMorph:TH8802' strong='H2620'>But let all those that put their trust</span> <span morph='strongMorph:TH8799' strong='H8055'>in thee rejoice</span>: <span strong='H5769G'>let them ever</span> <span morph='strongMorph:TH8762' strong='H7442B'>shout for joy</span>, <span morph='strongMorph:TH8686' strong='H5526B'>because thou defendest</span> <span morph='strongMorph:TH8802' strong='H0157G'>them: let them also that love</span> <span strong='H8034'>thy name</span> <span morph='strongMorph:TH8799' strong='H5970'>be joyful</span> in thee. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><h3 class='psalmHeading'><span morph='strongMorph:TH8764' strong='H5329'>To the chief Musician</span>, <span><em>A Psalm</em></span> <span strong='H1732'>of David</span>, <span strong='H5650'>the servant</span> <span strong='H3068G'>of the <span class='small-caps'>Lord</span></span>, <span morph='strongMorph:TH8765' strong='H1696G'>who spake</span> <span strong='H3068G'>unto the <span class='small-caps'>Lord</span></span> <span strong='H1697G'>the words</span> <span strong='H7892A'>of this song</span> <span strong='H3117G'>in the day</span> <span><em>that</em></span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8689' strong='H5337'>delivered</span> <span strong='H3709G'>him from the hand</span> <span morph='strongMorph:TH8802' strong='H0341'>of all his enemies</span>, <span strong='H3027G'>and from the hand</span> <span strong='H7586G'>of Saul</span>: <span morph='strongMorph:TH8799' strong='H0559'>And he said</span>,</h3><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.18.1' class='verseLink'><span class='verseNumber'>Psa 18:1</span></a> <span morph='strongMorph:TH8799' strong='H7355'>I will love</span> <span strong='H3068G'>thee, O <span class='small-caps'>Lord</span></span>, <span strong='H2391'>my strength</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.31.23' class='verseLink'><span class='verseNumber'>Psa 31:23</span></a> <span morph='strongMorph:TH8798' strong='H0157G'>O love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span>, <span strong='H2623'>all ye his saints</span>: <span><em>for</em></span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8802' strong='H5341'>preserveth</span> <span morph='strongMorph:TH8803' strong='H0539'>the faithful</span>, <span strong='H3499A'>and plentifully</span> <span morph='strongMorph:TH8764' strong='H7999A'>rewardeth</span> <span strong='H1346'>the proud</span> <span morph='strongMorph:TH8802' strong='H6213A'>doer</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.40.16' class='verseLink'><span class='verseNumber'>Psa 40:16</span></a> <span morph='strongMorph:TH8764' strong='H1245'>Let all those that seek</span> <span morph='strongMorph:TH8799' strong='H7797'>thee rejoice</span> <span morph='strongMorph:TH8799' strong='H8055'>and be glad</span> <span morph='strongMorph:TH8802' strong='H0157G'>in thee: let such as love</span> <span strong='H8668G'>thy salvation</span> <span morph='strongMorph:TH8799' strong='H0559'>say</span> <span strong='H8548'>continually</span>, <span strong='H3068G'>The <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8799' strong='H1431'>be magnified</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.69.36' class='verseLink'><span class='verseNumber'>Psa 69:36</span></a> <span strong='H2233H'>The seed</span> <span strong='H5650'>also of his servants</span> <span morph='strongMorph:TH8799' strong='H5157'>shall inherit</span> <span morph='strongMorph:TH8802' strong='H0157G'>it: and they that love</span> <span strong='H8034'>his name</span> <span morph='strongMorph:TH8799' strong='H7931'>shall dwell</span> therein. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.70.4' class='verseLink'><span class='verseNumber'>Psa 70:4</span></a> <span morph='strongMorph:TH8764' strong='H1245'>Let all those that seek</span> <span morph='strongMorph:TH8799' strong='H7797'>thee rejoice</span> <span morph='strongMorph:TH8799' strong='H8055'>and be glad</span> <span morph='strongMorph:TH8802' strong='H0157G'>in thee: and let such as love</span> <span strong='H3444'>thy salvation</span> <span morph='strongMorph:TH8799' strong='H0559'>say</span> <span strong='H8548'>continually</span>, <span strong='H0430G'>Let God</span> <span morph='strongMorph:TH8799' strong='H1431'>be magnified</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.91.14' class='verseLink'><span class='verseNumber'>Psa 91:14</span></a> <span morph='strongMorph:TH8804' strong='H2836A'>Because he hath set his love</span> <span morph='strongMorph:TH8762' strong='H6403'>upon me, therefore will I deliver</span> <span morph='strongMorph:TH8762' strong='H7682'>him: I will set him on high</span>, <span morph='strongMorph:TH8804' strong='H3045'>because he hath known</span> <span strong='H8034'>my name</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.97.10' class='verseLink'><span class='verseNumber'>Psa 97:10</span></a> <span morph='strongMorph:TH8802' strong='H0157G'>Ye that love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span>, <span morph='strongMorph:TH8798' strong='H8130'>hate</span> <span strong='H7451B'>evil</span>: <span morph='strongMorph:TH8802' strong='H8104H'>he preserveth</span> <span strong='H5315H'>the souls</span> <span strong='H2623'>of his saints</span>; <span morph='strongMorph:TH8686' strong='H5337'>he delivereth</span> <span strong='H3027H'>them out of the hand</span> <span strong='H7563'>of the wicked</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.109.4' class='verseLink'><span class='verseNumber'>Psa 109:4</span></a> <span strong='H0160'>For my love</span> <span morph='strongMorph:TH8799' strong='H7853'>they are my adversaries</span>: but I <span><em>give myself unto</em></span> <span strong='H8605'>prayer</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.109.5' class='verseLink'><span class='verseNumber'>Psa 109:5</span></a> <span morph='strongMorph:TH8799' strong='H7760H'>And they have rewarded</span> <span strong='H7451I'>me evil</span> <span strong='H2896C'>for good</span>, <span strong='H8135'>and hatred</span> <span strong='H0160'>for my love</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.116.1' class='verseLink'><span class='verseNumber'>Psa 116:1</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>I love</span> <span strong='H3068G'>the <span class='small-caps'>Lord</span></span>, <span morph='strongMorph:TH8799' strong='H8085G'>because he hath heard</span> <span strong='H6963A'>my voice</span> <span><em>and</em></span> <span strong='H8469'>my supplications</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><h3 class='canonicalHeading acrostic'><em class='foreign'> מ MEM.</em></h3> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.97' class='verseLink'><span class='verseNumber'>Psa 119:97</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>O how love I</span> <span strong='H8451'>thy law</span>! it <span><em>is</em></span> <span strong='H7881'>my meditation</span> <span strong='H3117G'>all the day</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><h3 class='canonicalHeading acrostic'><em class='foreign'> ס SAMECH.</em></h3> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.113' class='verseLink'><span class='verseNumber'>Psa 119:113</span></a> <span morph='strongMorph:TH8804' strong='H8130'>I hate</span> <span><em>vain</em></span> <span strong='H5588'>thoughts</span>: <span strong='H8451'>but thy law</span> <span morph='strongMorph:TH8804' strong='H0157G'>do I love</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.119' class='verseLink'><span class='verseNumber'>Psa 119:119</span></a> <span morph='strongMorph:TH8689' strong='H7673A'>Thou puttest away</span> <span strong='H7563'>all the wicked</span> <span strong='H0776G'>of the earth</span> <span><em>like</em></span> <span strong='H5509'>dross</span>: <span morph='strongMorph:TH8804' strong='H0157G'>therefore I love</span> <span strong='H5713B'>thy testimonies</span>. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.127' class='verseLink'><span class='verseNumber'>Psa 119:127</span></a> <span morph='strongMorph:TH8804' strong='H0157G'>Therefore I love</span> <span strong='H4687'>thy commandments</span> <span strong='H2091'>above gold</span>; <span strong='H6337'>yea, above fine gold</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.132' class='verseLink'><span class='verseNumber'>Psa 119:132</span></a> <span morph='strongMorph:TH8798' strong='H6437G'>Look</span> <span morph='strongMorph:TH8798' strong='H2603A'>thou upon me, and be merciful</span> <span strong='H4941J'>unto me, as thou usest</span> <span morph='strongMorph:TH8802' strong='H0157G'>to do unto those that love</span> <span strong='H8034'>thy name</span>. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.159' class='verseLink'><span class='verseNumber'>Psa 119:159</span></a> <span morph='strongMorph:TH8798' strong='H7200H'>Consider</span> <span morph='strongMorph:TH8804' strong='H0157G'>how I love</span> <span strong='H6490'>thy precepts</span>: <span morph='strongMorph:TH8761' strong='H2421'>quicken</span> <span strong='H3068G'>me, O <span class='small-caps'>Lord</span></span>, <span strong='H2617A'>according to thy lovingkindness</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.163' class='verseLink'><span class='verseNumber'>Psa 119:163</span></a> <span morph='strongMorph:TH8804' strong='H8130'>I hate</span> <span morph='strongMorph:TH8762' strong='H8581'>and abhor</span> <span strong='H8267'>lying</span>: <span><em>but</em></span> <span strong='H8451'>thy law</span> <span morph='strongMorph:TH8804' strong='H0157G'>do I love</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.165' class='verseLink'><span class='verseNumber'>Psa 119:165</span></a> <span strong='H7227A'>Great</span> <span strong='H7965G'>peace</span> <span morph='strongMorph:TH8802' strong='H0157G'>have they which love</span> <span strong='H8451'>thy law</span>: <span strong='H4383'>and nothing shall offend</span> them. </span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.119.167' class='verseLink'><span class='verseNumber'>Psa 119:167</span></a> <span strong='H5315G'>My soul</span> <span morph='strongMorph:TH8804' strong='H8104G'>hath kept</span> <span strong='H5713B'>thy testimonies</span>; <span morph='strongMorph:TH8799' strong='H0157G'>and I love</span> <span strong='H3966'>them exceedingly</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.122.6' class='verseLink'><span class='verseNumber'>Psa 122:6</span></a> <span morph='strongMorph:TH8798' strong='H7592'>Pray</span> <span strong='H7965G'>for the peace</span> <span strong='H3389'>of Jerusalem</span>: <span morph='strongMorph:TH8799' strong='H7951'>they shall prosper</span> <span morph='strongMorph:TH8802' strong='H0157G'>that love</span> thee.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Ps.145.20' class='verseLink'><span class='verseNumber'>Psa 145:20</span></a> <span strong='H3068G'>The <span class='small-caps'>Lord</span></span> <span morph='strongMorph:TH8802' strong='H8104H'>preserveth</span> <span morph='strongMorph:TH8802' strong='H0157G'>all them that love</span> <span strong='H7563'>him: but all the wicked</span> <span morph='strongMorph:TH8686' strong='H8045'>will he destroy</span>.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Prov.1.22' class='verseLink'><span class='verseNumber'>Pro 1:22</span></a> <span strong='H6612A'>How long, ye simple ones</span>, <span morph='strongMorph:TH8799' strong='H0157G'>will ye love</span> <span strong='H6612B'>simplicity</span>? <span morph='strongMorph:TH8801' strong='H3887'>and the scorners</span> <span morph='strongMorph:TH8804' strong='H2530A'>delight</span> <span strong='H3944'>in their scorning</span>, <span strong='H3684'>and fools</span> <span morph='strongMorph:TH8799' strong='H8130'>hate</span> <span strong='H1847'>knowledge</span>?</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Prov.4.6' class='verseLink'><span class='verseNumber'>Pro 4:6</span></a> <span morph='strongMorph:TH8799' strong='H5800A'>Forsake</span> <span morph='strongMorph:TH8799' strong='H8104G'>her not, and she shall preserve</span> <span morph='strongMorph:TH8798' strong='H0157G'>thee: love</span> <span morph='strongMorph:TH8799' strong='H5341'>her, and she shall keep</span> thee.</span> </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="searchResultRow">
+        <div class="searchResultRow">
+            <div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><span lang='en' dir='ltr' class='verse ltrDirection'><a name='Prov.5.19' class='verseLink'><span class='verseNumber'>Pro 5:19</span></a> <span><em>Let her be as</em></span> <span strong='H0158'>the loving</span> <span strong='H0365'>hind</span> <span strong='H2580'>and pleasant</span> <span strong='H3280'>roe</span>; <span strong='H1717'>let her breasts</span> <span morph='strongMorph:TH8762' strong='H7301'>satisfy</span> <span strong='H6256'>thee at all times</span>; <span morph='strongMorph:TH8799' strong='H7686'>and be thou ravished</span> <span strong='H8548'>always</span> <span strong='H0160'>with her love</span>.  </span> </div>
+        </div>
+    </div>
+
+</div>
+</span>
+
+
+
+<div class="copyrightInfo">
+    Copyright information for
+    <a href="/version.jsp?version=KJV" target="_new">KJV</a>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+<div class="hidden-xs col-sm-6 column examplesColumn" dir="ltr">
+</div>
+</div>
+<div class="sidebar-offcanvas" dir="ltr" id="sidebar" style="overflow-y:hidden" role="navigation"></div>
+</div>
+</div>
+<script src="intl/en.VERSION.js" type="text/javascript"></script>
+<!-- Set up some library variables -->
+<script type="text/javascript">
+var step = {};
+if(typeof console === "undefined") {
+console = { log: function(arg, options) { } };
+}
+//patch to make available 'sendAsBinary'
+if (!('sendAsBinary' in XMLHttpRequest.prototype)) {
+XMLHttpRequest.prototype.sendAsBinary = function(string) {
+var bytes = Array.prototype.map.call(string, function(c) {
+return c.charCodeAt(0) & 0xff;
+});
+this.send(new Uint8Array(bytes).buffer);
+};
+}
+//Set up the variables for accessing the server
+STEP_SERVER_BASE_URL = "rest/";
+</script><script type="text/javascript">
+window.tempModel = {
+ "time": 0,
+ "signature": "version=KJV@text=love-NONE---0",
+ "searchType": "TEXT",
+ "masterVersion": "KJV",
+ "extraVersions": "",
+ "interlinearMode": "NONE",
+ "searchTokens": [
+  {
+   "enhancedTokenInfo": {
+    "initials": "KJV",
+    "hasStrongs": false,
+    "hasMorphology": false,
+    "hasRedLetter": false,
+    "hasAllNTOTorBoth": "\u0000",
+    "hasNotes": false,
+    "hasHeadings": false,
+    "questionable": false,
+    "shortInitials": "KJV",
+    "hasSeptuagintTagging": false
+   },
+   "token": "KJV",
+   "tokenType": "version"
+  },
+  {
+   "enhancedTokenInfo": {
+    "text": "love"
+   },
+   "token": "love",
+   "tokenType": "text"
+  }
+ ],
+ "timeTookTotal": 0,
+ "query": "love",
+ "total": 281,
+ "timeTookToRetrieveScripture": 0,
+ "languageCode": [
+  "en"
+ ],
+ "pageSize": 60,
+ "pageNumber": 1,
+ "searchRestriction": ""
+};
+if (!window.step) {
+window.step = {}
+}
+step.userLanguage = "English";
+step.userLanguageCode = "en";
+step.acceptLanguages = "LOCALE";
+step.userCountryCode = "UNKNOWN";
+// code to enable mobile device swipe to go back or forward one chapter
+var ua = navigator.userAgent.toLowerCase();
+step.touchDevice = false;
+step.touchWideDevice = false;
+step.appleTouchDevice = false;
+if (ua.indexOf("android") > -1)
+step.touchDevice = true;
+else if ((ua.indexOf("iphone") > -1) || (ua.indexOf("ipad") > -1) ||
+((ua.indexOf("macintosh") > -1) && (navigator.maxTouchPoints > 1)) ) { // iPad or iPhone pretenting to be a Mac
+step.touchDevice = true;
+step.appleTouchDevice = true;
+}
+</script>
+<script src="js/step.VERSION.min.js" type="text/javascript"></script>
+<script src="js/color_code_grammar.VERSION.min.js" type="text/javascript"></script>
+<script>
+if (step.touchDevice) {
+jQuery.event.special.touchstart = {
+setup: function( _, ns, handle ){
+if ( ns.includes("noPreventDefault") ) {
+this.addEventListener("touchstart", handle, { passive: false });
+} else {
+this.addEventListener("touchstart", handle, { passive: true });
+}
+}
+};
+}
+</script>
+<script type="module">
+import { initDyslexia11y } from "./js/dyslexia11y.js";
+initDyslexia11y();
+</script>
+</body>
+</html>

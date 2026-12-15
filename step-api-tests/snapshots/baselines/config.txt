@@ -1,0 +1,855 @@
+HTTP 200
+Content-Type: text/html;charset=UTF-8
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=utf-8">
+<TITLE>STEP :: Scripture Tools for Every Person</TITLE>
+
+
+
+
+
+
+
+<!-- Set up some library variables -->
+<script type="text/javascript">
+var step = {};
+if(typeof console === "undefined") {
+console = { log: function(arg, options) { } };
+}
+//patch to make available 'sendAsBinary'
+if (!('sendAsBinary' in XMLHttpRequest.prototype)) {
+XMLHttpRequest.prototype.sendAsBinary = function(string) {
+var bytes = Array.prototype.map.call(string, function(c) {
+return c.charCodeAt(0) & 0xff;
+});
+this.send(new Uint8Array(bytes).buffer);
+};
+}
+//Set up the variables for accessing the server
+STEP_SERVER_BASE_URL = "rest/";
+</script>
+
+
+
+
+
+<script src="/libs/jquery-1.10.2.min.js" type="text/javascript"></script>
+<script src="/libs/bootstrap.min.js" type="text/javascript"></script>
+
+
+<link href="css/bootstrap.css" rel="stylesheet" media="screen"/>
+<link href="css/bootstrap-theme.min.css" rel="stylesheet" media="screen"/>
+<link rel="stylesheet" type="text/css" href="css/setup-layout.css"/>
+<link rel="stylesheet" type="text/css" href="static/static.css"/>
+<link rel="shortcut icon" href="images/step-favicon.ico"/>
+<script src="/international/interactive.js" type="text/javascript"></script>
+<script src="libs/sprintf-0.7-beta1.js" type="text/javascript"></script>
+<script src="js/step_constants.js" type="text/javascript"></script>
+<script src="js/step.util.js" type="text/javascript"></script>
+<script src="js/setup/step.config.js" type="text/javascript"></script>
+<script src="js/jquery-extensions/jquery-sort.js" type="text/javascript"></script>
+</HEAD>
+<body>
+<div>
+<div class="header">
+<h1>STEP :: Scripture Tools for Every Person</h1>
+</div>
+<div class="pageContent">
+<h2>Welcome to the STEP Configuration page!</h2>
+<div>
+<div class="welcomeSection col-xs-12 col-md-6">
+<div>
+<p/>
+On this page you can download and install new Bible texts and commentaries. Please note that this page <b>will download new modules from the Internet.</b> To continue installing Bibles and Commentaries, please "Select a repository" from the dropdown in the left-hand column. Alternatively, you can skip this and start using the STEP application (you can add more versions later).
+<p/>
+In order to install a module, either drag it to the "Installed" column, or click the "Install now" link.
+<div class="configOptions">
+<input type="button" value="Start STEP with the installed modules" id="useStep"
+onclick='window.location.href="/";'/>
+</div>
+<p/>
+</div>
+</div>
+<div class="filterBox col-xs-12 col-md-6">
+<h3>Sorts and filters:</h3>
+
+<div class="sortAndFilter">
+Show only those with <input type='text' value='' size='6' id='filterValue' /> in the
+<select class="filterBy">
+<option value="initials" selected>Abbreviation</option>
+<option value="name">Name</option>
+<option value="languageName">Language</option>
+<option value="category">Category</option>
+</select>
+</div>
+<div class="sortAndFilter">
+Sort by
+<select class="sortBy">
+<option value="initials">Abbreviation</option>
+<option value="name" selected>Name</option>
+<option value="languageName">Language</option>
+<option value="category">Category</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="content">
+<div id="installedColumn" class='col-xs-6'><h2>Installed modules</h2>
+<p/>
+<div class='versionsContainer'>
+
+<div class='version bg-success' data-initials="ABEn">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Apostolic Bible Polyglot English Text adapted by Tyndale House
+</span>
+(<span class='initials'>ABEn </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>English</span>
+(<span class='languageCode'>en</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="CPDV">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Catholic Public Domain Version 2009
+</span>
+(<span class='initials'>CPDV </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>English</span>
+(<span class='languageCode'>en</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+
+
+
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="ESV">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+English Standard Version 2025
+</span>
+(<span class='initials'>ESV </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>English</span>
+(<span class='languageCode'>en</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+<span class="versionFeature" title="Able to show Jesus' words in red">R</span>
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="KJV">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+King James Version ("Authorised") 1769
+</span>
+(<span class='initials'>KJV </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>English</span>
+(<span class='languageCode'>en</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+<span class="versionFeature" title="Able to show Jesus' words in red">R</span>
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="NIV">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+New International Version® 2011 Biblica Oct'23
+</span>
+(<span class='initials'>NIV </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>English</span>
+(<span class='languageCode'>en</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+<span class="versionFeature" title="Able to show Jesus' words in red">R</span>
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="NIVUK">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+New International Version® (Anglicised) 2011 Biblica Oct'23
+</span>
+(<span class='initials'>NIVUK </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>English</span>
+(<span class='languageCode'>en</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+<span class="versionFeature" title="Able to show Jesus' words in red">R</span>
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="ABGk">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Apostolic Bible Polyglot Greek Text (abpgrk) adapted by Tyndale House
+</span>
+(<span class='initials'>ABGk </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Ancient Greek</span>
+(<span class='languageCode'>grc</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="LXX">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Septuagint, Morphologically Tagged Rahlfs'
+</span>
+(<span class='initials'>LXX </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Ancient Greek</span>
+(<span class='languageCode'>grc</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="SBLG">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+The Greek New Testament: SBLGNT with upgraded notes.
+</span>
+(<span class='initials'>SBLG </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Ancient Greek</span>
+(<span class='languageCode'>grc</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="CUn">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Union Bible (和合本 (繁體字))  in Trad.Chinese
+</span>
+(<span class='initials'>CUn </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Chinese</span>
+(<span class='languageCode'>zh</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="CUns">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Union Bible (和合本圣经 （简体版）)  in Sim.Chinese
+</span>
+(<span class='initials'>CUns </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Chinese</span>
+(<span class='languageCode'>zh</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="FreSeg21">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Segond 21 (La Bible Segond 21) (Seg21) in French TH'Jan-20.
+</span>
+(<span class='initials'>FreSeg21 </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>French</span>
+(<span class='languageCode'>fr</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+
+
+
+
+N/A
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="OHB">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Hebrew OT: Leningrad pointed Masoretic text (like BHS) with morphology by Open Scriptures
+</span>
+(<span class='initials'>OHB </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Hebrew, Ancient</span>
+(<span class='languageCode'>hbo</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="THOT">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+Translators Hebrew Old Testament, 2019 with KQ variants OT (Mar'21)
+</span>
+(<span class='initials'>THOT </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Hebrew, Ancient</span>
+(<span class='languageCode'>hbo</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+<span class="versionFeature" title="Notes and/or cross-references.">N</span>
+<span class="versionFeature" title="Grammar available">G</span>
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+<div class='version bg-success' data-initials="SpaRV1909">
+
+<button class='pull-right' title='Remove'>
+
+<span class='glyphicon glyphicon-remove'></span>
+</button>
+<span class='versionContainer'>
+<div class='versionHeader'>
+<span class='name'>
+La Santa Biblia Reina-Valera   (RV) 1909 in Spanish
+</span>
+(<span class='initials'>SpaRV1909 </span>)
+</div>
+<div class='row'>
+<span class='col-xs-6 col-md-4'>
+<label>
+
+Category:
+
+</label>
+
+<span class='category'>Bible</span>
+
+</span>
+<span class='col-xs-6 col-md-4'>
+
+<label>Language</label>
+
+<span class='languageName'>Spanish</span>
+(<span class='languageCode'>es</span>)
+</span>
+<span class='features col-xs-6 col-md-4'>
+
+<label>
+Features
+</label>
+
+
+
+<span class="versionFeature" title="Vocabulary available">V</span>
+<span class="versionFeature" title="Interlinear available">I</span>
+
+
+</span>
+</div>
+</span>
+</div>
+
+</div>
+</div>
+<div id="toBeInstalledColumn" class='col-xs-6' style="border-right: solid thin darkgrey">
+<h2>
+Available modules
+<span class="repositories">
+(Repository: <select id="repositories">
+<option id="selectRepository">Select a repository</option>
+<option id="allRepositories" value="-1">All repositories (Internet)</option>
+<option id="installFromDirectory" value="INSTALL_FROM_DIRECTORY">Install from a directory...</option>
+</select>)</span>
+</h2>
+<span id="loadingRepo" style="display: none">Loading repository content. Please wait...</span>
+<p/>
+<div class='versionsContainer'>
+</div>
+</div>
+</div>
+</body>
+</HTML>

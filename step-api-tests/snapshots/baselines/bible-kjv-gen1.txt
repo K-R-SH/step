@@ -1,0 +1,2703 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 34,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "Genesis 1",
+ "masterVersion": "KJV",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Gen 2",
+  "osisKeyId": "Gen.2"
+ },
+ "options": "ABCEHLMRSTVXZ",
+ "osisId": "Gen.1",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Gen 1",
+  "osisKeyId": "Gen.1"
+ },
+ "reference": "Gen 1",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "G"
+  },
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option. Please note, the Interlinear mode was selected because you have also selected one of the following options: 'Grammar', 'Vocab. in English', Vocab in Greek / Hebrew, Vocab. transliterated.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "U"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "EGHLMNUV",
+ "startRange": 4,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' class='passageContentHolder'>
+<span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.1'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:1</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H7225G' class='w '>
+<span lang='en' class='text'>In the beginning  </span>
+<span lang='en' class='strongs'>beginning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H0853 H1254A' class='w '>
+<span lang='en' class='text'>created  </span>
+<span lang='en' class='strongs'>[[Obj.] | to create]</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>the heaven  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0853' class='w '>
+<span lang='en' class='text'>and  </span>
+<span lang='en' class='strongs'>[Obj.]</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>the earth.  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.2'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:2</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>And the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H1961' class='w '>
+<span lang='en' class='text'>was  </span>
+<span lang='en' class='strongs'>to be</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8414' class='w '>
+<span lang='en' class='text'>without form  </span>
+<span lang='en' class='strongs'>formlessness</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0922' class='w '>
+<span lang='en' class='text'>and void;  </span>
+<span lang='en' class='strongs'>void</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2822' class='w '>
+<span lang='en' class='text'>and darkness  </span>
+<span lang='en' class='strongs'>darkness</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H6440J' class='w '>
+<span lang='en' class='text'>upon the face  </span>
+<span lang='en' class='strongs'>surface</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8415' class='w '>
+<span lang='en' class='text'>of the deep.  </span>
+<span lang='en' class='strongs'>abyss</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7307G' class='w '>
+<span lang='en' class='text'>And the Spirit  </span>
+<span lang='en' class='strongs'>spirit</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>of God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8764' strong='H7363B' class='w '>
+<span lang='en' class='text'>moved  </span>
+<span lang='en' class='strongs'>to hover</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5921A' class='w '>
+<span lang='en' class='text'>upon  </span>
+<span lang='en' class='strongs'>upon</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6440J' class='w '>
+<span lang='en' class='text'>the face  </span>
+<span lang='en' class='strongs'>surface</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>of the waters.  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.3'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:3</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H1961' class='w '>
+<span lang='en' class='text'>Let there be  </span>
+<span lang='en' class='strongs'>to be</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0216' class='w '>
+<span lang='en' class='text'>light:  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0216' class='w '>
+<span lang='en' class='text'>and there was light.  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.4'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:4</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0853 H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>[[Obj.] | see]</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0216' class='w '>
+<span lang='en' class='text'>the light,  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3588A' class='w '>
+<span lang='en' class='text'>that  </span>
+<span lang='en' class='strongs'>for</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good:  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H0996G H0914' class='w '>
+<span lang='en' class='text'>divided  </span>
+<span lang='en' class='strongs'>[between | to separate]</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0216' class='w '>
+<span lang='en' class='text'>the light  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0996G' class='w '>
+<span lang='en' class='text'>from  </span>
+<span lang='en' class='strongs'>between</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2822' class='w '>
+<span lang='en' class='text'>the darkness.  </span>
+<span lang='en' class='strongs'>darkness</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.5'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:5</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7121H' class='w '>
+<span lang='en' class='text'>called  </span>
+<span lang='en' class='strongs'>call by</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0216' class='w '>
+<span lang='en' class='text'>the light  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>Day,  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2822' class='w '>
+<span lang='en' class='text'>and the darkness  </span>
+<span lang='en' class='strongs'>darkness</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H7121H' class='w '>
+<span lang='en' class='text'>he called  </span>
+<span lang='en' class='strongs'>call by</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3915' class='w '>
+<span lang='en' class='text'>Night.  </span>
+<span lang='en' class='strongs'>night</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6153' class='w '>
+<span lang='en' class='text'>And the evening  </span>
+<span lang='en' class='strongs'>evening</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1242' class='w '>
+<span lang='en' class='text'>and the morning  </span>
+<span lang='en' class='strongs'>morning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0259' class='w '>
+<span lang='en' class='text'>were the first  </span>
+<span lang='en' class='strongs'>one</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>day.  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.6'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:6</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>Let there be a firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8432' class='w '>
+<span lang='en' class='text'>in the midst  </span>
+<span lang='en' class='strongs'>midst</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>of the waters,  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8688' strong='H0914' class='w '>
+<span lang='en' class='text'>and let it divide  </span>
+<span lang='en' class='strongs'>to separate</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>from the waters.  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.7'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:7</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H6213H' class='w '>
+<span lang='en' class='text'>made  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>the firmament,  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H0914' class='w '>
+<span lang='en' class='text'>and divided  </span>
+<span lang='en' class='strongs'>to separate</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0834A' class='w '>
+<span lang='en' class='text'>which  </span>
+<span lang='en' class='strongs'>which</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>were</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H8478G' class='w '>
+<span lang='en' class='text'>under  </span>
+<span lang='en' class='strongs'>under</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>the firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>from the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0834A' class='w '>
+<span lang='en' class='text'>which  </span>
+<span lang='en' class='strongs'>which</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>were</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H5921A' class='w '>
+<span lang='en' class='text'>above  </span>
+<span lang='en' class='strongs'>upon</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>the firmament:  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3651C' class='w '>
+<span lang='en' class='text'>and it was so.  </span>
+<span lang='en' class='strongs'>so</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.8'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:8</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7121H' class='w '>
+<span lang='en' class='text'>called  </span>
+<span lang='en' class='strongs'>call by</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>the firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>Heaven.  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6153' class='w '>
+<span lang='en' class='text'>And the evening  </span>
+<span lang='en' class='strongs'>evening</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1242' class='w '>
+<span lang='en' class='text'>and the morning  </span>
+<span lang='en' class='strongs'>morning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8145' class='w '>
+<span lang='en' class='text'>were the second  </span>
+<span lang='en' class='strongs'>second</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>day.  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.9'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:9</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>Let the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>under the heaven  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8735' strong='H6960B' class='w '>
+<span lang='en' class='text'>be gathered together  </span>
+<span lang='en' class='strongs'>to collect</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0413' class='w '>
+<span lang='en' class='text'>unto  </span>
+<span lang='en' class='strongs'>to[wards]</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0259' class='w '>
+<span lang='en' class='text'>one  </span>
+<span lang='en' class='strongs'>one</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4725' class='w '>
+<span lang='en' class='text'>place,  </span>
+<span lang='en' class='strongs'>place</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3004' class='w '>
+<span lang='en' class='text'>and let the dry  </span>
+<span lang='en' class='strongs'>dry land</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>land</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='strongMorph:TH8735' strong='H7200G' class='w '>
+<span lang='en' class='text'>appear  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>: and it was so.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.10'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:10</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7121H' class='w '>
+<span lang='en' class='text'>called  </span>
+<span lang='en' class='strongs'>call by</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3004' class='w '>
+<span lang='en' class='text'>the dry  </span>
+<span lang='en' class='strongs'>dry land</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>land</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>Earth;  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4723C' class='w '>
+<span lang='en' class='text'>and the gathering together  </span>
+<span lang='en' class='strongs'>collection</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>of the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H7121H' class='w '>
+<span lang='en' class='text'>called  </span>
+<span lang='en' class='strongs'>call by</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3220G' class='w '>
+<span lang='en' class='text'>he Seas:  </span>
+<span lang='en' class='strongs'>sea</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> that </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good.  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.11'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:11</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>Let the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H1876' class='w '>
+<span lang='en' class='text'>bring forth  </span>
+<span lang='en' class='strongs'>to sprout</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1877' class='w '>
+<span lang='en' class='text'>grass,  </span>
+<span lang='en' class='strongs'>grass</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6212' class='w '>
+<span lang='en' class='text'>the herb  </span>
+<span lang='en' class='strongs'>vegetation</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8688' strong='H2232' class='w '>
+<span lang='en' class='text'>yielding  </span>
+<span lang='en' class='strongs'>to sow</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2233G' class='w '>
+<span lang='en' class='text'>seed,  </span>
+<span lang='en' class='strongs'>seed</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>and</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H6529' class='w '>
+<span lang='en' class='text'>the fruit  </span>
+<span lang='en' class='strongs'>fruit</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6086H' class='w '>
+<span lang='en' class='text'>tree  </span>
+<span lang='en' class='strongs'>tree</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H6213H' class='w '>
+<span lang='en' class='text'>yielding  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6529' class='w '>
+<span lang='en' class='text'>fruit  </span>
+<span lang='en' class='strongs'>fruit</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind,  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0834A' class='w '>
+<span lang='en' class='text'>whose  </span>
+<span lang='en' class='strongs'>which</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2233G' class='w '>
+<span lang='en' class='text'>seed  </span>
+<span lang='en' class='strongs'>seed</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>is</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>in itself, upon the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>: and it was so.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.12'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:12</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>And the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H3318M' class='w '>
+<span lang='en' class='text'>brought forth  </span>
+<span lang='en' class='strongs'>produce</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1877' class='w '>
+<span lang='en' class='text'>grass,  </span>
+<span lang='en' class='strongs'>grass</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>and</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H6212' class='w '>
+<span lang='en' class='text'>herb  </span>
+<span lang='en' class='strongs'>vegetation</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8688' strong='H2232' class='w '>
+<span lang='en' class='text'>yielding  </span>
+<span lang='en' class='strongs'>to sow</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2233G' class='w '>
+<span lang='en' class='text'>seed  </span>
+<span lang='en' class='strongs'>seed</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind,  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6086H' class='w '>
+<span lang='en' class='text'>and the tree  </span>
+<span lang='en' class='strongs'>tree</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H6213H' class='w '>
+<span lang='en' class='text'>yielding  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6529' class='w '>
+<span lang='en' class='text'>fruit,  </span>
+<span lang='en' class='strongs'>fruit</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2233G' class='w '>
+<span lang='en' class='text'>whose seed  </span>
+<span lang='en' class='strongs'>seed</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>in itself, after his kind:  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> that </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good.  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.13'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:13</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H6153' class='w '>
+<span lang='en' class='text'>And the evening  </span>
+<span lang='en' class='strongs'>evening</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1242' class='w '>
+<span lang='en' class='text'>and the morning  </span>
+<span lang='en' class='strongs'>morning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7992' class='w '>
+<span lang='en' class='text'>were the third  </span>
+<span lang='en' class='strongs'>third</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>day.  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.14'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:14</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3974' class='w '>
+<span lang='en' class='text'>Let there be lights  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>in the firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of the heaven  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8687' strong='H0914' class='w '>
+<span lang='en' class='text'>to divide  </span>
+<span lang='en' class='strongs'>to separate</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>the day  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3915' class='w '>
+<span lang='en' class='text'>from the night;  </span>
+<span lang='en' class='strongs'>night</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0226H' class='w '>
+<span lang='en' class='text'>and let them be for signs,  </span>
+<span lang='en' class='strongs'>indicator</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4150G' class='w '>
+<span lang='en' class='text'>and for seasons,  </span>
+<span lang='en' class='strongs'>time appointed</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>and for days,  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8141' class='w '>
+<span lang='en' class='text'>and years:  </span>
+<span lang='en' class='strongs'>year</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.15'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:15</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H3974' class='w '>
+<span lang='en' class='text'>And let them be for lights  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>in the firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of the heaven  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8687' strong='H0215' class='w '>
+<span lang='en' class='text'>to give light  </span>
+<span lang='en' class='strongs'>to light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>upon the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>: and it was so.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.16'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:16</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H6213H' class='w '>
+<span lang='en' class='text'>made  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8147' class='w '>
+<span lang='en' class='text'>two  </span>
+<span lang='en' class='strongs'>two</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1419A' class='w '>
+<span lang='en' class='text'>great  </span>
+<span lang='en' class='strongs'>large</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3974' class='w '>
+<span lang='en' class='text'>lights;  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1419A' class='w '>
+<span lang='en' class='text'>the greater  </span>
+<span lang='en' class='strongs'>large</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3974' class='w '>
+<span lang='en' class='text'>light  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4475' class='w '>
+<span lang='en' class='text'>to rule  </span>
+<span lang='en' class='strongs'>dominion</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>the day,  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6996B' class='w '>
+<span lang='en' class='text'>and the lesser  </span>
+<span lang='en' class='strongs'>small</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3974' class='w '>
+<span lang='en' class='text'>light  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4475' class='w '>
+<span lang='en' class='text'>to rule  </span>
+<span lang='en' class='strongs'>dominion</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3915' class='w '>
+<span lang='en' class='text'>the night:  </span>
+<span lang='en' class='strongs'>night</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>he made</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H3556' class='w '>
+<span lang='en' class='text'>the stars  </span>
+<span lang='en' class='strongs'>star</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> also.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.17'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:17</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H5414H' class='w '>
+<span lang='en' class='text'>set  </span>
+<span lang='en' class='strongs'>put</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>them in the firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of the heaven  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8687' strong='H0215' class='w '>
+<span lang='en' class='text'>to give light  </span>
+<span lang='en' class='strongs'>to light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>upon the earth,  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.18'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:18</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8800' strong='H4910' class='w '>
+<span lang='en' class='text'>And to rule  </span>
+<span lang='en' class='strongs'>to rule</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>over the day  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3915' class='w '>
+<span lang='en' class='text'>and over the night,  </span>
+<span lang='en' class='strongs'>night</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8687' strong='H0914' class='w '>
+<span lang='en' class='text'>and to divide  </span>
+<span lang='en' class='strongs'>to separate</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0216' class='w '>
+<span lang='en' class='text'>the light  </span>
+<span lang='en' class='strongs'>light</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2822' class='w '>
+<span lang='en' class='text'>from the darkness:  </span>
+<span lang='en' class='strongs'>darkness</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> that </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good.  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.19'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:19</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H6153' class='w '>
+<span lang='en' class='text'>And the evening  </span>
+<span lang='en' class='strongs'>evening</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1242' class='w '>
+<span lang='en' class='text'>and the morning  </span>
+<span lang='en' class='strongs'>morning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7243' class='w '>
+<span lang='en' class='text'>were the fourth  </span>
+<span lang='en' class='strongs'>fourth</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>day.  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.20'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:20</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>Let the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H8317' class='w '>
+<span lang='en' class='text'>bring forth abundantly  </span>
+<span lang='en' class='strongs'>to swarm</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8318' class='w '>
+<span lang='en' class='text'>the moving creature  </span>
+<span lang='en' class='strongs'>swarm</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5315K' class='w '>
+<span lang='en' class='text'>that hath  </span>
+<span lang='en' class='strongs'>animal</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416A' class='w '>
+<span lang='en' class='text'>life,  </span>
+<span lang='en' class='strongs'>alive</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5775' class='w '>
+<span lang='en' class='text'>and fowl  </span>
+<span lang='en' class='strongs'>bird</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>that</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='strongMorph:TH8787' strong='H5774A' class='w '>
+<span lang='en' class='text'>may fly  </span>
+<span lang='en' class='strongs'>to fly</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5921A' class='w '>
+<span lang='en' class='text'>above  </span>
+<span lang='en' class='strongs'>upon</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6440J' class='w '>
+<span lang='en' class='text'>in the open  </span>
+<span lang='en' class='strongs'>surface</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7549' class='w '>
+<span lang='en' class='text'>firmament  </span>
+<span lang='en' class='strongs'>expanse</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of heaven.  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.21'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:21</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H1254A' class='w '>
+<span lang='en' class='text'>created  </span>
+<span lang='en' class='strongs'>to create</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1419A' class='w '>
+<span lang='en' class='text'>great  </span>
+<span lang='en' class='strongs'>large</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8577N' class='w '>
+<span lang='en' class='text'>whales,  </span>
+<span lang='en' class='strongs'>monster</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416A' class='w '>
+<span lang='en' class='text'>and every living  </span>
+<span lang='en' class='strongs'>alive</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5315K' class='w '>
+<span lang='en' class='text'>creature  </span>
+<span lang='en' class='strongs'>animal</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H7430' class='w '>
+<span lang='en' class='text'>that moveth,  </span>
+<span lang='en' class='strongs'>to creep</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>which the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H8317' class='w '>
+<span lang='en' class='text'>brought forth abundantly,  </span>
+<span lang='en' class='strongs'>to swarm</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after their kind,  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3671' class='w '>
+<span lang='en' class='text'>and every winged  </span>
+<span lang='en' class='strongs'>wing</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5775' class='w '>
+<span lang='en' class='text'>fowl  </span>
+<span lang='en' class='strongs'>bird</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind:  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> that </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good.  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.22'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:22</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8762' strong='H1288' class='w '>
+<span lang='en' class='text'>blessed  </span>
+<span lang='en' class='strongs'>to bless</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8800' strong='H0559' class='w '>
+<span lang='en' class='text'>them, saying,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H6509' class='w '>
+<span lang='en' class='text'>Be fruitful,  </span>
+<span lang='en' class='strongs'>be fruitful</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H7235A' class='w '>
+<span lang='en' class='text'>and multiply,  </span>
+<span lang='en' class='strongs'>to multiply</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H4390' class='w '>
+<span lang='en' class='text'>and fill  </span>
+<span lang='en' class='strongs'>to fill</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4325G' class='w '>
+<span lang='en' class='text'>the waters  </span>
+<span lang='en' class='strongs'>water</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3220G' class='w '>
+<span lang='en' class='text'>in the seas,  </span>
+<span lang='en' class='strongs'>sea</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5775' class='w '>
+<span lang='en' class='text'>and let fowl  </span>
+<span lang='en' class='strongs'>bird</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7235A' class='w '>
+<span lang='en' class='text'>multiply  </span>
+<span lang='en' class='strongs'>to multiply</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>in the earth.  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.23'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:23</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H6153' class='w '>
+<span lang='en' class='text'>And the evening  </span>
+<span lang='en' class='strongs'>evening</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1242' class='w '>
+<span lang='en' class='text'>and the morning  </span>
+<span lang='en' class='strongs'>morning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2549' class='w '>
+<span lang='en' class='text'>were the fifth  </span>
+<span lang='en' class='strongs'>fifth</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>day.  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.24'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:24</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776H' class='w '>
+<span lang='en' class='text'>Let the earth  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8686' strong='H3318M' class='w '>
+<span lang='en' class='text'>bring forth  </span>
+<span lang='en' class='strongs'>produce</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416A' class='w '>
+<span lang='en' class='text'>the living  </span>
+<span lang='en' class='strongs'>alive</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5315K' class='w '>
+<span lang='en' class='text'>creature  </span>
+<span lang='en' class='strongs'>animal</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind,  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0929' class='w '>
+<span lang='en' class='text'>cattle,  </span>
+<span lang='en' class='strongs'>animal</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7431' class='w '>
+<span lang='en' class='text'>and creeping thing,  </span>
+<span lang='en' class='strongs'>creeping</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416C' class='w '>
+<span lang='en' class='text'>and beast  </span>
+<span lang='en' class='strongs'>living thing</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776H' class='w '>
+<span lang='en' class='text'>of the earth  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>: and it was so.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.25'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:25</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H6213H' class='w '>
+<span lang='en' class='text'>made  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416C' class='w '>
+<span lang='en' class='text'>the beast  </span>
+<span lang='en' class='strongs'>living thing</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>of the earth  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind,  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0929' class='w '>
+<span lang='en' class='text'>and cattle  </span>
+<span lang='en' class='strongs'>animal</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after their kind,  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7431' class='w '>
+<span lang='en' class='text'>and every thing that creepeth  </span>
+<span lang='en' class='strongs'>creeping</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0127G' class='w '>
+<span lang='en' class='text'>upon the earth  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H4327' class='w '>
+<span lang='en' class='text'>after his kind:  </span>
+<span lang='en' class='strongs'>kind</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> that </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good.  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.26'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:26</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H6213H' class='w '>
+<span lang='en' class='text'>Let us make  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0120G' class='w '>
+<span lang='en' class='text'>man  </span>
+<span lang='en' class='strongs'>man</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6754' class='w '>
+<span lang='en' class='text'>in our image,  </span>
+<span lang='en' class='strongs'>image</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1823' class='w '>
+<span lang='en' class='text'>after our likeness:  </span>
+<span lang='en' class='strongs'>likeness</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7287A' class='w '>
+<span lang='en' class='text'>and let them have dominion  </span>
+<span lang='en' class='strongs'>to rule</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1710' class='w '>
+<span lang='en' class='text'>over the fish  </span>
+<span lang='en' class='strongs'>fish</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3220G' class='w '>
+<span lang='en' class='text'>of the sea,  </span>
+<span lang='en' class='strongs'>sea</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5775' class='w '>
+<span lang='en' class='text'>and over the fowl  </span>
+<span lang='en' class='strongs'>bird</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of the air,  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0929' class='w '>
+<span lang='en' class='text'>and over the cattle,  </span>
+<span lang='en' class='strongs'>animal</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>and over all the earth,  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H7431' class='w '>
+<span lang='en' class='text'>and over every creeping thing  </span>
+<span lang='en' class='strongs'>creeping</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H7430' class='w '>
+<span lang='en' class='text'>that creepeth  </span>
+<span lang='en' class='strongs'>to creep</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776H' class='w '>
+<span lang='en' class='text'>upon the earth.  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.27'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:27</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>So God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H1254A' class='w '>
+<span lang='en' class='text'>created  </span>
+<span lang='en' class='strongs'>to create</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0120G' class='w '>
+<span lang='en' class='text'>man  </span>
+<span lang='en' class='strongs'>man</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> in his </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>own</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H6754' class='w '>
+<span lang='en' class='text'>image,  </span>
+<span lang='en' class='strongs'>image</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6754' class='w '>
+<span lang='en' class='text'>in the image  </span>
+<span lang='en' class='strongs'>image</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>of God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H1254A' class='w '>
+<span lang='en' class='text'>created  </span>
+<span lang='en' class='strongs'>to create</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2145' class='w '>
+<span lang='en' class='text'>he him; male  </span>
+<span lang='en' class='strongs'>male</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5347' class='w '>
+<span lang='en' class='text'>and female  </span>
+<span lang='en' class='strongs'>female</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H1254A' class='w '>
+<span lang='en' class='text'>created  </span>
+<span lang='en' class='strongs'>to create</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'> he them.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.28'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:28</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8762' strong='H1288' class='w '>
+<span lang='en' class='text'>blessed  </span>
+<span lang='en' class='strongs'>to bless</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>them, and God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H6509' class='w '>
+<span lang='en' class='text'>unto them, Be fruitful,  </span>
+<span lang='en' class='strongs'>be fruitful</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H7235A' class='w '>
+<span lang='en' class='text'>and multiply,  </span>
+<span lang='en' class='strongs'>to multiply</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H4390' class='w '>
+<span lang='en' class='text'>and replenish  </span>
+<span lang='en' class='strongs'>to fill</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>the earth,  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H3533' class='w '>
+<span lang='en' class='text'>and subdue it:  </span>
+<span lang='en' class='strongs'>to subdue</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8798' strong='H7287A' class='w '>
+<span lang='en' class='text'>and have dominion  </span>
+<span lang='en' class='strongs'>to rule</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1710' class='w '>
+<span lang='en' class='text'>over the fish  </span>
+<span lang='en' class='strongs'>fish</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3220G' class='w '>
+<span lang='en' class='text'>of the sea,  </span>
+<span lang='en' class='strongs'>sea</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5775' class='w '>
+<span lang='en' class='text'>and over the fowl  </span>
+<span lang='en' class='strongs'>bird</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of the air,  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2416A' class='w '>
+<span lang='en' class='text'>and over every living thing  </span>
+<span lang='en' class='strongs'>alive</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H7430' class='w '>
+<span lang='en' class='text'>that moveth  </span>
+<span lang='en' class='strongs'>to creep</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776H' class='w '>
+<span lang='en' class='text'>upon the earth.  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.29'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:29</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H0559' class='w '>
+<span lang='en' class='text'>said,  </span>
+<span lang='en' class='strongs'>to say</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2009' class='w '>
+<span lang='en' class='text'>Behold,  </span>
+<span lang='en' class='strongs'>behold</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H5414G' class='w '>
+<span lang='en' class='text'>I have given  </span>
+<span lang='en' class='strongs'>give</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6212' class='w '>
+<span lang='en' class='text'>you every herb  </span>
+<span lang='en' class='strongs'>vegetation</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H2232' class='w '>
+<span lang='en' class='text'>bearing  </span>
+<span lang='en' class='strongs'>to sow</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2233G' class='w '>
+<span lang='en' class='text'>seed  </span>
+<span lang='en' class='strongs'>seed</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>, which </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>is</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H6440J' class='w '>
+<span lang='en' class='text'>upon the face  </span>
+<span lang='en' class='strongs'>surface</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776G' class='w '>
+<span lang='en' class='text'>of all the earth,  </span>
+<span lang='en' class='strongs'>country/planet</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6086H' class='w '>
+<span lang='en' class='text'>and every tree  </span>
+<span lang='en' class='strongs'>tree</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>, in the which </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>is</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H6529' class='w '>
+<span lang='en' class='text'>the fruit  </span>
+<span lang='en' class='strongs'>fruit</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6086H' class='w '>
+<span lang='en' class='text'>of a tree  </span>
+<span lang='en' class='strongs'>tree</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H2232' class='w '>
+<span lang='en' class='text'>yielding  </span>
+<span lang='en' class='strongs'>to sow</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2233G' class='w '>
+<span lang='en' class='text'>seed;  </span>
+<span lang='en' class='strongs'>seed</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H1961' class='w '>
+<span lang='en' class='text'>to you it shall be  </span>
+<span lang='en' class='strongs'>to be</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0402' class='w '>
+<span lang='en' class='text'>for meat.  </span>
+<span lang='en' class='strongs'>food</span>
+<span class='morphs'>
+</span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.30'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:30</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H2416C' class='w '>
+<span lang='en' class='text'>And to every beast  </span>
+<span lang='en' class='strongs'>living thing</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776H' class='w '>
+<span lang='en' class='text'>of the earth,  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H5775' class='w '>
+<span lang='en' class='text'>and to every fowl  </span>
+<span lang='en' class='strongs'>bird</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8064' class='w '>
+<span lang='en' class='text'>of the air,  </span>
+<span lang='en' class='strongs'>heaven</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8802' strong='H7430' class='w '>
+<span lang='en' class='text'>and to every thing that creepeth  </span>
+<span lang='en' class='strongs'>to creep</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0776H' class='w '>
+<span lang='en' class='text'>upon the earth  </span>
+<span lang='en' class='strongs'>soil</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>, wherein </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>there is</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H5315H H2416A' class='w '>
+<span lang='en' class='text'>life,  </span>
+<span lang='en' class='strongs'>[life | alive]</span>
+<span class='morphs'>
+</span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>I have given</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H3418' class='w '>
+<span lang='en' class='text'>every green  </span>
+<span lang='en' class='strongs'>green</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6212' class='w '>
+<span lang='en' class='text'>herb  </span>
+<span lang='en' class='strongs'>vegetation</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0402' class='w '>
+<span lang='en' class='text'>for meat  </span>
+<span lang='en' class='strongs'>food</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>: and it was so.</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</span>  <span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='Gen.1.31'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV Gen 1:31</span>
+</span>
+</a>
+<span class='text'>
+<span class='smallHeaders strongs'>Eng Vocab</span>
+</span>
+<span class='text'>
+<span class='smallHeaders morphs'>Grammar</span>
+</span>
+</span>
+<span var='' morph='' strong='H0430G' class='w '>
+<span lang='en' class='text'>And God  </span>
+<span lang='en' class='strongs'>God</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8799' strong='H7200G' class='w '>
+<span lang='en' class='text'>saw  </span>
+<span lang='en' class='strongs'>see</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H0834A' class='w '>
+<span lang='en' class='text'>every thing that  </span>
+<span lang='en' class='strongs'>which</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='strongMorph:TH8804' strong='H6213H' class='w '>
+<span lang='en' class='text'>he had made  </span>
+<span lang='en' class='strongs'>to make</span>
+<span class='morphs'>
+</span>
+</span>
+<span class='w'>
+<span lang='en' class='text'>, and, behold, </span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+<em>
+<span class='w'>
+<span lang='en' class='text'>it was</span>
+<span class='text'> </span>
+<span class='text'> </span>
+</span>
+</em>
+<span var='' morph='' strong='H3966' class='w '>
+<span lang='en' class='text'>very  </span>
+<span lang='en' class='strongs'>much</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H2896A' class='w '>
+<span lang='en' class='text'>good.  </span>
+<span lang='en' class='strongs'>pleasant</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H6153' class='w '>
+<span lang='en' class='text'>And the evening  </span>
+<span lang='en' class='strongs'>evening</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H1242' class='w '>
+<span lang='en' class='text'>and the morning  </span>
+<span lang='en' class='strongs'>morning</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H8345' class='w '>
+<span lang='en' class='text'>were the sixth  </span>
+<span lang='en' class='strongs'>sixth</span>
+<span class='morphs'>
+</span>
+</span>
+<span var='' morph='' strong='H3117G' class='w '>
+<span lang='en' class='text'>day.  </span>
+<span lang='en' class='strongs'>day</span>
+<span class='morphs'>
+</span>
+</span>
+</span> </div>

@@ -1,0 +1,97 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27202,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "John 3",
+ "masterVersion": "Abbott",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "",
+ "osisId": "John.3",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "V"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "HNV",
+ "startRange": 27167,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            John 3</h2> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>By night;</em> secretly, for fear of his associates and friends.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Jesus answered,</em> &c. There is no apparent connection between the reply of Jesus and the words of Nicodemus. Undoubtedly much of the conversation was omitted.—<em>Be born again;</em> altogether and entirely changed in the temper and disposition of the mind.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>How can a man,</em> &c. We are not to suppose that Nicodemus seriously understood our Lord as using the language in its literal signification; but, not knowing precisely what he did intend, he employs these expressions as an emphatic mode of asking an explanation. In fact, the Savior's reply seems to indicate, not so much that Nicodemus misunderstood what he meant to say, as that he was our surprised at its extraordinary import.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Of water and of the Spirit.</em> Water is emblematical of the public profession of repentance, and the Spirit is the agent that produces the inward change. The meaning, therefore, is, that an entire change in the spiritual condition of the soul must be <em>openly avowed</em> and <em>truly experienced,</em> to fit the sinner for the kingdom of heaven.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>The meaning seems to be, that the qualities which are inherited by natural birth are earthly and sensual, and that a great change, to be wrought only by the Holy Spirit, will make man heavenly-minded and pure.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Where it listeth;</em> where it will—<em>Thou hearest,</em> &c.; that is, we see the effect produced, but we cannot understand the operation of the cause.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>He ought to have known them, for the power of God, in respect to the renewal of the heart, is often recognized in the Old Testament, especially in the book of Psalms.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Be lifted up.</em> It is uncertain whether the meaning is <em>exalted in honor,</em> as expressed <a xref='Mat 28:18' class='linkRef' target='_blank' title='Mat 28:18' href='?q=version=Abbott|reference=Matt.28.18'>Matt. 28:18</a>, or whether the reference is to his being raised upon the cross in ignominy, as in <a xref='Joh 12:32-34' class='linkRef' target='_blank' title='Joh 12:32-34' href='?q=version=Abbott|reference=John.12.32-John.12.34'>John 12:32-34</a>.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>With the fifteenth verse appears to end our Savior's conversation with Nicodemus; the remarks which follow, to v. 21, inclusive, being probably the comments made by John upon the conversation; for they resemble very much, both in sentiment and diction, the composition of the evangelist, while they are unlike the sayings of the Savior. Other similar cases of this character hereafter occur. For evidence of the effect which this conversation, and the Savior's ministry in general, produced on Nicodemus, see <a xref='Joh 7:50' class='linkRef' target='_blank' title='Joh 7:50' href='?q=version=Abbott|reference=John.7.50'>John 7:50</a>, <a xref='Joh 7:51' class='linkRef' target='_blank' title='Joh 7:51' href='?q=version=Abbott|reference=John.7.51'>51</a>, <a xref='Joh 19:39' class='linkRef' target='_blank' title='Joh 19:39' href='?q=version=Abbott|reference=John.19.39'>19:39</a>.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>The condemnation;</em> the ground of their condemnation. Compare <a xref='Rev 1:20' class='linkRef' target='_blank' title='Rev 1:20' href='?q=version=Abbott|reference=Rev.1.20'>verses 19, 20</a>, <a xref='Rev 2:1-14' class='linkRef' target='_blank' title='Rev 2:1-14' href='?q=version=Abbott|reference=Rev.2.1-Rev.2.14'>21, with 1:1-14</a>, for evidence that these are the remarks of the evangelist, and not of Jesus.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>For John was not yell cast into prison.</em> From the first three Evangelists one would naturally conclude that our Lord's public ministry only began after the Baptist's imprisonment. But here, about six months, probably, after our Lord had entered upon His public ministry, we find the Baptist still at his work of preaching and baptizing. How much longer this continued cannot be determined with certainty; but probably not very long. For the great importance of this little verse for the right harmonizing of the Gospels, and determining the probable duration of our Lord's ministry, see on <a xref='Mat 4:12' class='linkRef' target='_blank' title='Mat 4:12' href='?q=version=Abbott|reference=Matt.4.12'>Matt. 4:12</a>.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Purifying;</em> baptism.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>They expected to have excited a feeling of displeasure in the mind of John, that Jesus, who had been among his disciples, and was baptized by him, and indebted to him for a public testimonial in his favor, should now be advancing beyond John in popular regard.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>This my joy;</em> that is, the joy of the friend of the bridegroom. John means to say that he rejoiced in the success and celebrity of the Savior's ministry, instead of regarding it, as his disciples had anticipated, with envy and chagrin.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>It has been considered uncertain whether the words which follow, to the end of the chapter, are a continuation of the conversation of John the Baptist, or the remarks of St. John, the author of this Gospel. On the one hand, there is nothing to mark a transition; but, then, on the other hand, the remaining verses exhibit strikingly the style and mode of expression characteristic of the evangelist. It is, perhaps, most probable that they are intended to represent the general <em>sentiments</em> of the speaker, but clothed in language by the writer,—and thus exhibiting the peculiarities of his diction.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>And no man receiveth,</em> &c.; a remark more likely to be made by John the evangelist, when writing his history long after our Savior's death, and when he had been so decidedly rejected by the Jews, than by John the Baptist, just at the commencement of his ministry, when, as it is expressed in <a xref='Joh 3:26' class='linkRef' target='_blank' title='Joh 3:26' href='?q=version=Abbott|reference=John.3.26'>v. 26</a>, all men were coming unto him.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>By measure;</em> sparingly.<br>
+</br>  </span> </div>

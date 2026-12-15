@@ -1,0 +1,113 @@
+name: API tests
+
+# Runs the black-box REST API tests (Hurl) and the page snapshots in step-api-tests/ against a real
+# STEP server. Only freely available modules are installed, so tests that need a licensed module
+# (ESV_th, NIV, NIVUK) or one that could not be downloaded are skipped (see step-api-tests/README.md).
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: api-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # the install script registers a KJV copy as ESV_th; the tests must not count it as the licensed module
+  STEP_TEST_NOT_INSTALLED: ESV_th
+  # Keep in step with java-tests.yml and the jsword.version in the root pom.xml.
+  JSWORD_REF: jsword-stepbible-2026Q1
+  STEP_PORT: '8989'
+  HURL_VERSION: '8.1.0'
+
+jobs:
+  api:
+    name: Hurl API tests and page snapshots
+    # Pinned: the Hurl binary from npm needs libxml2.so.2, which ubuntu-latest (26.04) no longer has.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out STEP
+        uses: actions/checkout@v7
+
+      - name: Check out JSword (${{ env.JSWORD_REF }})
+        uses: actions/checkout@v7
+        with:
+          repository: STEPBible/jsword
+          ref: ${{ env.JSWORD_REF }}
+          path: jsword
+
+      - name: Set up Java 8
+        uses: actions/setup-java@v6
+        with:
+          distribution: zulu
+          java-version: '8'
+          cache: maven
+
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+
+      - name: Build JSword
+        run: mvn --batch-mode --no-transfer-progress -f jsword/pom.xml install -DskipTests
+
+      - name: Build STEP
+        run: mvn --batch-mode --no-transfer-progress install -DskipTests
+
+      # The free modules the browser tests use, plus the extra free ones the API tests use. A download
+      # that fails only skips the tests that need that module.
+      - name: Install free Bible modules
+        working-directory: e2e
+        run: node scripts/install-free-modules.mjs --api-tests
+
+      - name: Install Hurl
+        run: npm install --global "@orangeopensource/hurl@${HURL_VERSION}"
+
+      - name: Check that every test is tagged with the modules it needs
+        working-directory: step-api-tests
+        run: |
+          python3 check-tags.py
+          ./check-coverage.sh
+
+      - name: Start STEP
+        run: |
+          STEP_OPTS="-Dstep.loader=true" scripts/run-local.sh > step-server.log 2>&1 &
+          echo "Waiting for STEP to answer..."
+          for i in $(seq 1 90); do
+            if curl -sf -o /dev/null "http://localhost:${STEP_PORT}/rest/search/masterSearch/version=KJV%7Creference=John.3"; then
+              echo "STEP is up after about $((i * 5))s"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "STEP did not start within 450s"
+          tail -n 100 step-server.log
+          exit 1
+
+      - name: Index the Bible modules
+        run: curl -sf --max-time 600 "http://localhost:${STEP_PORT}/rest/setup/indexAll"
+
+      - name: Run Hurl API tests
+        working-directory: step-api-tests
+        run: ./run.sh -u "http://localhost:${STEP_PORT}" -- --report-junit hurl-report.xml
+
+      - name: Compare page snapshots
+        if: ${{ !cancelled() }}
+        working-directory: step-api-tests
+        run: python3 snapshots/snapshot.py compare -u "http://localhost:${STEP_PORT}"
+
+      - name: Upload reports and server log
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: api-tests-report
+          path: |
+            step-api-tests/hurl-report.xml
+            step-server.log
+          if-no-files-found: ignore

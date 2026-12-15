@@ -1,0 +1,48 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27182,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "grc"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "SBLG",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "ABCEGLMOSTVXZ",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option. Please note, the Interlinear mode was selected because you have also selected one of the following options: 'Grammar', 'Vocab. in English', Vocab in Greek / Hebrew, Vocab. transliterated.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "U"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "EGHLMNUV",
+ "startRange": 27182,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<!-- licensed text masked -->

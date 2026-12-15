@@ -1,0 +1,32 @@
+# name<TAB>path[<TAB>modules that must be installed, comma separated; the page is skipped otherwise. @mode: the menus of the page depend on local mode (-Dstep.jetty), so it has a baseline in baselines/ (not local) and in baselines-local/].  Fetched without following redirects. Licensed text (ESV/NIV) is masked by snapshot.py.
+root	/	ESV_th,@mode
+chapter-kjv	/?q=version=KJV@reference=John.3	@mode
+search-kjv	/?q=version=KJV@text=love	@mode
+config	/config.jsp	ESV_th
+index-redirect	/index.jsp
+intl-en	/intl/en.js	ESV_th
+intl-es	/intl/es.js	ESV_th
+intl-zh	/intl/zh.js	ESV_th
+intl-interactive	/international/interactive.js	ESV_th
+bible-kjv-john316	/rest/bible/getBibleText/KJV/John.3.16/HVN
+bible-kjv-gen1	/rest/bible/getBibleText/KJV/Gen.1/HVNGUME
+bible-kjv-ps23	/rest/bible/getBibleText/KJV/Ps.23/HVNGUME
+bible-kjv-interlinear	/rest/bible/getBibleText/KJV/John.3.16/HVN/KJV/INTERLINEAR
+bible-kjv-interleaved	/rest/bible/getBibleText/KJV/John.3.16/HVN/SBLG_th/INTERLEAVED	SBLG_th
+bible-sblg-john316	/rest/bible/getBibleText/SBLG_th/John.3.16/HVNGUME	SBLG_th
+bible-sblg-interlinear	/rest/bible/getBibleText/SBLG_th/John.1.1-5/HVNGUME/SBLG_th/INTERLINEAR	SBLG_th
+bible-oshb-gen11	/rest/bible/getBibleText/OSHB/Gen.1.1/HVNGUME
+bible-oshb-interlinear	/rest/bible/getBibleText/OSHB/Gen.1.1-3/HVNGUME/OSHB/INTERLINEAR
+bible-lxx-gen11	/rest/bible/getBibleText/LXX_th/Gen.1.1/HVNGUME
+bible-cpdv-ps23	/rest/bible/getBibleText/CPDV/Ps.23	CPDV
+bible-sparv-john316	/rest/bible/getBibleText/SpaRV1909/John.3.16	SpaRV1909
+bible-fresegs-john316	/rest/bible/getBibleText/FreSeg21/John.3.16	FreSeg21
+bible-chiuns-john316	/rest/bible/getBibleText/ChiUns/John.3.16	ChiUns
+bible-abpen-john316	/rest/bible/getBibleText/abpen_sb/John.3.16/HVN	abpen_sb
+bible-multi-verses	/rest/bible/getBibleText/KJV/Gen.1.1-3,John.1.1-2/HVN
+commentary-abbott-john316	/rest/bible/getBibleText/Abbott/John.3.16	Abbott
+commentary-abbott-john3	/rest/bible/getBibleText/Abbott/John.3/HVN	Abbott
+commentary-abbott-matt5	/rest/bible/getBibleText/Abbott/Matt.5.1-12/HVN	Abbott
+commentary-tsk-john316	/rest/bible/getBibleText/TSK/John.3.16	TSK
+commentary-tsk-gen11	/rest/bible/getBibleText/TSK/Gen.1.1-3/HVN	TSK
+commentary-tsk-ps23	/rest/bible/getBibleText/TSK/Ps.23/HVN	TSK

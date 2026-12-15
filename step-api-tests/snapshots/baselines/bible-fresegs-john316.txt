@@ -1,0 +1,40 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 31726,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "fr"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "FreSeg21",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "HLNVX",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [],
+ "searchType": "PASSAGE",
+ "selectedOptions": "",
+ "startRange": 31726,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            John 3:16</h2>
+<span lang='fr' dir='ltr' class='verse ltrDirection'>En effet, Dieu a tant aimé le monde qu’il a donné son Fils unique afin que quiconque croit en lui ne périsse pas mais ait la vie éternelle. <p>
+</p> </span> </div>

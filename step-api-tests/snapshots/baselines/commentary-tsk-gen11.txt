@@ -1,0 +1,122 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 6,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "Genesis 1:1-3",
+ "masterVersion": "TSK",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Gen 2",
+  "osisKeyId": "Gen.2"
+ },
+ "options": "",
+ "osisId": "Gen.1.1 Gen.1.2 Gen.1.3",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Gen 1",
+  "osisKeyId": "Gen.1"
+ },
+ "reference": "Gen 1:1-3",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "V"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "HNV",
+ "startRange": 4,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            Genesis 1:1-3</h2>
+<span lang='en' dir='ltr' class='verse ltrDirection'>
+<p>
+</p>
+<a xref='Gen 1:1' class='linkRef' target='_blank' title='Gen 1:1' href='?q=version=TSK|reference=Gen.1.1'>1</a> God creates heaven and earth;<p>
+</p>
+<a xref='Gen 1:3' class='linkRef' target='_blank' title='Gen 1:3' href='?q=version=TSK|reference=Gen.1.3'>3</a> the light;<p>
+</p>
+<a xref='Gen 1:6' class='linkRef' target='_blank' title='Gen 1:6' href='?q=version=TSK|reference=Gen.1.6'>6</a> the firmament;<p>
+</p>
+<a xref='Gen 1:9' class='linkRef' target='_blank' title='Gen 1:9' href='?q=version=TSK|reference=Gen.1.9'>9</a> separates the dry land;<p>
+</p>
+<a xref='Gen 1:14' class='linkRef' target='_blank' title='Gen 1:14' href='?q=version=TSK|reference=Gen.1.14'>14</a> forms the sun, moon, and stars;<p>
+</p>
+<a xref='Gen 1:20' class='linkRef' target='_blank' title='Gen 1:20' href='?q=version=TSK|reference=Gen.1.20'>20</a> fishes and fowls;<p>
+</p>
+<a xref='Gen 1:24' class='linkRef' target='_blank' title='Gen 1:24' href='?q=version=TSK|reference=Gen.1.24'>24</a> cattle, wild beasts, and creeping things;<p>
+</p>
+<a xref='Gen 1:26' class='linkRef' target='_blank' title='Gen 1:26' href='?q=version=TSK|reference=Gen.1.26'>26</a> creates man in his own image, blesses him;<p>
+</p>
+<a xref='Gen 1:29' class='linkRef' target='_blank' title='Gen 1:29' href='?q=version=TSK|reference=Gen.1.29'>29</a> grants the fruits of the earth for food.<p>
+</p>
+<p>
+</p>
+<p>
+</p>beginning.<p>
+</p>
+<a xref='Pro 8:22-24, 16:4, Mar 13:19, Joh 1:1-3, Heb 1:10, 1Jo 1:1' class='linkRef' target='_blank' title='Pro 8:22-24, 16:4, Mar 13:19, Joh 1:1-3, Heb 1:10, 1Jo 1:1' href='?q=version=TSK|reference=Prov.8.22-Prov.8.24+Prov.16.4+Mark.13.19+John.1.1-John.1.3+Heb.1.10+1John.1.1'>Pr 8:22-24; 16:4; Mr 13:19; Joh 1:1-3; Heb 1:10; 1Jo 1:1</a>
+<p>
+</p>God.<p>
+</p>
+<a xref='Exo 20:11, 31:18, 1Ch 16:26, Neh 9:6, Job 26:13, 38:4, Psa 8:3, 33:6, 9' class='linkRef' target='_blank' title='Exo 20:11, 31:18, 1Ch 16:26, Neh 9:6, Job 26:13, 38:4, Psa 8:3, 33:6, 9' href='?q=version=TSK|reference=Exod.20.11+Exod.31.18+1Chr.16.26+Neh.9.6+Job.26.13+Job.38.4+Ps.8.3+Ps.33.6+Ps.33.9'>Ex 20:11; 31:18; 1Ch 16:26; Ne 9:6; Job 26:13; 38:4; Ps 8:3; 33:6,9</a>
+<p>
+</p>
+<a xref='Psa 89:11-12, 96:5, 102:25, 104:24, 30, 115:15, 121:2, 124:8, 134:3' class='linkRef' target='_blank' title='Psa 89:11-12, 96:5, 102:25, 104:24, 30, 115:15, 121:2, 124:8, 134:3' href='?q=version=TSK|reference=Ps.89.11-Ps.89.12+Ps.96.5+Ps.102.25+Ps.104.24+Ps.104.30+Ps.115.15+Ps.121.2+Ps.124.8+Ps.134.3'>Ps 89:11,12; 96:5; 102:25; 104:24,30; 115:15; 121:2; 124:8; 134:3</a>
+<p>
+</p>
+<a xref='Psa 136:5, 146:6, 148:4-5, Pro 3:19, 8:22-30, Ecc 12:1, Isa 37:16, 40:26' class='linkRef' target='_blank' title='Psa 136:5, 146:6, 148:4-5, Pro 3:19, 8:22-30, Ecc 12:1, Isa 37:16, 40:26' href='?q=version=TSK|reference=Ps.136.5+Ps.146.6+Ps.148.4-Ps.148.5+Prov.3.19+Prov.8.22-Prov.8.30+Eccl.12.1+Isa.37.16+Isa.40.26'>Ps 136:5; 146:6; 148:4,5; Pr 3:19; 8:22-30; Ec 12:1; Isa 37:16; 40:26</a>
+<p>
+</p>
+<a xref='Isa 40:28, 42:5, 44:24, 45:18, 51:13, 16, 65:17, Jer 10:12, 32:17' class='linkRef' target='_blank' title='Isa 40:28, 42:5, 44:24, 45:18, 51:13, 16, 65:17, Jer 10:12, 32:17' href='?q=version=TSK|reference=Isa.40.28+Isa.42.5+Isa.44.24+Isa.45.18+Isa.51.13+Isa.51.16+Isa.65.17+Jer.10.12+Jer.32.17'>Isa 40:28; 42:5; 44:24; 45:18; 51:13,16; 65:17; Jer 10:12; 32:17</a>
+<p>
+</p>
+<a xref='Jer 51:15, Zec 12:1, Mat 11:25, Act 4:24, 14:15, 17:24, Rom 1:19-20' class='linkRef' target='_blank' title='Jer 51:15, Zec 12:1, Mat 11:25, Act 4:24, 14:15, 17:24, Rom 1:19-20' href='?q=version=TSK|reference=Jer.51.15+Zech.12.1+Matt.11.25+Acts.4.24+Acts.14.15+Acts.17.24+Rom.1.19-Rom.1.20'>Jer 51:15; Zec 12:1; Mt 11:25; Ac 4:24; 14:15; 17:24; Ro 1:19,20</a>
+<p>
+</p>
+<a xref='Rom 11:36, 1Cor 8:6, Eph 3:9, Col 1:16-17, Heb 1:2, 3:4, 11:3, 2Pe 3:5' class='linkRef' target='_blank' title='Rom 11:36, 1Cor 8:6, Eph 3:9, Col 1:16-17, Heb 1:2, 3:4, 11:3, 2Pe 3:5' href='?q=version=TSK|reference=Rom.11.36+1Cor.8.6+Eph.3.9+Col.1.16-Col.1.17+Heb.1.2+Heb.3.4+Heb.11.3+2Pet.3.5'>Ro 11:36; 1Co 8:6; Eph 3:9; Col 1:16,17; Heb 1:2; 3:4; 11:3; 2Pe 3:5</a>
+<p>
+</p>
+<a xref='Rev 3:14, 4:11, 10:6, 14:7, 21:6, 22:13' class='linkRef' target='_blank' title='Rev 3:14, 4:11, 10:6, 14:7, 21:6, 22:13' href='?q=version=TSK|reference=Rev.3.14+Rev.4.11+Rev.10.6+Rev.14.7+Rev.21.6+Rev.22.13'>Re 3:14; 4:11; 10:6; 14:7; 21:6; 22:13</a>
+</span> <span lang='en' dir='ltr' class='verse ltrDirection'>
+<p>
+</p>without.<p>
+</p>
+<a xref='Job 26:7, Isa 45:18, Jer 4:23, Nah 2:10' class='linkRef' target='_blank' title='Job 26:7, Isa 45:18, Jer 4:23, Nah 2:10' href='?q=version=TSK|reference=Job.26.7+Isa.45.18+Jer.4.23+Nah.2.10'>Job 26:7; Isa 45:18; Jer 4:23; Na 2:10</a>
+<p>
+</p>Spirit.<p>
+</p>
+<a xref='Job 26:14, Psa 33:6, 104:30, Isa 40:12-14' class='linkRef' target='_blank' title='Job 26:14, Psa 33:6, 104:30, Isa 40:12-14' href='?q=version=TSK|reference=Job.26.14+Ps.33.6+Ps.104.30+Isa.40.12-Isa.40.14'>Job 26:14; Ps 33:6; 104:30; Isa 40:12-14</a>
+</span> <span lang='en' dir='ltr' class='verse ltrDirection'>
+<p>
+</p>God.<p>
+</p>
+<a xref='Psa 33:6, 9, 148:5, Mat 8:3, Joh 11:43' class='linkRef' target='_blank' title='Psa 33:6, 9, 148:5, Mat 8:3, Joh 11:43' href='?q=version=TSK|reference=Ps.33.6+Ps.33.9+Ps.148.5+Matt.8.3+John.11.43'>Ps 33:6,9; 148:5; Mt 8:3; Joh 11:43</a>
+<p>
+</p>Let.<p>
+</p>
+<a xref='Job 36:30, 38:19, Psa 97:11, 104:2, 118:27, Isa 45:7, 60:19, Joh 1:5, 9' class='linkRef' target='_blank' title='Job 36:30, 38:19, Psa 97:11, 104:2, 118:27, Isa 45:7, 60:19, Joh 1:5, 9' href='?q=version=TSK|reference=Job.36.30+Job.38.19+Ps.97.11+Ps.104.2+Ps.118.27+Isa.45.7+Isa.60.19+John.1.5+John.1.9'>Job 36:30; 38:19; Ps 97:11; 104:2; 118:27; Isa 45:7; 60:19; Joh 1:5,9</a>
+<p>
+</p>
+<a xref='Joh 3:19, 2Cor 4:6, Eph 5:8, 14, 1Ti 6:16, 1Jo 1:5, 2:8' class='linkRef' target='_blank' title='Joh 3:19, 2Cor 4:6, Eph 5:8, 14, 1Ti 6:16, 1Jo 1:5, 2:8' href='?q=version=TSK|reference=John.3.19+2Cor.4.6+Eph.5.8+Eph.5.14+1Tim.6.16+1John.1.5+1John.2.8'>Joh 3:19; 2Co 4:6; Eph 5:8,14; 1Ti 6:16; 1Jo 1:5; 2:8</a>
+</span> </div>

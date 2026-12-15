@@ -1,0 +1,50 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 6,
+ "extraVersions": "OSHB",
+ "fragment": false,
+ "interlinearMode": "INTERLINEAR",
+ "languageCode": [
+  "hbo",
+  "hbo"
+ ],
+ "longName": "Genesis 1:1-3",
+ "masterVersion": "OHB",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Gen 2",
+  "osisKeyId": "Gen.2"
+ },
+ "options": "ABCDELMOPSTUVXZ",
+ "osisId": "Gen.1.1 Gen.1.2 Gen.1.3",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Gen 1",
+  "osisKeyId": "Gen.1"
+ },
+ "reference": "Gen 1:1-3",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "G"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option.",
+   "option": "N"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "EGHLMNUV",
+ "startRange": 4,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<!-- licensed text masked -->

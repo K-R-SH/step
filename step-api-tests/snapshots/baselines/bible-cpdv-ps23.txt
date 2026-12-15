@@ -1,0 +1,84 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 15571,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "Psalms 23",
+ "masterVersion": "CPDV",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Psa 24",
+  "osisKeyId": "Ps.24"
+ },
+ "options": "HLNVX",
+ "osisId": "Ps.23",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Psa 22",
+  "osisKeyId": "Ps.22"
+ },
+ "reference": "Psa 23",
+ "removedOptions": [],
+ "searchType": "PASSAGE",
+ "selectedOptions": "",
+ "startRange": 15562,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            Psalms 23</h2>      
+        <span class='introduction'>
+      
+        </span>
+     <p>
+</p>
+<span lang='en' dir='ltr' class='verse ltrDirection'>For the First Sabbath. A Psalm of David.<p>
+</p> <span class='startLineGroup'>
+</span> <span class='level1'>
+</span>The earth and all its fullness belong to the Lord:<br /> <span class='level1'>
+</span>the whole world and all that dwells in it.  <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>For he has founded it upon the seas,<br /> <span class='level1'>
+</span>and he has prepared it upon the rivers. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>Who will ascend to the mountain of the Lord?<br /> <span class='level1'>
+</span>And who will stand in his holy place? <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>The innocent of hands and the clean of heart,<br /> <span class='level1'>
+</span>who has not received his soul in vain,<br /> <span class='level1'>
+</span>nor sworn deceitfully to his neighbor. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>He will receive a blessing from the Lord, and mercy from God, his Savior. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>This is the generation that seeks him,<br /> <span class='level1'>
+</span>that seeks the face of the God of Jacob. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>Lift up your gates, you princes,<br /> <span class='level1'>
+</span>and be lifted up, eternal gates. And the King of Glory shall enter. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>Who is this King of Glory? The Lord who is strong and powerful; the Lord powerful in battle. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>Lift up your gates, you princes,<br /> <span class='level1'>
+</span>and be lifted up, eternal gates. And the King of Glory shall enter. <br />
+</span> <span class='level1'>
+</span>
+<span lang='en' dir='ltr' class='verse ltrDirection'>Who is this King of Glory? The Lord of virtue.<br /> <span class='level1'>
+</span>He himself is the King of Glory. <br /> <span class='endLineGroup'>
+</span> </span> </div>

@@ -1,0 +1,48 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 4,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "hbo"
+ ],
+ "longName": "Genesis 1:1",
+ "masterVersion": "OHB",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Gen 2",
+  "osisKeyId": "Gen.2"
+ },
+ "options": "ABCDELMOPSTUVXZ",
+ "osisId": "Gen.1.1",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Gen 1",
+  "osisKeyId": "Gen.1"
+ },
+ "reference": "Gen 1:1",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "G"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option. Please note, the Interlinear mode was selected because you have also selected one of the following options: 'Grammar', 'Vocab. in English', Vocab in Greek / Hebrew, Vocab. transliterated.",
+   "option": "N"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "EGHLMNUV",
+ "startRange": 4,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<!-- licensed text masked -->

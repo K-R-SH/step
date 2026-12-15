@@ -1,0 +1,382 @@
+HTTP 200
+Content-Type: text/html;charset=UTF-8
+
+<!DOCTYPE html">
+<html>
+<head>
+<title>Joh 3 | KJV | STEP | There was a man of the Pharisees , named Nicodemus , a ruler of the Jews :</title>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org/",
+"@type": "WebSite",
+"url": "https://www.STEPBible.org",
+"sameas": "https://en.wikipedia.org/wiki/The_SWORD_Project#STEPBible",
+"description": "Free Bible study software for Windows, Mac and Linux. Software can search and display Greek / Hebrew lexicons, interlinear Bibles...",
+
+"name": "STEPBible - KJV ",
+"author": {
+"@type": "Person",
+"name": "David Instone-Brewer",
+"jobTitle": "Research Fellow",
+"url": "https://cambridge.academia.edu/DInstoneBrewer",
+"affiliation": {
+"@type": "Organization",
+"name": "Tyndale House",
+"url": "https://www.TyndaleHouse.com"
+},
+"memberOf": [
+{
+"@type": "Organization",
+"name": "Studiorum Novi Testamenti Societas",
+"url": "https://snts.online"
+},
+{
+"@type": "Organization",
+"name": "British and Irish Association for Jewish Studies",
+"url": "https://britishjewishstudies.org"
+},
+{
+"@type": "Organization",
+"name": "Committee on Bible Translation",
+"url": "https://www.biblica.com/niv-bible/niv-bible-translators"
+}
+]
+}
+
+}
+</script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#17758F" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>
+<meta step-local content="true"/>
+<meta step-domain content="www.stepbible.org"/>
+<meta step-direction content="true"/>
+<meta property="fb:admins" content="551996214"/>
+<meta name="step.version" content="VERSION"/>
+<meta name="description" content="Free Bible study software for Windows, Mac and Linux. Software can search and display Greek / Hebrew lexicons, interlinear Bibles..."/>
+<meta name="keywords" content="free, bible, study, app, software, bible study, bible app, bible download, free bible, free bible download, free bible study, windows, christian, christian software, online, online bible, download, dictionary, esv, kjv, Christ, Jesus, Lord, God, search, sunday, school, sunday school, lesson, new, old, testament, sermon, notes, cross, reference, church, library, greek, lexicon, tool, resource, research, book, NT, OT, scripture, preach, teach, exegesis, theology, word"/>
+<link rel="shortcut icon" href="images/step-favicon.ico"/>
+<link rel="canonical" href="http://www.stepbible.org/?q=version=KJV@reference=John.3"/>
+<style>
+:root {
+--clrHighlight: #17758F;
+--clrHighlightBg: #17758F;
+--clrStrongText: #447888;
+--clrLexiconFocusBG: #c8d8dc;
+--clrRelatedWordBg: #b2e5f3;
+--clrBackground: #ffffff;
+--clrText: #5d5d5d;
+--clr2ndHover: #d3d3d3;
+}
+</style>
+<link rel="stylesheet" type="text/css" href="css/step.VERSION.min.css"/>
+</head>
+<!-- The following line has to use background and color style.  Using stepFgBg class does not work for the side panel.  -->
+<body style="background-color:var(--clrBackground);color:var(--clrText)">
+<!-- Wrap all page content here -->
+<div id="wrap">
+<!-- Fixed navbar -->
+<div id="stepnavbar" class="navbar navbar-default navbar-fixed-top">
+<div>
+<div class="navbar-header search-form">
+<div class="navbar-brand col-xs-12">
+<span class="hidden-xs title" title="Reset to default configuration">
+<a href="/?noredirect" class="logo">
+<img class="hidden-narrow" src="/step.png" alt="STEP" width="90px" height="22px">
+</a>
+<a href="/?noredirect" class="logo">
+<img class="hidden-not-narrow" src="/images/narrow_step_logo.png" alt="STEP">
+</a>
+</span>
+<span class="help">
+<div class="headerButtons pull-right">
+<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+<a data-button-name="copy" data-button-location="navbar" id="copy-icon" style="padding-left:5px" href="javascript:step.util.copyModal();" title="Copy">
+<i class="glyphicon glyphicon-copy"></i><span class="hidden-xs navbarIconDesc">&nbsp;&nbsp;Copy</span>
+</a>
+<span data-button-name="resources" data-button-location="navbar" class="dropdown">
+<a id="report-icon" style="padding-left:5px" class="dropdown-toggle" data-toggle="dropdown" title="Resources powered by STEPBible">
+<i class="glyphicon glyphicon-th-list"></i><span class="navbarIconDesc hidden-xs">&nbsp;&nbsp;Resources</span>
+</a>
+<ul class="dropdown-menu pull-right">
+<li><a href="html/gospel_harmony.html" target="_blank">Harmony of the Gospels</a></li>
+<li><a href="html/miracles.html" target="_blank">Miracles in the Bible</a></li>
+<li><a href="html/nt_letters.html" target="_blank">New Testament Letter Structure</a></li>
+<li><a href="html/ot_parallel.html" target="_blank">Old Testament parallels</a></li>
+<li><a href="html/ot_in_nt.html" target="_blank">Old Testament used in the New Testament</a></li>
+<li><a href="html/names.html" target="_blank">Names of God</a></li>
+<li><a href="html/prophets.html" target="_blank">Prophets in the Bible</a></li>
+<li><a href="html/places.html" target="_blank">Places in the Bible</a></li>
+<li><a href="html/J_AppsHtml/J_Genealogy/j_peopleSplit3.html?showBuiltInTrees" target="_blank">People in the Bible</a></li>
+<li><a href="html/split.html?/?q=reference=Gen.1&skipwelcome&secondURL=https://docs.google.com/document/d/1hrMcTGxC1QQphh3oICwyb195gGjlctyUTs5PTlvLCkI/preview" target="_blank">Create your own notes</a></li>
+<li><a href="html/J_AppsHtml/J_Chronology/j_chronologySplit3.html" target="_blank">Chronology</a></li>
+<li><a href="html/reports_by_step.html" target="_blank">Reading Plans</a></li>
+</ul>
+</span>
+<a data-button-name="analysis" data-button-location="navbar" id="stats-icon" style="padding-left:5px" href="javascript:step.util.ui.initSidebar('analysis');" title="Analysis">
+<i class="glyphicon glyphicon-stats"></i><span class="hidden-xs navbarIconDesc">&nbsp;&nbsp;Analysis</span>
+</a>
+<a data-button-name="bookmarks" data-button-location="navbar" id="bookmark-icon" style="padding-left:5px" href="javascript:step.util.ui.initSidebar('history');" title="Bookmarks and recent texts">
+<i class="glyphicon glyphicon-bookmark"></i><span class="hidden-xs navbarIconDesc">&nbsp;Bookmarks</span>
+</a>
+<a data-button-name="fonts" data-button-location="navbar" id="fonts-icon" style="padding-left:5px" href="javascript:step.util.showFontSettings();" title="Font size">
+<span class="largerFont" style="color:white;background:#5E5E5E;font-size:18px">A</span>
+<span class="hidden-xs navbarIconDesc">&nbsp;Font</span>
+</a>
+<a data-button-name="grammar" data-button-location="navbar" id="colorgrammar-icon" style="padding-left:5px" href="javascript:step.util.ui.initSidebar('color');" title="Grammar">
+<span class="largerFont" style="background:url(/images/wave.png) repeat-x 100% 100%;font-size:18px;padding-bottom:7px">G</span>
+<span class="largerFont hidden-xs hidden-sm navbarIconDesc" style="margin-left:-2">rammar</span>
+</a>
+<a id="examples-icon1" style="padding-left:5px" class="navbarIconDesc hidden-sm hideen-md hidden-lg" href="javascript:step.util.ui.showTutorial();" title="Frequently asked questions">
+<i style="vertical-align:middle" class="glyphicon glyphicon-question-sign hidden-sm hidden-md hidden-lg"></i>
+</a>
+<span data-button-name="languages" data-button-location="navbar" class="navbar-collapse collapse">
+<span class="dropdown">
+<a id="languages-icon" style="padding-left:5px" class="dropdown-toggle extrapad-xs" data-toggle="dropdown" title="Language">
+<i class="glyphicon icon-language">
+<svg xmlns="http://www.w3.org/2000/svg" height="22" width="22" viewBox="0 0 24 24">
+<path d="M0 0h24v24H0z" fill="none"/>
+<path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+</svg>
+</i>
+<span class="navbarIconDesc">Language</span>
+</a>
+<ul id="languageMenu" class="kolumny pull-right dropdown-menu">
+<li><a href="http://crowdin.net/project/step" target="_new">Help translate STEP into your language.</a></li>
+</ul>
+</span>
+<a data-button-name="faq" data-button-location="navbar" id="examples-icon2" class="hidden-xs" style="padding-left:5px" href="javascript:step.util.ui.showTutorial();" title="Frequently asked questions">
+<i class="glyphicon glyphicon-question-sign hidden-xs"></i><span class="hidden-xs hidden-sm navbarIconDesc">&nbsp;FAQ</span>
+</a>
+<span class="dropdown">
+<a id="more-icon" style="padding-left:5px" class="dropdown-toggle helpMenuTrigger" data-toggle="dropdown" title="Help">
+<i class="glyphicon glyphicon-option-vertical"></i><span style="vertical-align:bottom;line-height:10px" class="navbarIconDesc">More</span>
+</a>
+<ul class="dropdown-menu pull-right helpMenu" dir="ltr">
+<!-- <li class="quick_tutorial"><a href="javascript:void(0)" name="TUTORIAL">Quick tryout links</a></li> -->
+<li class="extrapad-other"><a href="https://www.stepbible.org/videos" target="_blank">Video demonstrations</a></li>
+<li><a href="J_Apps/J_UserGuide/application.html" target="_blank">Guide & Instructions</a></li>
+<li class="available_bibles_and_commentaries"><a href="/versions.jsp" target="_blank" name="AVAILABLE_BIBLES_AND_COMMENTARIES">Available Bibles etc</a></li>
+<li><a href="/setup.jsp">Install more Bibles...</a></li>
+<li class="classicalUI"><a href="javascript:void(0)">Classical interface&nbsp;<span id="classicalUICheck" class="glyphicon glyphicon-check" style="font-size:11px"></span></a></li>
+<li class="resetEverything"><a href="javascript:void(0)">Reset everything</a></li>
+<li><a href="J_Apps/J_UserGuide/application.html?page=volunteers" target="_blank">How to help</a></li>
+<li><a target="_new" href="J_Apps/J_UserGuide/application.html?page=copyrights-licences" name="COPYRIGHT">Copyright & licenses</a></li>
+<li class="aboutModalTrigger"><a href="javascript:void(0)" name="ABOUT">About...</a></li>
+<li><a href="/shutdown.jsp">Exit</a></li>
+</ul>
+</span>
+</span>
+</div>
+</span>
+<form role="form">
+<div class="input-group" id="top_input_area" style="display:none">
+<input id="masterSearch" type="text" class="form-control input-lg">
+<span class="input-group-btn findButton">
+<span>Search</span><i class="find glyphicon glyphicon-search"></i>
+</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="mainPanel row row-offcanvas">
+<div class="" id='columnHolder'>
+<div class="col-sm-6 col-xs-12 column">
+<div class="passageContainer active" passage-id=0>
+<div class="passageText ui-widget">
+<div class="passageOptionsGroup">
+<div class="pull-right">
+<span class="nextPreviousChapterGroup"
+style="">
+<a class="previousChapter" href="/?q=version=KJV@reference=John.2"
+title="Displays the previous chapter">
+<i class="glyphicon glyphicon-arrow-left"></i></a>
+<a class="nextChapter" href="/?q=version=KJV@reference=John.4"
+title='Displays the next chapter'>
+<i class="glyphicon glyphicon-arrow-right"></i>
+</a>
+</span>
+<span class=" hidden-xs">
+<a id="resizeButton" class="resizePanel" title="Increase size of panel" style="display:none">
+<i class="glyphicon glyphicon-resize-full" style="display:inline"></i>
+<i class="glyphicon glyphicon-resize-small" style="display:none"></i>
+</a>
+</span>
+<span class="dropdown copyDropdown" style="background-color:var(--clrBackground)"
+data-button-name="copy" data-button-location="panel"></span>
+<span class="dropdown settingsDropdown" style="background-color:var(--clrBackground)">
+<a class="dropdown-toggle showSettings" data-toggle="dropdown"
+title="Options">
+<i class="glyphicon glyphicon-cog"></i>
+</a>
+</span>
+<a class="openNewPanel hidden-xs" title="New panel">
+<i class="glyphicon glyphicon-plus"></i>
+</a>
+<a class="closeColumn disabled hidden-xs" title="Close">
+<i class="glyphicon glyphicon-remove"></i>
+</a>
+</div>
+<div class="resultsLabel pull-right" style="margin-right: 5px">
+</div>
+</div>
+<div class="passageContent" itemprop="text">
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'><h2 class='xgen'>
+                                ‏
+                            John 3</h2> <h2 class='heading chapter'>CHAPTER 3.</h2> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.1' class='verseLink'><span class='verseNumber'>1</span></a><a name='John.3.1' class='verseLink'></a><span morph='robinson:T-GPM' strong='G3588 lemma.TR:των'></span><span morph='robinson:V-IAI-3S' strong='G1510 lemma.TR:ην'>There was</span> <span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'></span><span morph='robinson:N-NSM' strong='G0444 lemma.TR:ανθρωπος'>a man</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:T-GPM robinson:N-GPM' strong='G3588 G5330 lemma.TR:των lemma.TR:φαρισαιων'>the Pharisees</span>, <span morph='robinson:N-NSN' strong='G3686 lemma.TR:ονομα'>named</span> <span morph='robinson:N-NSM' strong='G3530 lemma.TR:νικοδημος'>Nicodemus</span>, <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'></span><span morph='robinson:N-NSM' strong='G0758 lemma.TR:αρχων'>a ruler</span> <span morph='robinson:A-GPM' strong='G2453 lemma.TR:ιουδαιων'>of the Jews</span>:</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.2' class='verseLink'><span class='verseNumber'>2</span></a><a name='John.3.2' class='verseLink'></a><span morph='robinson:D-NSM' strong='G3778 lemma.TR:ουτος'>The same</span> <span morph='robinson:V-2AAI-3S' strong='G2064 lemma.TR:ηλθεν'>came</span> <span morph='robinson:PREP' strong='G4314 lemma.TR:προς'>to</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2424G lemma.TR:τον lemma.TR:ιησουν'>Jesus</span> <span morph='robinson:N-GSF' strong='G3571 lemma.TR:νυκτος'>by night</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-2AAI-3S' strong='G3004G lemma.TR:ειπεν'>said</span> <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'>unto him</span>, <span morph='robinson:HEB' strong='G4461 lemma.TR:ραββι'>Rabbi</span>, <span morph='robinson:V-RAI-1P' strong='G1492G lemma.TR:οιδαμεν'>we know</span> <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:V-2RAI-2S' strong='G2064 lemma.TR:εληλυθας'>thou art</span> <span morph='robinson:N-NSM' strong='G1320 lemma.TR:διδασκαλος'>a teacher</span> <span morph='robinson:V-2RAI-2S' strong='G2064 lemma.TR:εληλυθας'>come</span> <span morph='robinson:PREP' strong='G0575 lemma.TR:απο'>from</span> <span morph='robinson:N-GSM' strong='G2316 lemma.TR:θεου'>God</span>: <span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>for</span> <span morph='robinson:A-NSM-N' strong='G3762 lemma.TR:ουδεις'>no man</span> <span morph='robinson:V-PNI-3S' strong='G1410 lemma.TR:δυναται'>can</span> <span morph='robinson:V-PAN' strong='G4160G lemma.TR:ποιειν'>do</span> <span morph='robinson:D-APN' strong='G3778 lemma.TR:ταυτα'>these</span> <span morph='robinson:T-APN robinson:N-APN' strong='G3588 G4592 lemma.TR:τα lemma.TR:σημεια'>miracles</span> <span morph='robinson:R-APN' strong='G3739 lemma.TR:α'>that</span> <span morph='robinson:P-2NS' strong='G4771 lemma.TR:συ'>thou</span> <span morph='robinson:V-PAI-2S' strong='G4160G lemma.TR:ποιεις'>doest</span>, <span morph='robinson:COND' strong='G1437 lemma.TR:εαν'></span><span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>except</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος'>God</span> <span morph='robinson:V-PAS-3S' strong='G1510 lemma.TR:η'>be</span> <span morph='robinson:PREP' strong='G3326 lemma.TR:μετ'>with</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>him</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.3' class='verseLink'><span class='verseNumber'>3</span></a><a name='John.3.3' class='verseLink'></a><span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2424G lemma.TR:ο lemma.TR:ιησους'>Jesus</span> <span morph='robinson:V-ADI-3S' strong='G0611 lemma.TR:απεκριθη'>answered</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-2AAI-3S' strong='G3004G lemma.TR:ειπεν'>said</span> <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'>unto him</span>, <span class='q'><span morph='robinson:HEB' strong='G0281 lemma.TR:αμην'>Verily</span>, <span morph='robinson:HEB' strong='G0281 lemma.TR:αμην'>verily</span>, <span morph='robinson:V-PAI-1S' strong='G3004G lemma.TR:λεγω'>I say</span> <span morph='robinson:P-2DS' strong='G4771 lemma.TR:σοι'>unto thee</span>, <span morph='robinson:COND' strong='G1437 lemma.TR:εαν'></span><span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>Except</span> <span morph='robinson:X-NSM' strong='G5100 lemma.TR:τις'>a man</span> <span morph='robinson:V-APS-3S' strong='G1080 lemma.TR:γεννηθη'>be born</span> <span morph='robinson:ADV' strong='G0509 lemma.TR:ανωθεν'>again</span>, <span morph='robinson:PRT-N robinson:V-PNI-3S' strong='G3756 G1410 lemma.TR:ου lemma.TR:δυναται'>he cannot</span> <span morph='robinson:V-2AAN' strong='G3708G lemma.TR:ιδειν'>see</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G0932 lemma.TR:την lemma.TR:βασιλειαν'>the kingdom</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G2316 lemma.TR:του lemma.TR:θεου'>of God</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.4' class='verseLink'><span class='verseNumber'>4</span></a><a name='John.3.4' class='verseLink'></a><span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G3530 lemma.TR:ο lemma.TR:νικοδημος'>Nicodemus</span> <span morph='robinson:V-PAI-3S' strong='G3004G lemma.TR:λεγει'>saith</span> <span morph='robinson:PREP' strong='G4314 lemma.TR:προς'>unto</span> <span morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον'>him</span>, <span morph='robinson:ADV-I' strong='G4459 lemma.TR:πως'>How</span> <span morph='robinson:V-PNI-3S' strong='G1410 lemma.TR:δυναται'>can</span> <span morph='robinson:N-NSM' strong='G0444 lemma.TR:ανθρωπος'>a man</span> <span morph='robinson:V-APN' strong='G1080 lemma.TR:γεννηθηναι'>be born</span> <span morph='robinson:V-PAP-NSM' strong='G1510 lemma.TR:ων'>when he is</span> <span morph='robinson:N-NSM' strong='G1088 lemma.TR:γερων'>old</span>? <span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'></span><span morph='robinson:V-PNI-3S' strong='G1410 lemma.TR:δυναται'>can he</span> <span morph='robinson:V-2AAN' strong='G1525 lemma.TR:εισελθειν'>enter</span> <span morph='robinson:ADV' strong='G1208 lemma.TR:δευτερον'>the second time</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>into</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-GSF robinson:N-GSF' strong='G3588 G3384 lemma.TR:της lemma.TR:μητρος'>mother’s</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G2836 lemma.TR:την lemma.TR:κοιλιαν'>womb</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-APN' strong='G1080 lemma.TR:γεννηθηναι'>be born</span>?</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.5' class='verseLink'><span class='verseNumber'>5</span></a><a name='John.3.5' class='verseLink'></a><span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2424G lemma.TR:ο lemma.TR:ιησους'>Jesus</span> <span morph='robinson:V-ADI-3S' strong='G0611 lemma.TR:απεκριθη'>answered</span>, <span class='q'><span morph='robinson:HEB' strong='G0281 lemma.TR:αμην'>Verily</span>, <span morph='robinson:HEB' strong='G0281 lemma.TR:αμην'>verily</span>, <span morph='robinson:V-PAI-1S' strong='G3004G lemma.TR:λεγω'>I say</span> <span morph='robinson:P-2DS' strong='G4771 lemma.TR:σοι'>unto thee</span>, <span morph='robinson:COND robinson:PRT-N' strong='G1437 G3361 lemma.TR:εαν lemma.TR:μη'>Except</span> <span morph='robinson:X-NSM' strong='G5100 lemma.TR:τις'>a man</span> <span morph='robinson:V-APS-3S' strong='G1080 lemma.TR:γεννηθη'>be born</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εξ'>of</span> <span morph='robinson:N-GSN' strong='G5204 lemma.TR:υδατος'>water</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span><em>of</em></span> <span morph='robinson:N-GSN' strong='G4151G lemma.TR:πνευματος'>the Spirit</span>, <span morph='robinson:PRT-N robinson:V-PNI-3S' strong='G3756 G1410 lemma.TR:ου lemma.TR:δυναται'>he cannot</span> <span morph='robinson:V-2AAN' strong='G1525 lemma.TR:εισελθειν'>enter</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>into</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G0932 lemma.TR:την lemma.TR:βασιλειαν'>the kingdom</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G2316 lemma.TR:του lemma.TR:θεου'>of God</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.6' class='verseLink'><span class='verseNumber'>6</span></a><a name='John.3.6' class='verseLink'></a><span class='q'><span morph='robinson:T-NSN' strong='G3588 lemma.TR:το'></span><span morph='robinson:T-NSN' strong='G3588 lemma.TR:το'></span><span morph='robinson:V-RPP-NSN' strong='G1080 lemma.TR:γεγεννημενον'>That which is born</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:T-GSF robinson:N-GSF' strong='G3588 G4561 lemma.TR:της lemma.TR:σαρκος'>the flesh</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:N-NSF' strong='G4561 lemma.TR:σαρξ'>flesh</span>; <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-RPP-NSN' strong='G1080 lemma.TR:γεγεννημενον'>that which is born</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:T-GSN robinson:N-GSN' strong='G3588 G4151G lemma.TR:του lemma.TR:πνευματος'>the Spirit</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:N-NSN' strong='G4151G lemma.TR:πνευμα'>spirit</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.7' class='verseLink'><span class='verseNumber'>7</span></a><a name='John.3.7' class='verseLink'></a><span class='q'><span morph='robinson:V-AAS-2S' strong='G2296 lemma.TR:θαυμασης'>Marvel</span> <span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>not</span> <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:V-2AAI-1S' strong='G3004G lemma.TR:ειπον'>I said</span> <span morph='robinson:P-2DS' strong='G4771 lemma.TR:σοι'>unto thee</span>, <span morph='robinson:P-2AP' strong='G4771 lemma.TR:υμας'>Ye</span> <span morph='robinson:V-PAI-3S' strong='G1163 lemma.TR:δει'>must</span> <span morph='robinson:V-APN' strong='G1080 lemma.TR:γεννηθηναι'>be born</span> <span morph='robinson:ADV' strong='G0509 lemma.TR:ανωθεν'>again</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.8' class='verseLink'><span class='verseNumber'>8</span></a><a name='John.3.8' class='verseLink'></a><span class='q'><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:T-NSN robinson:N-NSN' strong='G3588 G4151H lemma.TR:το lemma.TR:πνευμα'>The wind</span> <span morph='robinson:V-PAI-3S' strong='G4154 lemma.TR:πνει'>bloweth</span> <span morph='robinson:ADV' strong='G3699 lemma.TR:οπου'>where</span> <span morph='robinson:V-PAI-3S' strong='G2309 lemma.TR:θελει'>it listeth</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAI-2S' strong='G0191 lemma.TR:ακουεις'>thou hearest</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G5456H lemma.TR:την lemma.TR:φωνην'>the sound</span> <span morph='robinson:P-GSN' strong='G0846 lemma.TR:αυτου'>thereof</span>, <span morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ'>but</span> <span morph='robinson:V-RAI-2S' strong='G1492G lemma.TR:οιδας'>canst</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ουκ'>not</span> <span morph='robinson:V-RAI-2S' strong='G1492G lemma.TR:οιδας'>tell</span> <span morph='robinson:ADV-I' strong='G4159 lemma.TR:ποθεν'>whence</span> <span morph='robinson:V-PNI-3S' strong='G2064 lemma.TR:ερχεται'>it cometh</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:ADV-I' strong='G4226 lemma.TR:που'>whither</span> <span morph='robinson:V-PAI-3S' strong='G5217 lemma.TR:υπαγει'>it goeth</span>: <span morph='robinson:ADV' strong='G3779 lemma.TR:ουτως'>so</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:A-NSM' strong='G3956 lemma.TR:πας'>every</span> <span morph='robinson:V-RPP-NSM' strong='G1080 lemma.TR:γεγεννημενος'>one that is born</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:T-GSN robinson:N-GSN' strong='G3588 G4151H lemma.TR:του lemma.TR:πνευματος'>the Spirit</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.9' class='verseLink'><span class='verseNumber'>9</span></a><a name='John.3.9' class='verseLink'></a><span morph='robinson:N-NSM' strong='G3530 lemma.TR:νικοδημος'>Nicodemus</span> <span morph='robinson:V-ADI-3S' strong='G0611 lemma.TR:απεκριθη'>answered</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-2AAI-3S' strong='G3004G lemma.TR:ειπεν'>said</span> <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'>unto him</span>, <span morph='robinson:ADV-I' strong='G4459 lemma.TR:πως'>How</span> <span morph='robinson:V-PNI-3S' strong='G1410 lemma.TR:δυναται'>can</span> <span morph='robinson:D-NPN' strong='G3778 lemma.TR:ταυτα'>these things</span> <span morph='robinson:V-2ADN' strong='G1096 lemma.TR:γενεσθαι'>be</span>?</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.10' class='verseLink'><span class='verseNumber'>10</span></a><a name='John.3.10' class='verseLink'></a><span morph='robinson:T-GSM' strong='G3588 lemma.TR:του'></span><span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2424G lemma.TR:ο lemma.TR:ιησους'>Jesus</span> <span morph='robinson:V-ADI-3S' strong='G0611 lemma.TR:απεκριθη'>answered</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-2AAI-3S' strong='G3004G lemma.TR:ειπεν'>said</span> <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'>unto him</span>, <span class='q'><span morph='robinson:V-PAI-2S' strong='G1510 lemma.TR:ει'>Art</span> <span morph='robinson:P-2NS' strong='G4771 lemma.TR:συ'>thou</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G1320 lemma.TR:ο lemma.TR:διδασκαλος'>a master</span> <span morph='robinson:N-PRI' strong='G2474 lemma.TR:ισραηλ'>of Israel</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAI-2S' strong='G1097 lemma.TR:γινωσκεις'>knowest</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'>not</span> <span morph='robinson:D-APN' strong='G3778 lemma.TR:ταυτα'>these things</span>?</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.11' class='verseLink'><span class='verseNumber'>11</span></a><a name='John.3.11' class='verseLink'></a><span class='q'><span morph='robinson:HEB' strong='G0281 lemma.TR:αμην'>Verily</span>, <span morph='robinson:HEB' strong='G0281 lemma.TR:αμην'>verily</span>, <span morph='robinson:V-PAI-1S' strong='G3004G lemma.TR:λεγω'>I say</span> <span morph='robinson:P-2DS' strong='G4771 lemma.TR:σοι'>unto thee</span>, <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'></span><span morph='robinson:V-PAI-1P' strong='G2980 lemma.TR:λαλουμεν'>We speak</span> <span morph='robinson:R-ASN' strong='G3739 lemma.TR:ο'>that</span> <span morph='robinson:V-RAI-1P' strong='G1492G lemma.TR:οιδαμεν'>we do know</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAI-1P' strong='G3140 lemma.TR:μαρτυρουμεν'>testify</span> <span morph='robinson:R-ASN' strong='G3739 lemma.TR:ο'>that</span> <span morph='robinson:V-RAI-1P-ATT' strong='G3708G lemma.TR:εωρακαμεν'>we have seen</span>; <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAI-2P' strong='G2983 lemma.TR:λαμβανετε'>ye receive</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'>not</span> <span morph='robinson:P-1GP' strong='G1473 lemma.TR:ημων'>our</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G3141 lemma.TR:την lemma.TR:μαρτυριαν'>witness</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.12' class='verseLink'><span class='verseNumber'>12</span></a><a name='John.3.12' class='verseLink'></a><span class='q'><span morph='robinson:T-APN' strong='G3588 lemma.TR:τα'></span><span morph='robinson:T-APN' strong='G3588 lemma.TR:τα'></span><span morph='robinson:COND' strong='G1487G lemma.TR:ει'>If</span> <span morph='robinson:V-2AAI-1S' strong='G3004G lemma.TR:ειπον'>I have told</span> <span morph='robinson:P-2DP' strong='G4771 lemma.TR:υμιν'>you</span> <span morph='robinson:A-APN' strong='G1919 lemma.TR:επιγεια'>earthly things</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAI-2P' strong='G4100 lemma.TR:πιστευετε'>ye believe</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'>not</span>, <span morph='robinson:ADV-I' strong='G4459 lemma.TR:πως'>how</span> <span morph='robinson:V-FAI-2P' strong='G4100 lemma.TR:πιστευσετε'>shall ye believe</span>, <span morph='robinson:COND' strong='G1437 lemma.TR:εαν'>if</span> <span morph='robinson:V-2AAS-1S' strong='G3004G lemma.TR:ειπω'>I tell</span> <span morph='robinson:P-2DP' strong='G4771 lemma.TR:υμιν'>you</span> <span><em>of</em></span> <span morph='robinson:A-APN' strong='G2032 lemma.TR:επουρανια'>heavenly things</span>?</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.13' class='verseLink'><span class='verseNumber'>13</span></a><a name='John.3.13' class='verseLink'></a><span class='q'><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>And</span> <span morph='robinson:A-NSM-N' strong='G3762 lemma.TR:ουδεις'>no man</span> <span morph='robinson:V-RAI-3S' strong='G0305 lemma.TR:αναβεβηκεν'>hath ascended up</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>to</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G3772 lemma.TR:τον lemma.TR:ουρανον'>heaven</span>, <span morph='robinson:COND' strong='G1487H lemma.TR:ει'></span><span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>but</span> <span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'>he that</span> <span morph='robinson:V-2AAP-NSM' strong='G2597 lemma.TR:καταβας'>came down</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>from</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G3772 lemma.TR:του lemma.TR:ουρανου'>heaven</span>, <span><em>even</em></span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G5207 lemma.TR:ο lemma.TR:υιος'>the Son</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G0444 lemma.TR:του lemma.TR:ανθρωπου'>of man</span> <span morph='robinson:V-PAP-NSM' strong='G1510 lemma.TR:ων'>which is</span> <span morph='robinson:PREP' strong='G1722 lemma.TR:εν'>in</span> <span morph='robinson:T-DSM robinson:N-DSM' strong='G3588 G3772 lemma.TR:τω lemma.TR:ουρανω'>heaven</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.14' class='verseLink'><span class='verseNumber'>14</span></a><a name='John.3.14' class='verseLink'></a><span class='q'><span morph='robinson:T-DSF' strong='G3588 lemma.TR:τη'></span><span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>And</span> <span morph='robinson:ADV' strong='G2531 lemma.TR:καθως'>as</span> <span morph='robinson:N-NSM' strong='G3475 lemma.TR:μωσης'>Moses</span> <span morph='robinson:V-AAI-3S' strong='G5312 lemma.TR:υψωσεν'>lifted up</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G3789 lemma.TR:τον lemma.TR:οφιν'>the serpent</span> <span morph='robinson:PREP' strong='G1722 lemma.TR:εν'>in</span> <span morph='robinson:A-DSF' strong='G2048 lemma.TR:ερημω'>the wilderness</span>, <span morph='robinson:ADV' strong='G3779 lemma.TR:ουτως'>even so</span> <span morph='robinson:V-PAI-3S' strong='G1163 lemma.TR:δει'>must</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G5207 lemma.TR:τον lemma.TR:υιον'>the Son</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G0444 lemma.TR:του lemma.TR:ανθρωπου'>of man</span> <span morph='robinson:V-APN' strong='G5312 lemma.TR:υψωθηναι'>be lifted up</span>:</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.15' class='verseLink'><span class='verseNumber'>15</span></a><a name='John.3.15' class='verseLink'></a><span class='q'><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:CONJ' strong='G2443 lemma.TR:ινα'>That</span> <span morph='robinson:A-NSM' strong='G3956 lemma.TR:πας'>whosoever</span> <span morph='robinson:V-PAP-NSM' strong='G4100 lemma.TR:πιστευων'>believeth</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>in</span> <span morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον'>him</span> <span morph='robinson:V-2AMS-3S' strong='G0622 lemma.TR:αποληται'>should</span> <span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>not</span> <span morph='robinson:V-2AMS-3S' strong='G0622 lemma.TR:αποληται'>perish</span>, <span morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ'>but</span> <span morph='robinson:V-PAS-3S' strong='G2192 lemma.TR:εχη'>have</span> <span morph='robinson:A-ASF' strong='G0166 lemma.TR:αιωνιον'>eternal</span> <span morph='robinson:N-ASF' strong='G2222 lemma.TR:ζωην'>life</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.16' class='verseLink'><span class='verseNumber'>16</span></a><a name='John.3.16' class='verseLink'></a><span class='q'><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:T-ASM' strong='G3588 lemma.TR:τον'></span><span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>For</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος'>God</span> <span morph='robinson:ADV' strong='G3779 lemma.TR:ουτως'>so</span> <span morph='robinson:V-AAI-3S' strong='G0025 lemma.TR:ηγαπησεν'>loved</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2889 lemma.TR:τον lemma.TR:κοσμον'>the world</span>, <span morph='robinson:CONJ' strong='G5620 lemma.TR:ωστε'>that</span> <span morph='robinson:V-AAI-3S' strong='G1325 lemma.TR:εδωκεν'>he gave</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:A-ASM' strong='G3439 lemma.TR:μονογενη'>only begotten</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G5207 lemma.TR:τον lemma.TR:υιον'>Son</span>, <span morph='robinson:CONJ' strong='G2443 lemma.TR:ινα'>that</span> <span morph='robinson:A-NSM' strong='G3956 lemma.TR:πας'>whosoever</span> <span morph='robinson:V-PAP-NSM' strong='G4100 lemma.TR:πιστευων'>believeth</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>in</span> <span morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον'>him</span> <span morph='robinson:V-2AMS-3S' strong='G0622 lemma.TR:αποληται'>should</span> <span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>not</span> <span morph='robinson:V-2AMS-3S' strong='G0622 lemma.TR:αποληται'>perish</span>, <span morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ'>but</span> <span morph='robinson:V-PAS-3S' strong='G2192 lemma.TR:εχη'>have</span> <span morph='robinson:A-ASF' strong='G0166 lemma.TR:αιωνιον'>everlasting</span> <span morph='robinson:N-ASF' strong='G2222 lemma.TR:ζωην'>life</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.17' class='verseLink'><span class='verseNumber'>17</span></a><a name='John.3.17' class='verseLink'></a><span class='q'><span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>For</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος'>God</span> <span morph='robinson:V-AAI-3S' strong='G0649 lemma.TR:απεστειλεν'>sent</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'>not</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G5207 lemma.TR:τον lemma.TR:υιον'>Son</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>into</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2889 lemma.TR:τον lemma.TR:κοσμον'>the world</span> <span morph='robinson:CONJ' strong='G2443 lemma.TR:ινα'>to</span> <span morph='robinson:V-PAS-3S' strong='G2919 lemma.TR:κρινη'>condemn</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2889 lemma.TR:τον lemma.TR:κοσμον'>the world</span>; <span morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ'>but</span> <span morph='robinson:CONJ' strong='G2443 lemma.TR:ινα'>that</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2889 lemma.TR:ο lemma.TR:κοσμος'>the world</span> <span morph='robinson:PREP' strong='G1223 lemma.TR:δι'>through</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>him</span> <span morph='robinson:V-APS-3S' strong='G4982 lemma.TR:σωθη'>might be saved</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.18' class='verseLink'><span class='verseNumber'>18</span></a><a name='John.3.18' class='verseLink'></a><span class='q'><span morph='robinson:T-GSM' strong='G3588 lemma.TR:του'></span><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:V-PAP-NSM' strong='G4100 lemma.TR:πιστευων'>He that believeth</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>on</span> <span morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον'>him</span> <span morph='robinson:V-PPI-3S' strong='G2919 lemma.TR:κρινεται'>is</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'>not</span> <span morph='robinson:V-PPI-3S' strong='G2919 lemma.TR:κρινεται'>condemned</span>: <span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>but</span> <span morph='robinson:V-PAP-NSM' strong='G4100 lemma.TR:πιστευων'>he that believeth</span> <span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>not</span> <span morph='robinson:V-RPI-3S' strong='G2919 lemma.TR:κεκριται'>is condemned</span> <span morph='robinson:ADV' strong='G2235 lemma.TR:ηδη'>already</span>, <span morph='robinson:CONJ' strong='G3754H lemma.TR:οτι'>because</span> <span morph='robinson:V-RAI-3S' strong='G4100 lemma.TR:πεπιστευκεν'>he hath</span> <span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>not</span> <span morph='robinson:V-RAI-3S' strong='G4100 lemma.TR:πεπιστευκεν'>believed</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>in</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G3686 lemma.TR:το lemma.TR:ονομα'>the name</span> <span morph='robinson:A-GSM' strong='G3439 lemma.TR:μονογενους'>of the only begotten</span> <span morph='robinson:N-GSM' strong='G5207 lemma.TR:υιου'>Son</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G2316 lemma.TR:του lemma.TR:θεου'>of God</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.19' class='verseLink'><span class='verseNumber'>19</span></a><a name='John.3.19' class='verseLink'></a><span class='q'><span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>And</span> <span morph='robinson:D-NSF' strong='G3778 lemma.TR:αυτη'>this</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:T-NSF robinson:N-NSF' strong='G3588 G2920 lemma.TR:η lemma.TR:κρισις'>the condemnation</span>, <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:T-NSN robinson:N-NSN' strong='G3588 G5457 lemma.TR:το lemma.TR:φως'>light</span> <span morph='robinson:V-2RAI-3S' strong='G2064 lemma.TR:εληλυθεν'>is come</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>into</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2889 lemma.TR:τον lemma.TR:κοσμον'>the world</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:T-NPM robinson:N-NPM' strong='G3588 G0444 lemma.TR:οι lemma.TR:ανθρωποι'>men</span> <span morph='robinson:V-AAI-3P' strong='G0025 lemma.TR:ηγαπησαν'>loved</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G4655 lemma.TR:το lemma.TR:σκοτος'>darkness</span> <span morph='robinson:ADV' strong='G3123H lemma.TR:μαλλον'>rather</span> <span morph='robinson:PRT' strong='G2228 lemma.TR:η'>than</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G5457 lemma.TR:το lemma.TR:φως'>light</span>, <span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>because</span> <span morph='robinson:P-GPM' strong='G0846 lemma.TR:αυτων'>their</span> <span morph='robinson:T-NPN robinson:N-NPN' strong='G3588 G2041 lemma.TR:τα lemma.TR:εργα'>deeds</span> <span morph='robinson:V-IAI-3S' strong='G1510 lemma.TR:ην'>were</span> <span morph='robinson:A-NPN' strong='G4190 lemma.TR:πονηρα'>evil</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.20' class='verseLink'><span class='verseNumber'>20</span></a><a name='John.3.20' class='verseLink'></a><span class='q'><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>For</span> <span morph='robinson:A-NSM' strong='G3956 lemma.TR:πας'>every</span> <span morph='robinson:V-PAP-NSM' strong='G4238 lemma.TR:πρασσων'>one that doeth</span> <span morph='robinson:A-APN' strong='G5337 lemma.TR:φαυλα'>evil</span> <span morph='robinson:V-PAI-3S' strong='G3404 lemma.TR:μισει'>hateth</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G5457 lemma.TR:το lemma.TR:φως'>the light</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'></span><span morph='robinson:PRT-N' strong='G3756 lemma.TR:ουκ'>neither</span> <span morph='robinson:V-PNI-3S' strong='G2064 lemma.TR:ερχεται'>cometh</span> <span morph='robinson:PREP' strong='G4314 lemma.TR:προς'>to</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G5457 lemma.TR:το lemma.TR:φως'>the light</span>, <span morph='robinson:CONJ' strong='G2443 lemma.TR:ινα'></span><span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>lest</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-NPN robinson:N-NPN' strong='G3588 G2041 lemma.TR:τα lemma.TR:εργα'>deeds</span> <span morph='robinson:V-APS-3S' strong='G1651 lemma.TR:ελεγχθη'>should be reproved</span>.</span></span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.21' class='verseLink'><span class='verseNumber'>21</span></a><a name='John.3.21' class='verseLink'></a><span class='q'><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>But</span> <span morph='robinson:V-PAP-NSM' strong='G4160G lemma.TR:ποιων'>he that doeth</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G0225 lemma.TR:την lemma.TR:αληθειαν'>truth</span> <span morph='robinson:V-PNI-3S' strong='G2064 lemma.TR:ερχεται'>cometh</span> <span morph='robinson:PREP' strong='G4314 lemma.TR:προς'>to</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G5457 lemma.TR:το lemma.TR:φως'>the light</span>, <span morph='robinson:CONJ' strong='G2443 lemma.TR:ινα'>that</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-NPN robinson:N-NPN' strong='G3588 G2041 lemma.TR:τα lemma.TR:εργα'>deeds</span> <span morph='robinson:V-APS-3S' strong='G5319 lemma.TR:φανερωθη'>may be made manifest</span>, <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>they are</span> <span morph='robinson:V-RPP-NPN' strong='G2038 lemma.TR:ειργασμενα'>wrought</span> <span morph='robinson:PREP' strong='G1722 lemma.TR:εν'>in</span> <span morph='robinson:N-DSM' strong='G2316 lemma.TR:θεω'>God</span>.</span></span> <p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.22' class='verseLink'><span class='verseNumber'>22</span></a><a name='John.3.22' class='verseLink'></a><span morph='robinson:T-ASF' strong='G3588 lemma.TR:την'></span><span morph='robinson:PREP' strong='G3326 lemma.TR:μετα'>After</span> <span morph='robinson:D-APN' strong='G3778 lemma.TR:ταυτα'>these things</span> <span morph='robinson:V-2AAI-3S' strong='G2064 lemma.TR:ηλθεν'>came</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2424G lemma.TR:ο lemma.TR:ιησους'>Jesus</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-NPM robinson:N-NPM' strong='G3588 G3101 lemma.TR:οι lemma.TR:μαθηται'>disciples</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>into</span> <span morph='robinson:N-ASF' strong='G1093H lemma.TR:γην'>the land</span> <span morph='robinson:A-ASF' strong='G2453 lemma.TR:ιουδαιαν'>of Judea</span>; <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:ADV' strong='G1563 lemma.TR:εκει'>there</span> <span morph='robinson:V-IAI-3S' strong='G1304 lemma.TR:διετριβεν'>he tarried</span> <span morph='robinson:PREP' strong='G3326 lemma.TR:μετ'>with</span> <span morph='robinson:P-GPM' strong='G0846 lemma.TR:αυτων'>them</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-IAI-3S' strong='G0907 lemma.TR:εβαπτιζεν'>baptized</span>.</span> <p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.23' class='verseLink'><span class='verseNumber'>23</span></a><a name='John.3.23' class='verseLink'></a><span morph='robinson:T-GSN' strong='G3588 lemma.TR:του'></span><span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>And</span> <span morph='robinson:N-NSM' strong='G2491G lemma.TR:ιωαννης'>John</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>also</span> <span morph='robinson:V-IAI-3S' strong='G1510 lemma.TR:ην'>was</span> <span morph='robinson:V-PAP-NSM' strong='G0907 lemma.TR:βαπτιζων'>baptizing</span> <span morph='robinson:PREP' strong='G1722 lemma.TR:εν'>in</span> <span morph='robinson:N-PRI' strong='G0137 lemma.TR:αινων'>Ænon</span> <span morph='robinson:ADV' strong='G1451 lemma.TR:εγγυς'>near</span> <span morph='robinson:N-PRI' strong='G4530 lemma.TR:σαλειμ'>to Salim</span>, <span morph='robinson:CONJ' strong='G3754H lemma.TR:οτι'>because</span> <span morph='robinson:V-IAI-3S' strong='G1510 lemma.TR:ην'>there was</span> <span morph='robinson:A-NPN' strong='G4183 lemma.TR:πολλα'>much</span> <span morph='robinson:N-NPN' strong='G5204 lemma.TR:υδατα'>water</span> <span morph='robinson:ADV' strong='G1563 lemma.TR:εκει'>there</span>: <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-IDI-3P' strong='G3854 lemma.TR:παρεγινοντο'>they came</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-IPI-3P' strong='G0907 lemma.TR:εβαπτιζοντο'>were baptized</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.24' class='verseLink'><span class='verseNumber'>24</span></a><a name='John.3.24' class='verseLink'></a><span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>For</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2491G lemma.TR:ο lemma.TR:ιωαννης'>John</span> <span morph='robinson:V-IAI-3S' strong='G1510 lemma.TR:ην'>was</span> <span morph='robinson:ADV-N' strong='G3768 lemma.TR:ουπω'>not yet</span> <span morph='robinson:V-RPP-NSM' strong='G0906H lemma.TR:βεβλημενος'>cast</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>into</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G5438G lemma.TR:την lemma.TR:φυλακην'>prison</span>.</span> <p></p><span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.25' class='verseLink'><span class='verseNumber'>25</span></a><a name='John.3.25' class='verseLink'></a><span morph='robinson:CONJ' strong='G3767 lemma.TR:ουν'>Then</span> <span morph='robinson:V-2ADI-3S' strong='G1096 lemma.TR:εγενετο'>there arose</span> <span morph='robinson:N-NSF' strong='G2214 lemma.TR:ζητησις'>a question</span> <span morph='robinson:PREP' strong='G3326 lemma.TR:μετα'>between</span> <span><em>some</em></span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:N-GSM' strong='G2491G lemma.TR:ιωαννου'>John’s</span> <span morph='robinson:T-GPM robinson:N-GPM' strong='G3588 G3101 lemma.TR:των lemma.TR:μαθητων'>disciples</span> <span morph='robinson:PREP' strong='G3326 lemma.TR:μετα'>and</span> <span morph='robinson:A-GPM' strong='G2453 lemma.TR:ιουδαιων'>the Jews</span> <span morph='robinson:PREP' strong='G4012 lemma.TR:περι'>about</span> <span morph='robinson:N-GSM' strong='G2512 lemma.TR:καθαρισμου'>purifying</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.26' class='verseLink'><span class='verseNumber'>26</span></a><a name='John.3.26' class='verseLink'></a><span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>And</span> <span morph='robinson:V-2AAI-3P' strong='G2064 lemma.TR:ηλθον'>they came</span> <span morph='robinson:PREP' strong='G4314 lemma.TR:προς'>unto</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2491G lemma.TR:τον lemma.TR:ιωαννην'>John</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-2AAI-3P' strong='G3004G lemma.TR:ειπον'>said</span> <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'>unto him</span>, <span morph='robinson:HEB' strong='G4461 lemma.TR:ραββι'>Rabbi</span>, <span morph='robinson:R-NSM' strong='G3739 lemma.TR:ος'>he</span> <span morph='robinson:V-IAI-3S' strong='G1510 lemma.TR:ην'>that was</span> <span morph='robinson:PREP' strong='G3326 lemma.TR:μετα'>with</span> <span morph='robinson:P-2GS' strong='G4771 lemma.TR:σου'>thee</span> <span morph='robinson:ADV' strong='G4008 lemma.TR:περαν'>beyond</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G2446 lemma.TR:του lemma.TR:ιορδανου'>Jordan</span>, <span morph='robinson:R-DSM' strong='G3739 lemma.TR:ω'>to whom</span> <span morph='robinson:P-2NS' strong='G4771 lemma.TR:συ'>thou</span> <span morph='robinson:V-RAI-2S' strong='G3140 lemma.TR:μεμαρτυρηκας'>barest witness</span>, <span morph='robinson:V-2AAM-2S' strong='G3708G lemma.TR:ιδε'>behold</span>, <span morph='robinson:D-NSM' strong='G3778 lemma.TR:ουτος'>the same</span> <span morph='robinson:V-PAI-3S' strong='G0907 lemma.TR:βαπτιζει'>baptizeth</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:A-NPM' strong='G3956 lemma.TR:παντες'>all</span> <span><em>men</em></span> <span morph='robinson:V-PNI-3P' strong='G2064 lemma.TR:ερχονται'>come</span> <span morph='robinson:PREP' strong='G4314 lemma.TR:προς'>to</span> <span morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον'>him</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.27' class='verseLink'><span class='verseNumber'>27</span></a><a name='John.3.27' class='verseLink'></a><span morph='robinson:N-NSM' strong='G2491G lemma.TR:ιωαννης'>John</span> <span morph='robinson:V-ADI-3S' strong='G0611 lemma.TR:απεκριθη'>answered</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-2AAI-3S' strong='G3004G lemma.TR:ειπεν'>said</span>, <span morph='robinson:N-NSM' strong='G0444 lemma.TR:ανθρωπος'>A man</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'></span><span morph='robinson:V-PNI-3S' strong='G1410 lemma.TR:δυναται'>can</span> <span morph='robinson:V-PAN' strong='G2983 lemma.TR:λαμβανειν'>receive</span> <span morph='robinson:A-ASN-N' strong='G3762 lemma.TR:ουδεν'>nothing</span>, <span morph='robinson:COND' strong='G1437 lemma.TR:εαν'></span><span morph='robinson:PRT-N' strong='G3361 lemma.TR:μη'>except</span> <span morph='robinson:V-PAS-3S' strong='G1510 lemma.TR:η'>it be</span> <span morph='robinson:V-RPP-NSN' strong='G1325 lemma.TR:δεδομενον'>given</span> <span morph='robinson:P-DSM' strong='G0846 lemma.TR:αυτω'>him</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>from</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G3772 lemma.TR:του lemma.TR:ουρανου'>heaven</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.28' class='verseLink'><span class='verseNumber'>28</span></a><a name='John.3.28' class='verseLink'></a><span morph='robinson:P-2NP' strong='G4771 lemma.TR:υμεις'>Ye</span> <span morph='robinson:P-NPM' strong='G0846 lemma.TR:αυτοι'>yourselves</span> <span morph='robinson:V-PAI-2P' strong='G3140 lemma.TR:μαρτυρειτε'>bear</span> <span morph='robinson:P-1DS' strong='G1473 lemma.TR:μοι'>me</span> <span morph='robinson:V-PAI-2P' strong='G3140 lemma.TR:μαρτυρειτε'>witness</span>, <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:V-2AAI-1S' strong='G3004G lemma.TR:ειπον'>I said</span>, <span morph='robinson:P-1NS' strong='G1473 lemma.TR:εγω'>I</span> <span morph='robinson:V-PAI-1S' strong='G1510 lemma.TR:ειμι'>am</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ουκ'>not</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G5547 lemma.TR:ο lemma.TR:χριστος'>the Christ</span>, <span morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ'>but</span> <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:V-PAI-1S' strong='G1510 lemma.TR:ειμι'>I am</span> <span morph='robinson:V-RPP-NSM' strong='G0649 lemma.TR:απεσταλμενος'>sent</span> <span morph='robinson:PREP' strong='G1715 lemma.TR:εμπροσθεν'>before</span> <span morph='robinson:D-GSM' strong='G1565 lemma.TR:εκεινου'>him</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.29' class='verseLink'><span class='verseNumber'>29</span></a><a name='John.3.29' class='verseLink'></a><span morph='robinson:T-NSM robinson:V-PAP-NSM' strong='G3588 G2192 lemma.TR:ο lemma.TR:εχων'>He that hath</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G3565 lemma.TR:την lemma.TR:νυμφην'>the bride</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:N-NSM' strong='G3566 lemma.TR:νυμφιος'>the bridegroom</span>: <span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>but</span> <span morph='robinson:T-NSM robinson:A-NSM' strong='G3588 G5384 lemma.TR:ο lemma.TR:φιλος'>the friend</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G3566 lemma.TR:του lemma.TR:νυμφιου'>of the bridegroom</span>, <span morph='robinson:T-NSM robinson:V-RAP-NSM' strong='G3588 G2476 lemma.TR:ο lemma.TR:εστηκως'>which standeth</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAP-NSM' strong='G0191 lemma.TR:ακουων'>heareth</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>him</span>, <span morph='robinson:V-PAI-3S' strong='G5463 lemma.TR:χαιρει'>rejoiceth</span> <span morph='robinson:N-DSF' strong='G5479 lemma.TR:χαρα'>greatly</span> <span morph='robinson:PREP' strong='G1223 lemma.TR:δια'>because</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G5456G lemma.TR:την lemma.TR:φωνην'>of the</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G3566 lemma.TR:του lemma.TR:νυμφιου'>bridegroom’s</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G5456G lemma.TR:την lemma.TR:φωνην'>voice</span>: <span morph='robinson:D-NSF' strong='G3778 lemma.TR:αυτη'>this</span> <span morph='robinson:T-NSF robinson:S-1SNSF' strong='G3588 G1699 lemma.TR:η lemma.TR:εμη'>my</span> <span morph='robinson:T-NSF robinson:N-NSF' strong='G3588 G5479 lemma.TR:η lemma.TR:χαρα'>joy</span> <span morph='robinson:CONJ' strong='G3767 lemma.TR:ουν'>therefore</span> <span morph='robinson:V-RPI-3S' strong='G4137 lemma.TR:πεπληρωται'>is fulfilled</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.30' class='verseLink'><span class='verseNumber'>30</span></a><a name='John.3.30' class='verseLink'></a><span morph='robinson:D-ASM' strong='G1565 lemma.TR:εκεινον'>He</span> <span morph='robinson:V-PAI-3S' strong='G1163 lemma.TR:δει'>must</span> <span morph='robinson:V-PAN' strong='G0837 lemma.TR:αυξανειν'>increase</span>, <span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>but</span> <span morph='robinson:P-1AS' strong='G1473 lemma.TR:εμε'>I</span> <span><em>must</em></span> <span morph='robinson:V-PPN' strong='G1642 lemma.TR:ελαττουσθαι'>decrease</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.31' class='verseLink'><span class='verseNumber'>31</span></a><a name='John.3.31' class='verseLink'></a><span morph='robinson:T-NSM robinson:V-PNP-NSM' strong='G3588 G2064 lemma.TR:ο lemma.TR:ερχομενος'>He that cometh</span> <span morph='robinson:ADV' strong='G0509 lemma.TR:ανωθεν'>from above</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:ADV' strong='G1883 lemma.TR:επανω'>above</span> <span morph='robinson:A-GPN' strong='G3956 lemma.TR:παντων'>all</span>: <span morph='robinson:T-NSM robinson:V-PAP-NSM' strong='G3588 G1510 lemma.TR:ο lemma.TR:ων'>he that is</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:T-GSF robinson:N-GSF' strong='G3588 G1093G lemma.TR:της lemma.TR:γης'>the earth</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:PREP robinson:T-GSF robinson:N-GSF' strong='G1537 G3588 G1093G lemma.TR:εκ lemma.TR:της lemma.TR:γης'>earthly</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-PAI-3S' strong='G2980 lemma.TR:λαλει'>speaketh</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>of</span> <span morph='robinson:T-GSF robinson:N-GSF' strong='G3588 G1093G lemma.TR:της lemma.TR:γης'>the earth</span>: <span morph='robinson:T-NSM robinson:V-PNP-NSM' strong='G3588 G2064 lemma.TR:ο lemma.TR:ερχομενος'>he that cometh</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>from</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G3772 lemma.TR:του lemma.TR:ουρανου'>heaven</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:ADV' strong='G1883 lemma.TR:επανω'>above</span> <span morph='robinson:A-GPN' strong='G3956 lemma.TR:παντων'>all</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.32' class='verseLink'><span class='verseNumber'>32</span></a><a name='John.3.32' class='verseLink'></a><span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>And</span> <span morph='robinson:R-ASN' strong='G3739 lemma.TR:ο'>what</span> <span morph='robinson:V-RAI-3S-ATT' strong='G3708G lemma.TR:εωρακεν'>he hath seen</span> <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-AAI-3S' strong='G0191 lemma.TR:ηκουσεν'>heard</span>, <span morph='robinson:D-ASN' strong='G3778 lemma.TR:τουτο'>that</span> <span morph='robinson:V-PAI-3S' strong='G3140 lemma.TR:μαρτυρει'>he testifieth</span>; <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:A-NSM-N' strong='G3762 lemma.TR:ουδεις'>no man</span> <span morph='robinson:V-PAI-3S' strong='G2983 lemma.TR:λαμβανει'>receiveth</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G3141 lemma.TR:την lemma.TR:μαρτυριαν'>testimony</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.33' class='verseLink'><span class='verseNumber'>33</span></a><a name='John.3.33' class='verseLink'></a><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:V-2AAP-NSM' strong='G2983 lemma.TR:λαβων'>He that hath received</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-ASF robinson:N-ASF' strong='G3588 G3141 lemma.TR:την lemma.TR:μαρτυριαν'>testimony</span> <span morph='robinson:V-AAI-3S' strong='G4972 lemma.TR:εσφραγισεν'>hath set to his seal</span> <span morph='robinson:CONJ' strong='G3754G lemma.TR:οτι'>that</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος'>God</span> <span morph='robinson:V-PAI-3S' strong='G1510 lemma.TR:εστιν'>is</span> <span morph='robinson:A-NSM' strong='G0227 lemma.TR:αληθης'>true</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.34' class='verseLink'><span class='verseNumber'>34</span></a><a name='John.3.34' class='verseLink'></a><span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>For</span> <span morph='robinson:R-ASM' strong='G3739 lemma.TR:ον'>he whom</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος'>God</span> <span morph='robinson:V-AAI-3S' strong='G0649 lemma.TR:απεστειλεν'>hath sent</span> <span morph='robinson:V-PAI-3S' strong='G2980 lemma.TR:λαλει'>speaketh</span> <span morph='robinson:T-APN robinson:N-APN' strong='G3588 G4487 lemma.TR:τα lemma.TR:ρηματα'>the words</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G2316 lemma.TR:του lemma.TR:θεου'>of God</span>: <span morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ'>for</span> <span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος'>God</span> <span morph='robinson:V-PAI-3S' strong='G1325 lemma.TR:διδωσιν'>giveth</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ου'>not</span> <span morph='robinson:T-ASN robinson:N-ASN' strong='G3588 G4151G lemma.TR:το lemma.TR:πνευμα'>the Spirit</span> <span morph='robinson:PREP' strong='G1537 lemma.TR:εκ'>by</span> <span morph='robinson:N-GSN' strong='G3358 lemma.TR:μετρου'>measure</span> <span><em>unto him</em></span>. </span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.35' class='verseLink'><span class='verseNumber'>35</span></a><a name='John.3.35' class='verseLink'></a><span morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G3962 lemma.TR:ο lemma.TR:πατηρ'>The Father</span> <span morph='robinson:V-PAI-3S' strong='G0025 lemma.TR:αγαπα'>loveth</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G5207 lemma.TR:τον lemma.TR:υιον'>the Son</span>, <span morph='robinson:CONJ' strong='G2532 lemma.TR:και'>and</span> <span morph='robinson:V-RAI-3S' strong='G1325 lemma.TR:δεδωκεν'>hath given</span> <span morph='robinson:A-APN' strong='G3956 lemma.TR:παντα'>all things</span> <span morph='robinson:PREP' strong='G1722 lemma.TR:εν'>into</span> <span morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου'>his</span> <span morph='robinson:T-DSF robinson:N-DSF' strong='G3588 G5495 lemma.TR:τη lemma.TR:χειρι'>hand</span>.</span> <span lang='en' dir='ltr' class='verse ltrDirection'><a name='John.3.36' class='verseLink'><span class='verseNumber'>36</span></a><a name='John.3.36' class='verseLink'></a><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:T-NSM' strong='G3588 lemma.TR:ο'></span><span morph='robinson:V-PAP-NSM' strong='G4100 lemma.TR:πιστευων'>He that believeth</span> <span morph='robinson:PREP' strong='G1519 lemma.TR:εις'>on</span> <span morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G5207 lemma.TR:τον lemma.TR:υιον'>the Son</span> <span morph='robinson:V-PAI-3S' strong='G2192 lemma.TR:εχει'>hath</span> <span morph='robinson:A-ASF' strong='G0166 lemma.TR:αιωνιον'>everlasting</span> <span morph='robinson:N-ASF' strong='G2222 lemma.TR:ζωην'>life</span>: <span morph='robinson:CONJ' strong='G1161 lemma.TR:δε'>and</span> <span morph='robinson:V-PAP-NSM' strong='G0544 lemma.TR:απειθων'>he that believeth not</span> <span morph='robinson:T-DSM robinson:N-DSM' strong='G3588 G5207 lemma.TR:τω lemma.TR:υιω'>the Son</span> <span morph='robinson:V-FDI-3S' strong='G3708G lemma.TR:οψεται'>shall</span> <span morph='robinson:PRT-N' strong='G3756 lemma.TR:ουκ'>not</span> <span morph='robinson:V-FDI-3S' strong='G3708G lemma.TR:οψεται'>see</span> <span morph='robinson:N-ASF' strong='G2222 lemma.TR:ζωην'>life</span>; <span morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ'>but</span> <span morph='robinson:T-NSF robinson:N-NSF' strong='G3588 G3709 lemma.TR:η lemma.TR:οργη'>the wrath</span> <span morph='robinson:T-GSM robinson:N-GSM' strong='G3588 G2316 lemma.TR:του lemma.TR:θεου'>of God</span> <span morph='robinson:V-PAI-3S' strong='G3306 lemma.TR:μενει'>abideth</span> <span morph='robinson:PREP' strong='G1909 lemma.TR:επ'>on</span> <span morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον'>him</span>. </span> </div>
+
+
+<div class="copyrightInfo">
+    Copyright information for
+    <a href="/version.jsp?version=KJV" target="_new">KJV</a>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+<div class="hidden-xs col-sm-6 column examplesColumn" dir="ltr">
+</div>
+</div>
+<div class="sidebar-offcanvas" dir="ltr" id="sidebar" style="overflow-y:hidden" role="navigation"></div>
+</div>
+</div>
+<script src="intl/en.VERSION.js" type="text/javascript"></script>
+<!-- Set up some library variables -->
+<script type="text/javascript">
+var step = {};
+if(typeof console === "undefined") {
+console = { log: function(arg, options) { } };
+}
+//patch to make available 'sendAsBinary'
+if (!('sendAsBinary' in XMLHttpRequest.prototype)) {
+XMLHttpRequest.prototype.sendAsBinary = function(string) {
+var bytes = Array.prototype.map.call(string, function(c) {
+return c.charCodeAt(0) & 0xff;
+});
+this.send(new Uint8Array(bytes).buffer);
+};
+}
+//Set up the variables for accessing the server
+STEP_SERVER_BASE_URL = "rest/";
+</script><script type="text/javascript">
+window.tempModel = {
+ "time": 0,
+ "signature": "version=KJV@reference=John.3-NONE-",
+ "searchType": "PASSAGE",
+ "masterVersion": "KJV",
+ "extraVersions": "",
+ "interlinearMode": "NONE",
+ "searchTokens": [
+  {
+   "enhancedTokenInfo": {
+    "initials": "KJV",
+    "hasStrongs": false,
+    "hasMorphology": false,
+    "hasRedLetter": false,
+    "hasAllNTOTorBoth": "\u0000",
+    "hasNotes": false,
+    "hasHeadings": false,
+    "questionable": false,
+    "shortInitials": "KJV",
+    "hasSeptuagintTagging": false
+   },
+   "token": "KJV",
+   "tokenType": "version"
+  },
+  {
+   "enhancedTokenInfo": {
+    "sectionType": "PASSAGE",
+    "shortName": "Joh 3",
+    "fullName": "Joh 3",
+    "wholeBook": false,
+    "osisID": "John.3",
+    "passage": false
+   },
+   "token": "John.3",
+   "tokenType": "reference"
+  }
+ ],
+ "timeTookTotal": 0,
+ "previousChapter": {
+  "osisKeyId": "John.2",
+  "name": "Joh 2",
+  "lastChapter": false
+ },
+ "nextChapter": {
+  "osisKeyId": "John.4",
+  "name": "Joh 4",
+  "lastChapter": false
+ },
+ "reference": "Joh 3",
+ "osisId": "John.3",
+ "fragment": false,
+ "multipleRanges": false,
+ "startRange": 27167,
+ "endRange": 27202,
+ "languageCode": [
+  "en"
+ ],
+ "longName": "John 3",
+ "options": "ABCEHLMNRSTVXZ",
+ "selectedOptions": "GHNUV",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "G"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "U"
+  }
+ ]
+};
+if (!window.step) {
+window.step = {}
+}
+step.userLanguage = "English";
+step.userLanguageCode = "en";
+step.acceptLanguages = "LOCALE";
+step.userCountryCode = "UNKNOWN";
+// code to enable mobile device swipe to go back or forward one chapter
+var ua = navigator.userAgent.toLowerCase();
+step.touchDevice = false;
+step.touchWideDevice = false;
+step.appleTouchDevice = false;
+if (ua.indexOf("android") > -1)
+step.touchDevice = true;
+else if ((ua.indexOf("iphone") > -1) || (ua.indexOf("ipad") > -1) ||
+((ua.indexOf("macintosh") > -1) && (navigator.maxTouchPoints > 1)) ) { // iPad or iPhone pretenting to be a Mac
+step.touchDevice = true;
+step.appleTouchDevice = true;
+}
+</script>
+<script src="js/step.VERSION.min.js" type="text/javascript"></script>
+<script src="js/color_code_grammar.VERSION.min.js" type="text/javascript"></script>
+<script>
+if (step.touchDevice) {
+jQuery.event.special.touchstart = {
+setup: function( _, ns, handle ){
+if ( ns.includes("noPreventDefault") ) {
+this.addEventListener("touchstart", handle, { passive: false });
+} else {
+this.addEventListener("touchstart", handle, { passive: true });
+}
+}
+};
+}
+</script>
+<script type="module">
+import { initDyslexia11y } from "./js/dyslexia11y.js";
+initDyslexia11y();
+</script>
+</body>
+</html>

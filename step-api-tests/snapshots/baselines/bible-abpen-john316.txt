@@ -1,0 +1,35 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27182,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "ABEn",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "ABEHLNSTVXZ",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [],
+ "searchType": "PASSAGE",
+ "selectedOptions": "HNV",
+ "startRange": 27182,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<!-- licensed text masked -->

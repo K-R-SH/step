@@ -1,0 +1,50 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27093,
+ "extraVersions": "SBLG_th",
+ "fragment": false,
+ "interlinearMode": "INTERLINEAR",
+ "languageCode": [
+  "grc",
+  "grc"
+ ],
+ "longName": "John 1:1-5",
+ "masterVersion": "SBLG",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "options": "ABCEGLMOSTVXZ",
+ "osisId": "John.1.1 John.1.2 John.1.3 John.1.4 John.1.5",
+ "previousChapter": {
+  "lastChapter": true,
+  "name": "Luk 24",
+  "osisKeyId": "Luke.24"
+ },
+ "reference": "Joh 1:1-5",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "U"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "EGHLMNUV",
+ "startRange": 27089,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<!-- licensed text masked -->

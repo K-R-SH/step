@@ -1,0 +1,142 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27182,
+ "extraVersions": "KJV",
+ "fragment": false,
+ "interlinearMode": "INTERLINEAR",
+ "languageCode": [
+  "en",
+  "en"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "KJV",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "ABCEHLMRSTVXZ",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available when viewing a passage with the 'Interlinear' option.",
+   "option": "N"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "HLNV",
+ "startRange": 27182,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' class='passageContentHolder'>
+<span class='interlinear ltr'>
+<span class='w verseStart'>
+<a class='verseLink' name='John.3.16'>
+<span class='text'>
+<span class='smallHeaders interVerseNumbers verseNumber'>KJV John 3:16</span>
+</span>
+</a>
+<span class='interlinear'>
+<a data-version-disabled='false' data-version='KJV' href='javascript:void(0)' class='smallHeaders'>KJV</a>
+</span>
+</span>
+<span var='' morph='robinson:CONJ' strong='G1063 lemma.TR:γαρ' class='w '>
+<span lang='en' class='text'>For </span>
+<span lang='en' class='interlinear'>For</span>
+</span>
+<span var='' morph='robinson:T-NSM robinson:N-NSM' strong='G3588 G2316 lemma.TR:ο lemma.TR:θεος' class='w '>
+<span lang='en' class='text'>God </span>
+<span lang='en' class='interlinear'>God</span>
+</span>
+<span var='' morph='robinson:ADV' strong='G3779 lemma.TR:ουτως' class='w '>
+<span lang='en' class='text'>so </span>
+<span lang='en' class='interlinear'>so</span>
+</span>
+<span var='' morph='robinson:V-AAI-3S' strong='G0025 lemma.TR:ηγαπησεν' class='w '>
+<span lang='en' class='text'>loved </span>
+<span lang='en' class='interlinear'>loved</span>
+</span>
+<span var='' morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G2889 lemma.TR:τον lemma.TR:κοσμον' class='w '>
+<span lang='en' class='text'>the world, </span>
+<span lang='en' class='interlinear'>the world</span>
+</span>
+<span var='' morph='robinson:CONJ' strong='G5620 lemma.TR:ωστε' class='w '>
+<span lang='en' class='text'>that </span>
+<span lang='en' class='interlinear'>, that</span>
+</span>
+<span var='' morph='robinson:V-AAI-3S' strong='G1325 lemma.TR:εδωκεν' class='w '>
+<span lang='en' class='text'>he gave </span>
+<span lang='en' class='interlinear'>he gave</span>
+</span>
+<span var='' morph='robinson:P-GSM' strong='G0846 lemma.TR:αυτου' class='w '>
+<span lang='en' class='text'>his </span>
+<span lang='en' class='interlinear'>his</span>
+</span>
+<span var='' morph='robinson:A-ASM' strong='G3439 lemma.TR:μονογενη' class='w '>
+<span lang='en' class='text'>only begotten </span>
+<span lang='en' class='interlinear'>only begotten</span>
+</span>
+<span var='' morph='robinson:T-ASM robinson:N-ASM' strong='G3588 G5207 lemma.TR:τον lemma.TR:υιον' class='w '>
+<span lang='en' class='text'>Son, </span>
+<span lang='en' class='interlinear'>God Son the world</span>
+</span>
+<span var='' morph='robinson:CONJ' strong='G2443 lemma.TR:ινα' class='w '>
+<span lang='en' class='text'>that </span>
+<span lang='en' class='interlinear'>, that</span>
+</span>
+<span var='' morph='robinson:A-NSM' strong='G3956 lemma.TR:πας' class='w '>
+<span lang='en' class='text'>whosoever </span>
+<span lang='en' class='interlinear'>whosoever</span>
+</span>
+<span var='' morph='robinson:V-PAP-NSM' strong='G4100 lemma.TR:πιστευων' class='w '>
+<span lang='en' class='text'>believeth </span>
+<span lang='en' class='interlinear'>believeth</span>
+</span>
+<span var='' morph='robinson:PREP' strong='G1519 lemma.TR:εις' class='w '>
+<span lang='en' class='text'>in </span>
+<span lang='en' class='interlinear'>in</span>
+</span>
+<span var='' morph='robinson:P-ASM' strong='G0846 lemma.TR:αυτον' class='w '>
+<span lang='en' class='text'>him </span>
+<span lang='en' class='interlinear'>him</span>
+</span>
+<span var='' morph='robinson:V-2AMS-3S' strong='G0622 lemma.TR:αποληται' class='w '>
+<span lang='en' class='text'>should </span>
+<span lang='en' class='interlinear'>should</span>
+</span>
+<span var='' morph='robinson:PRT-N' strong='G3361 lemma.TR:μη' class='w '>
+<span lang='en' class='text'>not </span>
+<span lang='en' class='interlinear'>not</span>
+</span>
+<span var='' morph='robinson:V-2AMS-3S' strong='G0622 lemma.TR:αποληται' class='w '>
+<span lang='en' class='text'>perish, </span>
+<span lang='en' class='interlinear'>perish</span>
+</span>
+<span var='' morph='robinson:CONJ' strong='G0235 lemma.TR:αλλ' class='w '>
+<span lang='en' class='text'>but </span>
+<span lang='en' class='interlinear'>, but</span>
+</span>
+<span var='' morph='robinson:V-PAS-3S' strong='G2192 lemma.TR:εχη' class='w '>
+<span lang='en' class='text'>have </span>
+<span lang='en' class='interlinear'>have</span>
+</span>
+<span var='' morph='robinson:A-ASF' strong='G0166 lemma.TR:αιωνιον' class='w '>
+<span lang='en' class='text'>everlasting </span>
+<span lang='en' class='interlinear'>everlasting</span>
+</span>
+<span var='' morph='robinson:N-ASF' strong='G2222 lemma.TR:ζωην' class='w '>
+<span lang='en' class='text'>life. </span>
+<span lang='en' class='interlinear'>life</span>
+</span>
+</span> </div>

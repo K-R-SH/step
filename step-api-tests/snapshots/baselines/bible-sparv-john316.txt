@@ -1,0 +1,40 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27182,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "es"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "SpaRV1909",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "ABELNSTVXZ",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [],
+ "searchType": "PASSAGE",
+ "selectedOptions": "",
+ "startRange": 27182,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            John 3:16</h2>
+<span lang='es' dir='ltr' class='verse ltrDirection'>
+<span strong='G1063'>Porque</span> <span strong='G3779'>de tal manera</span> <span strong='G0025'>amó</span> <span strong='G2316'>Dios</span> <span strong='G3588'>al</span> <span strong='G2889'>mundo</span>, <span strong='G5620'>que</span> <span strong='G1325'>ha dado</span> <span strong='G0846'>á su</span> <span strong='G5207'>Hijo</span> <span strong='G3439'>unigénito</span>, <span strong='G2443'>para que</span> <span strong='G3956'>todo</span> <span strong='G3588'>aquel</span> <span strong='G2443'>que</span> <span strong='G1519'>en</span> <span strong='G0846'>él</span> <span strong='G4100'>cree</span>, <span strong='G3361'>no</span> <span strong='G0622'>se pierda</span>, <span strong='G0235'>mas</span> <span strong='G2192'>tenga</span> <span strong='G2222'>vida</span> <span strong='G0166'>eterna</span>.</span> </div>

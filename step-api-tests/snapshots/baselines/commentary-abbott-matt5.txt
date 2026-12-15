@@ -1,0 +1,67 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 24223,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "Matthew 5:1-12",
+ "masterVersion": "Abbott",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Mat 6",
+  "osisKeyId": "Matt.6"
+ },
+ "options": "",
+ "osisId": "Matt.5.1 Matt.5.2 Matt.5.3 Matt.5.4 Matt.5.5 Matt.5.6 Matt.5.7 Matt.5.8 Matt.5.9 Matt.5.10 Matt.5.11 Matt.5.12",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Mat 4",
+  "osisKeyId": "Matt.4"
+ },
+ "reference": "Mat 5:1-12",
+ "removedOptions": [
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "H"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "N"
+  },
+  {
+   "explanation": "This option is not available in the currently selected text.",
+   "option": "V"
+  }
+ ],
+ "searchType": "PASSAGE",
+ "selectedOptions": "HNV",
+ "startRange": 24212,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            Matthew 5:1-12</h2>
+<span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>He went up into a mountain;</em> not for the purpose of ascending to a conspicuous position, but of retiring to a secluded one. The mountain, in this and similar expressions, must not be pictured to the mind as a single elevation of land, but rather as a tract of varied scenery, in which elevations, valleys, forests, cliffs, precipices, and lofty summits, combine to form extended regions of solitude and seclusion. When, therefore, Jesus is spoken of as going up into a mountain, we must not conceive of him as ascending a simple eminence, for the sake of a commanding position for addressing his followers, but as retiring with them to a region of solitude, for the sake of seclusion and safety—<em>Was set.</em> It was the custom of the Jews to sit when teaching.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Blessed;</em> happy, highly favored—<em>Poor in spirit;</em> those who are humble; lowly in mind; conscious of ignorance and unworthiness.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Inherit the earth.</em> The secure and tranquil possession of Palestine was used by the Hebrew prophets as an image expressive of the greatest felicity. Hence the words <em>inherit</em> <em>the earth</em> became a proverb, to denote the enjoyment of very great blessings.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Pure in heart;</em> those who are not merely externally moral, but whose motives and thoughts are pure.—<em>Shall see God;</em> shall dwell with him in heaven.<br>
+</br> </span> <span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>
+<em>Falsely.</em> The reproach which professing Christians sometimes incur is deserved. The blessing is pronounced only upon those who are <em>falsely</em> calumniated.<br>
+</br> </span> </div>

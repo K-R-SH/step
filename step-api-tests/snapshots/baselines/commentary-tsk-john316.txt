@@ -1,0 +1,52 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27182,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "TSK",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [],
+ "searchType": "PASSAGE",
+ "selectedOptions": "",
+ "startRange": 27182,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            John 3:16</h2>
+<span lang='en' dir='ltr' class='verse ltrDirection'>
+<p>
+</p>God.<p>
+</p>
+<a xref='Luk 2:14, Rom 5:8, 2Cor 5:19-21, Tit 3:4, 1Jo 4:9-10, 19' class='linkRef' target='_blank' title='Luk 2:14, Rom 5:8, 2Cor 5:19-21, Tit 3:4, 1Jo 4:9-10, 19' href='?q=version=TSK|reference=Luke.2.14+Rom.5.8+2Cor.5.19-2Cor.5.21+Titus.3.4+1John.4.9-1John.4.10+1John.4.19'>Lu 2:14; Ro 5:8; 2Co 5:19-21; Tit 3:4; 1Jo 4:9,10,19</a>
+<p>
+</p>gave.<p>
+</p>
+<a xref='Gen 22:12, Mar 12:6, Joh 1:14, 18, Rom 5:10, 8:32' class='linkRef' target='_blank' title='Gen 22:12, Mar 12:6, Joh 1:14, 18, Rom 5:10, 8:32' href='?q=version=TSK|reference=Gen.22.12+Mark.12.6+John.1.14+John.1.18+Rom.5.10+Rom.8.32'>1:14,18; Ge 22:12; Mr 12:6; Ro 5:10; 8:32</a>
+<p>
+</p>that whosoever.<p>
+</p>
+<a xref='Mat 9:13, Joh 3:15, 1Ti 1:15-16' class='linkRef' target='_blank' title='Mat 9:13, Joh 3:15, 1Ti 1:15-16' href='?q=version=TSK|reference=Matt.9.13+John.3.15+1Tim.1.15-1Tim.1.16'>15; Mt 9:13; 1Ti 1:15,16</a>
+</span> </div>

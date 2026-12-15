@@ -1,0 +1,41 @@
+HTTP 200
+Content-Type: application/json;charset=UTF-8
+
+{
+ "endRange": 27182,
+ "fragment": false,
+ "interlinearMode": "NONE",
+ "languageCode": [
+  "en"
+ ],
+ "longName": "John 3:16",
+ "masterVersion": "Abbott",
+ "multipleRanges": false,
+ "nextChapter": {
+  "lastChapter": false,
+  "name": "Joh 4",
+  "osisKeyId": "John.4"
+ },
+ "options": "",
+ "osisId": "John.3.16",
+ "previousChapter": {
+  "lastChapter": false,
+  "name": "Joh 2",
+  "osisKeyId": "John.2"
+ },
+ "reference": "Joh 3:16",
+ "removedOptions": [],
+ "searchType": "PASSAGE",
+ "selectedOptions": "",
+ "startRange": 27182,
+ "time": 0,
+ "timeTookTotal": 0
+}
+value:
+<div tabindex='-1' style='direction: ltr;' class='passageContentHolder'>
+<h2 class='xgen'>
+                                ‏
+                            John 3:16</h2>
+<span lang='en' dir='ltr' class='verse ltrDirection'> <span class='paragraph'>
+</span>With the fifteenth verse appears to end our Savior's conversation with Nicodemus; the remarks which follow, to v. 21, inclusive, being probably the comments made by John upon the conversation; for they resemble very much, both in sentiment and diction, the composition of the evangelist, while they are unlike the sayings of the Savior. Other similar cases of this character hereafter occur. For evidence of the effect which this conversation, and the Savior's ministry in general, produced on Nicodemus, see <a xref='Joh 7:50' class='linkRef' target='_blank' title='Joh 7:50' href='?q=version=Abbott|reference=John.7.50'>John 7:50</a>, <a xref='Joh 7:51' class='linkRef' target='_blank' title='Joh 7:51' href='?q=version=Abbott|reference=John.7.51'>51</a>, <a xref='Joh 19:39' class='linkRef' target='_blank' title='Joh 19:39' href='?q=version=Abbott|reference=John.19.39'>19:39</a>.<br>
+</br> </span> </div>
